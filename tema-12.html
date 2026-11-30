@@ -24,7 +24,7 @@
 </script>
 <link rel="stylesheet" href="katex/katex.min.css" />
 </head>
-<body class="temos-puslapis su-sonine" data-tema="12" data-uzduociu="21">
+<body class="temos-puslapis su-sonine" data-tema="12" data-uzduociu="25">
 <aside class="sonine" id="sonine" aria-label="Temos">
 <div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
 <a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
@@ -47,7 +47,7 @@
 </ol>
 <div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
 <li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
-<li><a href="tema-12.html" data-tema="12" data-uzduociu="21" class="aktyvi" aria-current="page"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="25" class="aktyvi" aria-current="page"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
 </ol>
 <div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
 <li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
@@ -85,7 +85,7 @@
   <div class="hero-vidus">
     <p class="antzenklis">12 tema · Integralinės transformacijos</p>
     <h1>Laplaso transformacija</h1>
-    <p class="hero-info">3 išspręsti pavyzdžiai · 21 užduotys · sprendimai atidengiami po žingsnį</p>
+    <p class="hero-info">3 išspręsti pavyzdžiai · 25 užduotys · sprendimai atidengiami po žingsnį</p>
     <div class="juosta"><div class="juosta-uzpildas"></div></div>
   </div>
 </header>
@@ -1348,6 +1348,291 @@ class="math inline">\boxed{U(p,q)=\dfrac1{pq}+\dfrac1{p^2q^2},\qquad
 u(x,y)=1+xy}</span></p>
 <blockquote>
 <p>Pratybose pradėta teisingai, užbaigta.</p>
+</blockquote>
+</div>
+</div>
+<h2 id="pratybos-12">12 pratybų uždaviniai</h2>
+<div class="deze uzduotis" id="uzd-12-22" data-nr="12.22"><div class="deze-antraste">12.22 užduotis <span class="lygis lygis-3">★★★ Sunki</span></div>
+<p>Laplaso transformacija tik pagal <span class="math inline">x</span>
+išspręskite <span class="math inline">\dfrac{\partial^2u}{\partial
+x^2}-\dfrac{\partial u}{\partial y}+u=x</span>, kai <span
+class="math inline">x&gt;0</span>, <span
+class="math inline">y&gt;0</span>, <span
+class="math inline">u(0,y)=y</span>, <span
+class="math inline">\dfrac{\partial u}{\partial x}(0,y)=0</span> (11
+pratybų tęsinys; sąlygos, kai <span class="math inline">y=0</span>,
+nėra).</p>
+<div class="sprendimas">
+<div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
+<p><strong>Kodėl ne dvigubas vaizdas.</strong> Dvigubame vaizde <span
+class="math inline">\partial_yu\ \dot=\ qU-\bar u(p,0)</span>, o <span
+class="math inline">\bar u(p,0)=\hat L_x[u(x,0)]</span> nežinomas, nes
+sąlygos, kai <span class="math inline">y=0</span>, nėra. Todėl
+transformuojame tik pagal <span class="math inline">x</span>: <span
+class="math inline">\bar u(p,y)=\hat L_x[u]</span>, <span
+class="math inline">y</span> tik parametras.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">2 žingsnis</div>
+<p>Vaizdai: <span class="math display">u_{xx}\ \dot=\ p^2\bar
+u-p\,u(0,y)-u_x(0,y)=p^2\bar u-py,\qquad u_y\ \dot=\ \frac{\partial\bar
+u}{\partial y},\qquad x\ \dot=\ \frac1{p^2}.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">\hat L_x[u_y]=\int_0^\infty
+u_ye^{-px}dx=\frac{\partial}{\partial y}\int_0^\infty ue^{-px}dx</span>,
+nes <span class="math inline">e^{-px}</span> nuo <span
+class="math inline">y</span> nepriklauso. Išvestinė pagal <span
+class="math inline">y</span> lieka išvestine, o išvestinės pagal <span
+class="math inline">x</span> virsta daugyba iš <span
+class="math inline">p</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">3 žingsnis</div>
+<p>Lygtis vaizdams: <span class="math inline">p^2\bar u-py-\bar u_y+\bar
+u=\frac1{p^2}</span>. Išvestinių pagal <span
+class="math inline">x</span> neliko, todėl tai
+<strong>paprastoji</strong> DL pagal <span class="math inline">y</span>:
+<span class="math display">\frac{d\bar u}{dy}-k\,\bar
+u=-py-\frac1{p^2},\qquad k=p^2+1&gt;0.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">4 žingsnis</div>
+<p>Homogeninė: <span class="math inline">\bar u&#39;=k\bar
+u\Rightarrow\bar u=Ce^{ky}</span>. Varijuojame konstantą <span
+class="math inline">\bar u=C(y)e^{ky}</span>: įstačius nariai <span
+class="math inline">Cke^{ky}</span> išsiprastina ir lieka <span
+class="math display">C&#39;(y)=-\Big(py+\frac1{p^2}\Big)e^{-ky}.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">\bar u&#39;=C&#39;e^{ky}+Cke^{ky}</span>, o
+lygtyje yra <span class="math inline">-k\bar u=-kCe^{ky}</span>. Jų suma
+<span class="math inline">C&#39;e^{ky}</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">5 žingsnis</div>
+<p>Integruojame dalimis (<span
+class="math inline">u=py+\frac1{p^2}</span>, <span
+class="math inline">dv=e^{-ky}dy</span>, <span
+class="math inline">du=p\,dy</span>, <span
+class="math inline">v=-\frac{e^{-ky}}k</span>): <span
+class="math display">C(y)=\Big(py+\frac1{p^2}\Big)\frac{e^{-ky}}{k}+\frac{p}{k^2}e^{-ky}+C^*.</span>
+Tada <span class="math inline">\bar u=\dfrac{py+1/p^2}{k}+\dfrac
+p{k^2}+C^*e^{ky}</span>.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">6 žingsnis</div>
+<p><strong><span class="math inline">C^*=0</span></strong>, nes <span
+class="math inline">e^{ky}=e^{(p^2+1)y}</span> su teigiamu rodikliu auga
+į begalybę, kai <span class="math inline">y\to\infty</span>, o
+sprendinys neturi eksponentiškai sprogti. Lieka <span
+class="math display">\bar
+u=y\frac{p}{p^2+1}+\frac1{p^2(p^2+1)}+\frac{p}{(p^2+1)^2}.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">7 žingsnis</div>
+<p>Originalai: <span class="math inline">\dfrac p{p^2+1}\ \dot=\ \cos
+x</span>; <span class="math inline">\
+\dfrac1{p^2(p^2+1)}=\dfrac1{p^2}-\dfrac1{p^2+1}\ \dot=\ x-\sin x</span>;
+<span class="math inline">\ \dfrac
+p{(p^2+1)^2}=-\dfrac12\dfrac{d}{dp}\dfrac1{p^2+1}\ \dot=\ \dfrac12x\sin
+x</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Paskutinis: <span
+class="math inline">\frac{d}{dp}\frac1{p^2+1}=-\frac{2p}{(p^2+1)^2}</span>,
+o savybė <span class="math inline">xf(x)\ \dot=\ -F&#39;(p)</span> su
+<span class="math inline">f=\sin x</span>, <span
+class="math inline">F=\frac1{p^2+1}</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">8 žingsnis</div>
+<p>Patikrinimas: <span class="math inline">u_{xx}=\sin x-y\cos x+\cos
+x-\frac12x\sin x</span>, <span class="math inline">u_y=\cos x</span>,
+todėl <span class="math inline">u_{xx}-u_y+u=x</span> ✓; <span
+class="math inline">u(0,y)=y</span> ✓, <span
+class="math inline">u_x(0,y)=0</span> ✓.</p>
+</div>
+<p><strong>Atsakymas:</strong> <span
+class="math inline">\boxed{u(x,y)=x-\sin x+y\cos x+\tfrac12x\sin
+x}</span></p>
+<blockquote>
+<p>Sąlyga užrašuose neužrašyta, atkurta iš sprendimo eigos ir atsakymo.
+Užrašų atsakymas teisingas.</p>
+</blockquote>
+</div>
+</div>
+<div class="deze uzduotis" id="uzd-12-23" data-nr="12.23"><div class="deze-antraste">12.23 užduotis <span class="lygis lygis-1">★☆☆ Lengva</span></div>
+<p>Apskaičiuokite sąsūkos pavidalo integralą <span
+class="math inline">I=\displaystyle\int_0^x\operatorname{sh}(x-y)\sin
+y\,dy</span>.</p>
+<div class="sprendimas">
+<div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
+<p>Rėžiai <span class="math inline">0\ldots x</span>, viena funkcija nuo
+<span class="math inline">x-y</span>, kita nuo <span
+class="math inline">y</span>, todėl tai sąsūka <span
+class="math inline">\operatorname{sh}*\sin</span> ir <span
+class="math inline">I\ \dot=\ \hat L[\operatorname{sh}x]\cdot\hat L[\sin
+x]</span>.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">2 žingsnis</div>
+<p><span class="math inline">\operatorname{sh}x=\frac{e^x-e^{-x}}2\
+\dot=\ \frac12\Big(\frac1{p-1}-\frac1{p+1}\Big)=\frac1{p^2-1}</span>,
+<span class="math inline">\ \sin x\ \dot=\ \frac1{p^2+1}</span>.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">3 žingsnis</div>
+<p><span class="math display">I\ \dot=\
+\frac1{(p^2-1)(p^2+1)}=\frac12\Big(\frac1{p^2-1}-\frac1{p^2+1}\Big).</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Su <span class="math inline">t=p^2</span>: <span
+class="math inline">\frac12\Big(\frac1{t-1}-\frac1{t+1}\Big)=\frac12\cdot\frac{2}{t^2-1}</span>
+✓.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">4 žingsnis</div>
+<p>Originalas <span
+class="math inline">I=\frac12(\operatorname{sh}x-\sin x)</span>.
+Patikrinimas: <span class="math inline">I&#39;&#39;=\sin x+I</span>
+(Leibnico taisyklė) ir atsakymui <span
+class="math inline">I&#39;&#39;-I=\sin x</span> ✓; mažiems <span
+class="math inline">x</span> abu duoda <span
+class="math inline">\frac{x^3}6</span> ✓.</p>
+</div>
+<p><strong>Atsakymas:</strong> <span
+class="math inline">\boxed{I=\tfrac12(\operatorname{sh}x-\sin
+x)}</span></p>
+<blockquote>
+<p>Užrašų atsakymas teisingas.</p>
+</blockquote>
+</div>
+</div>
+<div class="deze uzduotis" id="uzd-12-24" data-nr="12.24"><div class="deze-antraste">12.24 užduotis (ND) <span class="lygis lygis-2">★★☆ Vidutinė</span></div>
+<p>Apskaičiuokite <span
+class="math inline">I=\displaystyle\int_0^x(x-y)^2\cos(3y)\,dy</span>.</p>
+<div class="sprendimas">
+<div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
+<p>Sąsūka <span class="math inline">f*g</span>, kur <span
+class="math inline">f(x)=x^2</span> (argumentas <span
+class="math inline">x-y</span>), <span
+class="math inline">g(x)=\cos3x</span> (argumentas <span
+class="math inline">y</span>).</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">2 žingsnis</div>
+<p>Vaizdai: <span class="math inline">x^2\ \dot=\ \frac2{p^3}</span>,
+<span class="math inline">\cos3x\ \dot=\ \frac p{p^2+9}</span>. Sandauga
+<span class="math inline">I\ \dot=\ \dfrac{2}{p^2(p^2+9)}</span>.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">3 žingsnis</div>
+<p>Paprastosios trupmenos: <span
+class="math inline">\dfrac1{t(t+9)}=\dfrac At+\dfrac B{t+9}</span>,
+<span class="math inline">1=A(t+9)+Bt</span>; <span
+class="math inline">t=0\Rightarrow A=\frac19</span>, <span
+class="math inline">t=-9\Rightarrow B=-\frac19</span>. Taigi <span
+class="math inline">I\ \dot=\
+\frac29\Big(\frac1{p^2}-\frac1{p^2+9}\Big)</span>.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">4 žingsnis</div>
+<p><span class="math inline">\frac1{p^2}\ \dot=\ x</span>, <span
+class="math inline">\frac1{p^2+9}=\frac13\cdot\frac3{p^2+9}\ \dot=\
+\frac{\sin3x}3</span>, todėl <span
+class="math inline">I=\frac29\big(x-\frac{\sin3x}3\big)</span>.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">5 žingsnis</div>
+<p>Patikrinimas integruojant dalimis du kartus: <span
+class="math inline">I=\frac23\int_0^x(x-y)\sin3y\,dy</span> (ribiniai
+nariai 0), <span class="math inline">\int_0^x(x-y)\sin3y\,dy=\frac
+x3-\frac{\sin3x}9</span>, todėl <span
+class="math inline">I=\frac{2x}9-\frac{2\sin3x}{27}</span> ✓.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Pirmą kartą <span class="math inline">u=(x-y)^2</span>, <span
+class="math inline">v=\frac{\sin3y}3</span>, <span
+class="math inline">du=-2(x-y)dy</span>; antrą kartą <span
+class="math inline">u=x-y</span>, <span
+class="math inline">v=-\frac{\cos3y}3</span>, <span
+class="math inline">du=-dy</span>.</p>
+</div>
+</div>
+<p><strong>Atsakymas:</strong> <span
+class="math inline">\boxed{I=\dfrac{2x}9-\dfrac{2\sin3x}{27}}</span></p>
+</div>
+</div>
+<div class="deze uzduotis" id="uzd-12-25" data-nr="12.25"><div class="deze-antraste">12.25 užduotis (papildoma) <span class="lygis lygis-3">★★★ Sunki</span></div>
+<p>Išspręskite <span
+class="math inline">a\,u_x+b\,u_y+c\,u=f(x,y)</span>, <span
+class="math inline">x,y&gt;0</span>, kai <span
+class="math inline">a,b,c&gt;0</span> konstantos, <span
+class="math inline">u(0,y)=\psi(y)</span>, <span
+class="math inline">u(x,0)=\varphi(x)</span> (<span
+class="math inline">\varphi(0)=\psi(0)</span>).</p>
+<div class="sprendimas">
+<div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
+<p>Dvigubas vaizdas: <span class="math inline">u_x\ \dot=\
+pU-\Psi(q)</span>, <span class="math inline">u_y\ \dot=\
+qU-\Phi(p)</span>, kur <span class="math inline">\Phi=\hat
+L_x[\varphi]</span>, <span class="math inline">\Psi=\hat
+L_y[\psi]</span>, <span class="math inline">F=\hat L_y\hat
+L_x[f]</span>. Lygtis: <span
+class="math display">a(pU-\Psi)+b(qU-\Phi)+cU=F\ \Rightarrow\
+U=\frac{b\Phi(p)+a\Psi(q)+F(p,q)}{ap+bq+c}.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">2 žingsnis</div>
+<p>Narys su <span class="math inline">\Phi</span>: <span
+class="math inline">\dfrac{b\Phi(p)}{ap+bq+c}=\dfrac{\Phi(p)}{q+\beta}</span>,
+<span class="math inline">\beta=\frac{ap+c}b</span>. Pagal <span
+class="math inline">q</span>: <span
+class="math inline">\to\Phi(p)e^{-\beta y}=e^{-\frac
+cby}\,e^{-p\frac{ay}b}\Phi(p)</span>. Pagal <span
+class="math inline">p</span> (vėlavimas per <span
+class="math inline">\frac{ay}b</span>): <span class="math inline">\to
+e^{-\frac cby}\theta\big(x-\frac aby\big)\varphi\big(x-\frac
+aby\big)</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Grąžinant pagal <span class="math inline">q</span>, <span
+class="math inline">p</span> yra tik skaičius; <span
+class="math inline">\frac1{q+\beta}\ \dot=\ e^{-\beta y}</span>.
+Vėlavimo savybė: <span class="math inline">e^{-dp}G(p)\ \dot=\
+\theta(x-d)g(x-d)</span>, <span class="math inline">d&gt;0</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">3 žingsnis</div>
+<p>Narys su <span class="math inline">\Psi</span> simetriškai (pirma
+pagal <span class="math inline">p</span>): <span class="math inline">\to
+e^{-\frac cax}\theta\big(y-\frac bax\big)\psi\big(y-\frac
+bax\big)</span>.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">4 žingsnis</div>
+<p>Narys su <span class="math inline">F</span>: <span
+class="math inline">\dfrac{F}{ap+bq+c}=F\cdot\frac1b\cdot\frac1{q+\beta}</span>
+yra sąsūka pagal <span class="math inline">y</span>, paskui vėlavimas
+pagal <span class="math inline">x</span>: <span
+class="math display">\to\frac1b\int_{\max(0,\,y-\frac bax)}^{y}e^{-\frac
+cb(y-\eta)}f\Big(x-\tfrac ab(y-\eta),\eta\Big)d\eta.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">5 žingsnis</div>
+<p>Sritys. Kai <span class="math inline">bx&gt;ay</span>: <span
+class="math inline">\ u=\varphi\big(x-\frac aby\big)e^{-\frac
+cby}+\frac1b\int_0^ye^{-\frac cb(y-\eta)}f\big(x-\frac
+ab(y-\eta),\eta\big)d\eta</span>. Kai <span
+class="math inline">ay&gt;bx</span>: <span class="math inline">\
+u=\psi\big(y-\frac bax\big)e^{-\frac cax}+\frac1a\int_0^xe^{-\frac
+ca(x-\xi)}f\big(\xi,y-\frac ba(x-\xi)\big)d\xi</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Tiesė <span class="math inline">bx=ay</span> yra charakteristika per
+koordinačių pradžią. Išilgai <span class="math inline">x=x_0+as</span>,
+<span class="math inline">y=bs</span> lygtis virsta <span
+class="math inline">\frac{du}{ds}+cu=f</span>, o tai duoda tą pačią
+formulę. Tolydumui ant tiesės reikia <span
+class="math inline">\varphi(0)=\psi(0)</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">6 žingsnis</div>
+<p>Pavyzdys: <span class="math inline">a=b=c=1</span>, <span
+class="math inline">f=1</span>, <span
+class="math inline">\varphi=\psi=0</span> duoda <span
+class="math inline">u=1-e^{-\min(x,y)}</span> (patikrinimas srityje
+<span class="math inline">x&gt;y</span>: <span
+class="math inline">u_y=e^{-y}</span>, <span
+class="math inline">u_x+u_y+u=1</span> ✓).</p>
+</div>
+<p><strong>Atsakymas:</strong> <span
+class="math inline">\boxed{U=\dfrac{F+a\Psi+b\Phi}{ap+bq+c},\ \ u\
+\text{žr. 5 žingsnį}}</span></p>
+<blockquote>
+<p>Formulės patikrintos SymPy (įstatant į lygtį ir sąlygas) ir
+charakteristikų metodu.</p>
 </blockquote>
 </div>
 </div>
