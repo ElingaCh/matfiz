@@ -564,3 +564,21 @@ svg.grafikas polygon { stroke: none; }
 .motyv-citata.rodo { animation: motyv-ijungti .35s ease; }
 @keyframes motyv-ijungti { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .motyv-citata.rodo { animation: none; } }
+
+.bendras-antras { margin-top: 1rem; }
+.bendras-antras a { color: inherit; }
+.egz-dalis { margin: 2rem 0 .5rem; font-size: 1.1rem; }
+.egz-dalis span { display: block; font: 600 .75rem var(--ui-sriftas); text-transform: uppercase; letter-spacing: .12em; color: var(--uzduotis); }
+.egz-klausimai { padding-left: 2rem; margin: 0; }
+.egz-klausimas { margin: .55rem 0; padding: .55rem .8rem; border: 1px solid var(--linija); border-radius: 10px; background: var(--pavirsius); }
+.egz-klausimas label { display: flex; gap: .6rem; align-items: flex-start; cursor: pointer; }
+.egz-klausimas input { margin-top: .35rem; flex: none; }
+.egz-klausimas.moku { border-color: var(--sprendimas); }
+.egz-klausimas.moku .egz-tekstas { color: var(--pilka); }
+.egz-meta { display: block; margin: .3rem 0 0 1.6rem; font: .82rem var(--ui-sriftas); color: var(--pilka); }
+.egz-meta a { color: var(--akcentas); text-decoration: none; }
+.egz-preliminaru { font-style: italic; color: var(--pilka); }
+.egz-filtras { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.egz-filtras button { font: 500 .9rem var(--ui-sriftas); padding: .4rem .9rem; border-radius: 999px; border: 1px solid var(--linija); background: var(--pavirsius); color: var(--tekstas); cursor: pointer; }
+.egz-filtras button[aria-pressed="true"] { background: var(--akcentas); border-color: var(--akcentas); color: #fff; }
+.egz-bilietas .egz-meta { display: inline; margin: 0; }

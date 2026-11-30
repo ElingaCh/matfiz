@@ -76,6 +76,20 @@
       if (pirmaNebaigta === null && ats < visos) pirmaNebaigta = k;
     });
     document.getElementById("bendras-sk").textContent = viso;
+    var prSk = document.getElementById("pratybos-sk");
+    if (prSk) {
+      var prViso = 0;
+      Object.keys(busena).forEach(function (k) { if (busena[k] && /^P\d+\./.test(k)) prViso++; });
+      var prVisos = +prSk.dataset.viso;
+      prSk.textContent = Math.min(prViso, prVisos);
+      pilnumas(document.getElementById("pratybos-juosta"), Math.min(prViso, prVisos), prVisos);
+    }
+    var egzSk = document.getElementById("egzaminas-sk");
+    if (egzSk) {
+      var egz = {};
+      try { egz = JSON.parse(localStorage.getItem("matfiz-egz-klausimai") || "{}") || {}; } catch (e) {}
+      egzSk.textContent = Object.keys(egz).filter(function (k) { return egz[k]; }).length;
+    }
     pilnumas(document.getElementById("bendras-juosta"), viso, +document.body.dataset.uzduociu);
     var testi = document.getElementById("testi");
     if (viso > 0 && pirmaNebaigta) {
