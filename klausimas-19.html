@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>19. Difuzijos lygtis · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=12">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="25"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="12"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="12"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="12"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← Visi klausimai</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">IV dalis · 19 klausimas iš 28</p>
+    <h1>Difuzijos lygtis</h1>
+    <p class="hero-info">Difuzijos lygtis ir jos sprendimas (vienmatis atvejis).</p>
+    <label class="egz-moku-zyme"><input type="checkbox" id="egz-moku" data-k="19"> Moku šį klausimą</label>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis" data-k="19">
+<div class="deze teorija"><div class="deze-antraste">Ką parašyti per egzaminą</div>
+<p><strong>Difuzijos lygtis</strong> (Fiko dėsniai): srautas <span
+class="math inline">j=-D\,n_x</span>, tvermės lygtis <span
+class="math inline">n_t+j_x=0</span> ⇒ <span
+class="math display">\frac{\partial n}{\partial
+t}=D\,\frac{\partial^2n}{\partial x^2},\qquad -\infty&lt;x&lt;\infty,\
+t&gt;0,\qquad n(x,0)=\varphi(x).</span> Ta pati lygtis aprašo šilumos
+laidumą (<span class="math inline">u_t=a^2u_{xx}</span>).</p>
+<p><strong>Sprendinys</strong> (per Furjė transformaciją pagal <span
+class="math inline">x</span>): <span
+class="math display">n(x,t)=\int_{-\infty}^{\infty}G(x-\xi,t)\,\varphi(\xi)\,d\xi,\qquad
+G(x,t)=\frac1{\sqrt{4\pi Dt}}\,e^{-\frac{x^2}{4Dt}} .</span> <span
+class="math inline">G</span> yra <strong>fundamentalusis sprendinys
+(šilumos branduolys)</strong>: pradžioje <span
+class="math inline">\delta(x)</span>, laikui bėgant Gauso funkcija
+platėja, <span class="math inline">\langle x^2\rangle=2Dt</span>.</p>
+<p>Savybės: <span class="math inline">\int G\,dx=1</span> (medžiagos
+kiekis tvermus); sprendinys glodus bet kuriuo <span
+class="math inline">t&gt;0</span>; begalinis sklidimo greitis; procesas
+negrįžtamas.</p>
+<p>Alternatyva: Laplaso transformacija pagal <span
+class="math inline">t</span> (<span
+class="math inline">pN-\varphi=DN_{xx}</span>), ypač pusiau begalinei
+sričiai su kraštinėmis sąlygomis.</p>
+</div>
+<h2 id="issamiai">Išsamiai</h2>
+<p class="egz-pastaba">Pilnas išvedimas žingsniais. Pirmiausia pabandyk atkurti jį pati, tada pasitikrink.</p>
+<details class="egz-issamiai"><summary>Rodyti išsamų atsakymą</summary>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Lygties išvedimas</div>
+<p>Medžiagos kiekis atkarpoje <span class="math inline">[x,x+dx]</span>
+kinta dėl srautų pro galus: <span
+class="math inline">\partial_t(n\,dx)=j(x)-j(x+dx)=-j_xdx</span>. Fiko
+dėsnis <span class="math inline">j=-Dn_x</span> (dalelės juda iš
+didesnės koncentracijos į mažesnę). Įstatę: <span
+class="math inline">n_t=Dn_{xx}</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Furjė transformacija pagal $x$</div>
+<p><span class="math inline">\tilde n(k,t)=\frac1{\sqrt{2\pi}}\int
+ne^{ikx}dx</span>. Kadangi <span
+class="math inline">n_{xx}\to(-ik)^2\tilde n=-k^2\tilde n</span>,
+gaunama paprastoji DL pagal <span class="math inline">t</span>: <span
+class="math display">\frac{\partial\tilde n}{\partial t}=-Dk^2\tilde
+n,\qquad \tilde n(k,0)=\tilde\varphi(k)\ \Rightarrow\ \tilde
+n=\tilde\varphi(k)\,e^{-Dk^2t}.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Kiekviena Furjė harmonika <span class="math inline">e^{-ikx}</span>
+gęsta savarankiškai, greičiu <span class="math inline">Dk^2</span>:
+trumpos bangos (dideli <span class="math inline">k</span>) išnyksta
+greičiausiai, todėl sprendinys glotnėja.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Atgal: sąsūka</div>
+<p><span class="math inline">\tilde n</span> yra sandauga, todėl <span
+class="math inline">n=\frac1{\sqrt{2\pi}}(\varphi*g)</span>, kur <span
+class="math inline">\tilde g=e^{-Dk^2t}</span>. Gauso funkcijos vaizdas
+su masteliu: <span class="math inline">e^{-Dk^2t}</span> yra <span
+class="math inline">\frac{1}{\sqrt{2Dt}}e^{-x^2/4Dt}</span> vaizdas.
+Todėl <span
+class="math display">n=\frac{1}{\sqrt{2\pi}}\cdot\frac1{\sqrt{2Dt}}\int
+e^{-\frac{(x-\xi)^2}{4Dt}}\varphi(\xi)d\xi=\int\frac{e^{-\frac{(x-\xi)^2}{4Dt}}}{\sqrt{4\pi
+Dt}}\varphi(\xi)d\xi .</span></p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Branduolio savybės</div>
+<ul>
+<li><span class="math inline">\int G\,dx=\frac1{\sqrt{4\pi
+Dt}}\sqrt{4\pi Dt}=1</span> (<span class="math inline">\int
+e^{-x^2/b}dx=\sqrt{\pi b}</span>).</li>
+<li>Kai <span class="math inline">t\to0^+</span>, <span
+class="math inline">G\to\delta(x)</span>, todėl <span
+class="math inline">n(x,0)=\varphi(x)</span>.</li>
+<li>Dispersija <span class="math inline">\int x^2G\,dx=2Dt</span>:
+vidutinis atstumas auga kaip <span class="math inline">\sqrt t</span>
+(Brauno judėjimas).</li>
+<li>Patikrinimas: <span class="math inline">G_t=DG_{xx}</span> (įstatoma
+tiesiogiai).</li>
+</ul></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Pusiau begalinis strypas (Laplasu pagal $t$)</div>
+<p><span class="math inline">u_t=a^2u_{xx}</span>, <span
+class="math inline">x&gt;0</span>, <span
+class="math inline">u(x,0)=0</span>, <span
+class="math inline">u(0,t)=u_0</span>. Vaizdas: <span
+class="math inline">pU=a^2U_{xx}</span> ⇒ <span
+class="math inline">U=Ae^{-\sqrt p\,x/a}+Be^{\sqrt p\,x/a}</span>;
+augantį narį atmetame (<span class="math inline">B=0</span>), <span
+class="math inline">U(0,p)=\frac{u_0}p</span> ⇒ <span
+class="math inline">U=\frac{u_0}pe^{-\sqrt p\,x/a}</span>, originalas
+<span class="math inline">u=u_0\operatorname{erfc}\frac{x}{2a\sqrt
+t}</span>.</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div>
+<ul>
+<li>Branduolyje <span class="math inline">4Dt</span>, ne <span
+class="math inline">2Dt</span> (pastarasis yra dispersija).</li>
+<li>Lygtis negrįžtama laike: pakeitus <span
+class="math inline">t\to-t</span> gaunama kita lygtis, o „atgal“
+uždavinys nestabilus.</li>
+<li>Šaknies <span class="math inline">\sqrt{4\pi Dt}</span> vardiklyje
+nepamiršk: be jo nebūtų masės tvermės.</li>
+</ul>
+</div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti per pokalbį. Atsakyk garsiai arba raštu, tada atidenk atsakymą ir pažymėk, ar mokėjai. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnų vietų sąrašą</a>.</p>
+<div class="pok-k" data-pk="19.1"><p class="pok-q"><span class="pok-nr">19.1</span> Kodėl difuzijos sprendinys glodus net jei pradinė sąlyga trūki?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Vaizde kiekviena harmonika dauginama iš <span
+class="math inline">e^{-Dk^2t}</span>, kuri labai greitai nuslopina
+didelius <span class="math inline">k</span>. Todėl sprendinys tampa be
+galo kartų diferencijuojamas bet kuriuo <span
+class="math inline">t&gt;0</span>.</p></div></div>
+<div class="pok-k" data-pk="19.2"><p class="pok-q"><span class="pok-nr">19.2</span> Ką reiškia „begalinis sklidimo greitis“?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Jei <span class="math inline">\varphi</span> nelygi nuliui tik mažoje
+srityje, tai bet kuriuo <span class="math inline">t&gt;0</span>
+sprendinys <span class="math inline">n(x,t)&gt;0</span> visur, nes Gauso
+funkcija niekur nelygi nuliui. Tai modelio idealizacija.</p></div></div>
+<div class="pok-k" data-pk="19.3"><p class="pok-q"><span class="pok-nr">19.3</span> Kaip išvesti fundamentalųjį sprendinį?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Furjė transformacija pagal <span class="math inline">x</span> duoda
+<span class="math inline">\tilde n=\tilde\varphi e^{-Dk^2t}</span>, o
+<span class="math inline">e^{-Dk^2t}</span> yra Gauso funkcijos vaizdas.
+Sandauga vaizdų erdvėje virsta sąsūka, kurios branduolys <span
+class="math inline">\frac{1}{\sqrt{4\pi Dt}}e^{-x^2/4Dt}</span>.</p></div></div>
+<div class="pok-k" data-pk="19.4"><p class="pok-q"><span class="pok-nr">19.4</span> Kodėl vidutinis atstumas auga kaip <span class="math inline">\sqrt
+t</span>, o ne kaip <span class="math inline">t</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Branduolio dispersija <span class="math inline">2Dt</span>, todėl
+būdingas atstumas <span class="math inline">\sqrt{2Dt}</span>. Tai
+atsitiktinio klaidžiojimo savybė: poslinkiai įvairiomis kryptimis iš
+dalies kompensuojasi.</p></div></div>
+<div class="pok-k" data-pk="19.5"><p class="pok-q"><span class="pok-nr">19.5</span> Kuo skiriasi difuzijos ir bangavimo lygtys?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Difuzijos lygtis pirmos eilės pagal <span
+class="math inline">t</span>: procesas negrįžtamas, glodinantis,
+begalinis greitis. Bangavimo lygtis antros eilės: grįžtama, profilis
+neglodėja, sklidimo greitis baigtinis (<span
+class="math inline">a</span>).</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-13.html">13. Styga ir difuzija</a> · <strong>pratybos:</strong> <a href="pratybos.html#p12">12 p.</a></p>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="klausimas-18.html"><span>← 18 klausimas</span><strong>Stygos lygtis ir energija</strong></a>
+  <a class="puslapis-kitas" href="klausimas-20.html"><span>20 klausimas →</span><strong>DIDL klasifikacija ir charakteristikos</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz.js?v=2"></script>
+</body>
+</html>

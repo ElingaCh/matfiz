@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8. Analizinės funkcijos ir Gama funkcija · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=12">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="25"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="12"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="12"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="12"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← Visi klausimai</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">II dalis · 8 klausimas iš 28</p>
+    <h1>Analizinės funkcijos ir Gama funkcija</h1>
+    <p class="hero-info">Analizinės funkcijos, Koši ir Rymano sąlygos, analizinis tęsinys. Gama funkcija ir jos ypatingieji taškai.</p>
+    <label class="egz-moku-zyme"><input type="checkbox" id="egz-moku" data-k="8"> Moku šį klausimą</label>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis" data-k="8">
+<div class="deze teorija"><div class="deze-antraste">Ką parašyti per egzaminą</div>
+<p><strong>Kompleksinio kintamojo funkcija</strong> <span
+class="math inline">f(z)=u(x,y)+iv(x,y)</span>, <span
+class="math inline">z=x+iy</span>. Ji <strong>diferencijuojama</strong>
+taške <span class="math inline">z</span>, jei egzistuoja riba <span
+class="math display">f&#39;(z)=\lim_{\Delta z\to0}\frac{f(z+\Delta
+z)-f(z)}{\Delta z},</span> nepriklausanti nuo to, kaip <span
+class="math inline">\Delta z\to0</span>. <strong>Analizinė</strong>
+srityje, jei diferencijuojama kiekviename srities taške.</p>
+<p><strong>Koši ir Rymano sąlygos</strong> (būtinos; kartu su <span
+class="math inline">u,v</span> diferencijuojamumu ir pakankamos): <span
+class="math display">\frac{\partial u}{\partial x}=\frac{\partial
+v}{\partial y},\qquad \frac{\partial u}{\partial y}=-\frac{\partial
+v}{\partial x},\qquad f&#39;(z)=u_x+iv_x .</span> Pasekmės: <span
+class="math inline">\Delta u=\Delta v=0</span> (harmoninės funkcijos);
+analizinė funkcija be galo kartų diferencijuojama ir išreiškiama Teiloro
+eilute.</p>
+<p><strong>Analizinis tęsinys:</strong> jei <span
+class="math inline">f_1</span> analizinė srityje <span
+class="math inline">D_1</span>, <span class="math inline">f_2</span>
+analizinė <span class="math inline">D_2</span>, ir <span
+class="math inline">f_1=f_2</span> sankirtoje (arba net tik kreivėje ar
+taškų sekoje su ribiniu tašku), tai <span class="math inline">f_2</span>
+yra vienintelis <span class="math inline">f_1</span> tęsinys į <span
+class="math inline">D_2</span> (vienaties teorema).</p>
+<p><strong>Gama funkcija:</strong> <span
+class="math display">\Gamma(z)=\int_0^\infty t^{z-1}e^{-t}\,dt,\qquad
+\operatorname{Re}z&gt;0;\qquad \Gamma(z+1)=z\,\Gamma(z),\quad
+\Gamma(n+1)=n!,\quad \Gamma(\tfrac12)=\sqrt\pi .</span> Per <span
+class="math inline">\Gamma(z)=\dfrac{\Gamma(z+n+1)}{z(z+1)\cdots(z+n)}</span>
+ji analiziškai pratęsiama į visą plokštumą, išskyrus <strong>pirmos
+eilės polius</strong> <span class="math inline">z=0,-1,-2,\dots</span>,
+kuriuose <span
+class="math display">\operatorname*{Res}_{z=-n}\Gamma(z)=\frac{(-1)^n}{n!}.</span></p>
+</div>
+<h2 id="issamiai">Išsamiai</h2>
+<p class="egz-pastaba">Pilnas išvedimas žingsniais. Pirmiausia pabandyk atkurti jį pati, tada pasitikrink.</p>
+<details class="egz-issamiai"><summary>Rodyti išsamų atsakymą</summary>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Koši ir Rymano sąlygų išvedimas</div>
+<p>Riba neturi priklausyti nuo krypties. Imame <span
+class="math inline">\Delta z=\Delta x</span> (realią): <span
+class="math inline">f&#39;=u_x+iv_x</span>. Imame <span
+class="math inline">\Delta z=i\Delta y</span>: <span
+class="math inline">f&#39;=\frac{u_y+iv_y}{i}=v_y-iu_y</span>. Sulyginę
+realiąsias ir menamąsias dalis: <span
+class="math inline">u_x=v_y</span>, <span
+class="math inline">v_x=-u_y</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Harmoniškumas</div>
+<p><span class="math inline">u_{xx}=v_{yx}</span>, <span
+class="math inline">u_{yy}=-v_{xy}</span>; sudėję <span
+class="math inline">\Delta u=0</span> (mišrios išvestinės lygios, nes
+analizinė funkcija be galo glodi). Analogiškai <span
+class="math inline">\Delta v=0</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Todėl analizinės funkcijos naudingos 2D Laplaso lygčiai
+(elektrostatika, tekėjimai): realioji ir menamoji dalys automatiškai yra
+sprendiniai.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Pavyzdžiai</div>
+<p><span class="math inline">f=z^2=x^2-y^2+2ixy</span>: <span
+class="math inline">u_x=2x=v_y</span>, <span
+class="math inline">u_y=-2y=-v_x</span> ✓. <span class="math inline">\
+f=\bar z=x-iy</span>: <span class="math inline">u_x=1\ne v_y=-1</span>,
+todėl <span class="math inline">\bar z</span> niekur neanalizinė.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Gama funkcijos rekurentinis sąryšis</div>
+<p>Integruojame dalimis: <span
+class="math inline">\Gamma(z+1)=\int_0^\infty
+t^ze^{-t}dt=\big[-t^ze^{-t}\big]_0^\infty+z\int_0^\infty
+t^{z-1}e^{-t}dt=z\Gamma(z)</span> (ribiniai nariai lygūs nuliui, kai
+<span class="math inline">\operatorname{Re}z&gt;0</span>). Kadangi <span
+class="math inline">\Gamma(1)=1</span>, <span
+class="math inline">\Gamma(n+1)=n!</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Analizinis tęsinys į kairę pusplokštumę</div>
+<p>Integralas konverguoja tik, kai <span
+class="math inline">\operatorname{Re}z&gt;0</span> (ties <span
+class="math inline">t\to0</span>). Iš <span
+class="math inline">\Gamma(z)=\frac{\Gamma(z+1)}{z}</span> dešinė pusė
+apibrėžta, kai <span
+class="math inline">\operatorname{Re}z&gt;-1</span>, <span
+class="math inline">z\ne0</span>. Kartojant <span
+class="math inline">n+1</span> kartą: <span
+class="math display">\Gamma(z)=\frac{\Gamma(z+n+1)}{z(z+1)\cdots(z+n)},</span>
+apibrėžta, kai <span
+class="math inline">\operatorname{Re}z&gt;-n-1</span>, išskyrus <span
+class="math inline">z=0,-1,\dots,-n</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">6. Reziduumai poliuose</div>
+<p>Ties <span class="math inline">z=-n</span> vardiklio daugiklis <span
+class="math inline">(z+n)\to0</span>, o visa kita baigtinė: <span
+class="math display">\operatorname*{Res}_{z=-n}\Gamma=\lim_{z\to-n}(z+n)\Gamma(z)=\frac{\Gamma(1)}{(-n)(-n+1)\cdots(-1)}=\frac{(-1)^n}{n!}.</span></p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">7. Kitas tęsinio būdas</div>
+<p>Skaidome <span class="math inline">\int_0^1+\int_1^\infty</span>;
+pirmame išskleidžiame <span
+class="math inline">e^{-t}=\sum\frac{(-t)^k}{k!}</span> ir integruojame:
+<span
+class="math inline">\Gamma(z)=\sum_{k=0}^\infty\frac{(-1)^k}{k!(z+k)}+\int_1^\infty
+t^{z-1}e^{-t}dt</span>. Antras narys sveika funkcija, o pirmame matyti
+poliai <span class="math inline">z=-k</span> su reziduumais <span
+class="math inline">\frac{(-1)^k}{k!}</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">8. $\Gamma(\tfrac12)$</div>
+<p>Keitinys <span class="math inline">t=s^2</span>: <span
+class="math inline">\Gamma(\frac12)=\int_0^\infty
+t^{-1/2}e^{-t}dt=2\int_0^\infty e^{-s^2}ds=\sqrt\pi</span>.</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div>
+<ul>
+<li>Koši ir Rymano sąlygos taške dar nereiškia analiziškumo: reikia jų
+<strong>aplinkoje</strong> (analizinė = diferencijuojama visoje
+srityje).</li>
+<li><span class="math inline">\Gamma(n+1)=n!</span>, o ne <span
+class="math inline">\Gamma(n)=n!</span>.</li>
+<li>Gama funkcija <strong>neturi nulių</strong>, todėl <span
+class="math inline">\frac1\Gamma</span> yra sveika funkcija.</li>
+<li>Integralinis apibrėžimas galioja tik <span
+class="math inline">\operatorname{Re}z&gt;0</span>; kitur naudojamas
+tęsinys.</li>
+</ul>
+</div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti per pokalbį. Atsakyk garsiai arba raštu, tada atidenk atsakymą ir pažymėk, ar mokėjai. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnų vietų sąrašą</a>.</p>
+<div class="pok-k" data-pk="8.1"><p class="pok-q"><span class="pok-nr">8.1</span> Kodėl analizinė funkcija yra be galo kartų diferencijuojama?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Iš Koši integralinės formulės: <span
+class="math inline">f^{(n)}(z)=\frac{n!}{2\pi
+i}\oint\frac{f(\zeta)}{(\zeta-z)^{n+1}}d\zeta</span>, o dešinė pusė
+egzistuoja bet kuriam <span class="math inline">n</span>. Realiosios
+analizės analogo nėra: realiai diferencijuojama funkcija gali neturėti
+antrosios išvestinės.</p></div></div>
+<div class="pok-k" data-pk="8.2"><p class="pok-q"><span class="pok-nr">8.2</span> Kodėl analizinis tęsinys vienintelis?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Dviejų tęsinių skirtumas yra analizinė funkcija, lygi nuliui
+atkarpoje (ar taškų sekoje su ribiniu tašku). Pagal vienaties teoremą ji
+lygi nuliui visur, nes jos Teiloro eilutė tame taške nulinė.</p></div></div>
+<div class="pok-k" data-pk="8.3"><p class="pok-q"><span class="pok-nr">8.3</span> Kokie yra Gama funkcijos ypatingieji taškai ir reziduumai?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Pirmos eilės poliai <span class="math inline">z=0,-1,-2,\dots</span>
+su reziduumais <span class="math inline">\frac{(-1)^n}{n!}</span>.
+Begalybė yra esminis ypatingasis taškas (polių seka kaupiasi į <span
+class="math inline">\infty</span>).</p></div></div>
+<div class="pok-k" data-pk="8.4"><p class="pok-q"><span class="pok-nr">8.4</span> Kuo skiriasi diferencijuojamumas <span class="math inline">\mathbb
+R^2</span> prasme ir kompleksinis?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Kompleksinis reikalauja, kad diferencialas būtų daugyba iš
+kompleksinio skaičiaus (pasukimas ir ištempimas). Tai uždeda dvi
+papildomas sąlygas, būtent Koši ir Rymano. Pvz., <span
+class="math inline">f=\bar z</span> yra glodi kaip <span
+class="math inline">\mathbb R^2</span> atvaizdis, bet neanalizinė.</p></div></div>
+<div class="pok-k" data-pk="8.5"><p class="pok-q"><span class="pok-nr">8.5</span> Iš kur <span class="math inline">\Gamma(z+1)=z\Gamma(z)</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Integruojant dalimis <span class="math inline">u=t^z</span>, <span
+class="math inline">dv=e^{-t}dt</span>: ribiniai nariai lygūs nuliui,
+lieka <span class="math inline">z\int t^{z-1}e^{-t}dt</span>.</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-06.html">6. Analizinės funkcijos</a> · <strong>pratybos:</strong> <a href="pratybos.html#p7">7 p.</a></p>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="klausimas-07.html"><span>← 7 klausimas</span><strong>Paprastųjų DL sistemos</strong></a>
+  <a class="puslapis-kitas" href="klausimas-09.html"><span>9 klausimas →</span><strong>Koši teorema ir integralinė formulė</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17. Laplaso sąsūka, vaizdo išvestinė ir integralas · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=12">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="25"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="12"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="12"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="12"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← Visi klausimai</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">III dalis · 17 klausimas iš 28</p>
+    <h1>Laplaso sąsūka, vaizdo išvestinė ir integralas</h1>
+    <p class="hero-info">Laplaso transformacija: sąsūka ir jos vaizdas, vaizdo diferencijavimas ir integravimas.</p>
+    <label class="egz-moku-zyme"><input type="checkbox" id="egz-moku" data-k="17"> Moku šį klausimą</label>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis" data-k="17">
+<div class="deze teorija"><div class="deze-antraste">Ką parašyti per egzaminą</div>
+<p><strong>Sąsūka</strong> (Laplaso): <span
+class="math display">(f*g)(t)=\int_0^tf(\tau)\,g(t-\tau)\,d\tau\ \dot=\
+F(p)\,G(p).</span> Atpažįstame integralą: rėžiai <span
+class="math inline">0\ldots t</span>, viena funkcija nuo <span
+class="math inline">\tau</span>, kita nuo <span
+class="math inline">t-\tau</span>.</p>
+<p><strong>Vaizdo diferencijavimas:</strong> <span
+class="math display">t\,f(t)\ \dot=\ -F&#39;(p),\qquad t^nf(t)\ \dot=\
+(-1)^nF^{(n)}(p).</span> <strong>Vaizdo integravimas:</strong> <span
+class="math display">\frac{f(t)}{t}\ \dot=\ \int_p^\infty
+F(q)\,dq\qquad(\text{jei }f(t)/t\text{ turi vaizdą}).</span>
+<strong>Originalo integravimas:</strong> <span
+class="math inline">\displaystyle\int_0^tf(\tau)d\tau\ \dot=\
+\frac{F(p)}{p}</span>.</p>
+<p><strong>Diuamelio formulė</strong> (taikymas DL): jei <span
+class="math inline">L[y]=f</span> su nulinėmis pradinėmis sąlygomis, o
+<span class="math inline">h</span> yra atsakas į <span
+class="math inline">\theta(t)</span>, tai <span
+class="math inline">y(t)=\frac{d}{dt}\int_0^th(t-\tau)f(\tau)d\tau</span>.</p>
+</div>
+<h2 id="issamiai">Išsamiai</h2>
+<p class="egz-pastaba">Pilnas išvedimas žingsniais. Pirmiausia pabandyk atkurti jį pati, tada pasitikrink.</p>
+<details class="egz-issamiai"><summary>Rodyti išsamų atsakymą</summary>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Sąsūkos teoremos įrodymas</div>
+<p><span class="math display">\hat L[f*g]=\int_0^\infty
+e^{-pt}\int_0^tf(\tau)g(t-\tau)d\tau\,dt .</span> Sritis <span
+class="math inline">0\le\tau\le t&lt;\infty</span>. Sukeičiame tvarką:
+<span class="math inline">\tau</span> nuo <span
+class="math inline">0</span> iki <span
+class="math inline">\infty</span>, <span class="math inline">t</span>
+nuo <span class="math inline">\tau</span> iki <span
+class="math inline">\infty</span>. Vidiniame keitinys <span
+class="math inline">s=t-\tau</span>: <span
+class="math display">=\int_0^\infty f(\tau)e^{-p\tau}d\tau\int_0^\infty
+g(s)e^{-ps}ds=F(p)G(p).</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Rėžiai <span class="math inline">0\ldots t</span> (o ne per visą
+tiesę kaip Furjė) atsiranda todėl, kad <span
+class="math inline">f(\tau)=0</span>, kai <span
+class="math inline">\tau&lt;0</span>, o <span
+class="math inline">g(t-\tau)=0</span>, kai <span
+class="math inline">\tau&gt;t</span>.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Vaizdo diferencijavimas</div>
+<p><span class="math inline">F&#39;(p)=\frac{d}{dp}\int_0^\infty
+fe^{-pt}dt=\int_0^\infty f\cdot(-t)e^{-pt}dt=-\hat L[tf]</span>
+(diferencijavimas po integralu leistinas, nes integralas konverguoja
+tolygiai, kai <span class="math inline">\operatorname{Re}p\ge
+s_1&gt;s_0</span>).</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Vaizdo integravimas</div>
+<p><span class="math inline">\int_p^\infty F(q)dq=\int_0^\infty
+f(t)\int_p^\infty e^{-qt}dq\,dt=\int_0^\infty
+f(t)\frac{e^{-pt}}{t}dt=\hat L\big[\frac{f}{t}\big]</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Originalo integravimas</div>
+<p><span class="math inline">h=\int_0^tf</span>, <span
+class="math inline">h(0)=0</span>, <span
+class="math inline">h&#39;=f</span>: <span
+class="math inline">pH-0=F</span>, todėl <span
+class="math inline">H=\frac Fp</span>. Tai ir sąsūka su <span
+class="math inline">1</span>: <span class="math inline">\int_0^tf=f*1\
+\dot=\ F\cdot\frac1p</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Pavyzdžiai</div>
+<ul>
+<li><span class="math inline">t\sin\omega t\ \dot=\
+-\frac{d}{dp}\frac{\omega}{p^2+\omega^2}=\frac{2\omega
+p}{(p^2+\omega^2)^2}</span>.</li>
+<li><span class="math inline">\frac{\sin t}{t}\ \dot=\
+\int_p^\infty\frac{dq}{q^2+1}=\frac\pi2-\operatorname{arctg}p</span>, o
+tada <span class="math inline">\operatorname{Si}(t)\ \dot=\
+\frac1p\big(\frac\pi2-\operatorname{arctg}p\big)</span>.</li>
+<li><span
+class="math inline">\int_0^t\operatorname{sh}(t-\tau)\sin\tau\,d\tau\
+\dot=\ \frac1{(p^2-1)(p^2+1)}</span>, originalas <span
+class="math inline">\frac12(\operatorname{sh}t-\sin t)</span> (12
+pratybos).</li>
+</ul></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">6. Taikymas DL</div>
+<p><span class="math inline">y&#39;&#39;+a^2y=f(t)</span>, <span
+class="math inline">y(0)=y&#39;(0)=0</span>: <span
+class="math inline">Y=\frac{F}{p^2+a^2}</span>, o <span
+class="math inline">\frac1{p^2+a^2}\ \dot=\ \frac{\sin at}a</span>,
+todėl <span class="math inline">y=\frac1a\int_0^t\sin
+a(t-\tau)\,f(\tau)\,d\tau</span>.</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div>
+<ul>
+<li>Laplaso sąsūkoje rėžiai <span class="math inline">0\ldots t</span>,
+ir jokio daugiklio <span class="math inline">\sqrt{2\pi}</span>
+nėra.</li>
+<li><span class="math inline">tf\ \dot=\ -F&#39;</span>: dažnai
+pamirštamas minusas.</li>
+<li>Vaizdo integravimas <span class="math inline">\int_p^\infty</span>,
+ne <span class="math inline">\int_0^p</span>; reikia, kad <span
+class="math inline">f(t)/t</span> būtų integruojama ties <span
+class="math inline">0</span> (pvz., <span class="math inline">\frac{\cos
+t}{t}</span> vaizdo neturi).</li>
+</ul>
+</div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti per pokalbį. Atsakyk garsiai arba raštu, tada atidenk atsakymą ir pažymėk, ar mokėjai. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnų vietų sąrašą</a>.</p>
+<div class="pok-k" data-pk="17.1"><p class="pok-q"><span class="pok-nr">17.1</span> Kodėl Laplaso sąsūkos rėžiai yra <span class="math inline">0</span>
+ir <span class="math inline">t</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Abi funkcijos lygios nuliui, kai argumentas neigiamas: <span
+class="math inline">f(\tau)=0</span>, kai <span
+class="math inline">\tau&lt;0</span>, ir <span
+class="math inline">g(t-\tau)=0</span>, kai <span
+class="math inline">\tau&gt;t</span>. Integralas per visą tiesę
+susiaurėja iki <span class="math inline">[0,t]</span>.</p></div></div>
+<div class="pok-k" data-pk="17.2"><p class="pok-q"><span class="pok-nr">17.2</span> Kaip įrodyti <span class="math inline">tf(t)\ \dot=\
+-F&#39;(p)</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Išdiferencijuoti <span class="math inline">F(p)=\int
+fe^{-pt}dt</span> pagal <span class="math inline">p</span> po integralu:
+<span class="math inline">\frac{d}{dp}e^{-pt}=-te^{-pt}</span>.</p></div></div>
+<div class="pok-k" data-pk="17.3"><p class="pok-q"><span class="pok-nr">17.3</span> Kaip sąsūka padeda spręsti DL su bet kokia dešine puse?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Vaizdas <span class="math inline">Y=G(p)F(p)</span>, kur <span
+class="math inline">G=\frac1{\text{charakteristinis polinomas}}</span>.
+Tada <span class="math inline">y=g*f</span>, kur <span
+class="math inline">g</span> yra impulsinis atsakas (Koši funkcija).
+Nereikia žinoti <span class="math inline">F</span> išreikštinai.</p></div></div>
+<div class="pok-k" data-pk="17.4"><p class="pok-q"><span class="pok-nr">17.4</span> Kaip apskaičiuoti <span class="math inline">\int_0^\infty\frac{\sin
+t}{t}dt</span> per Laplasą?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span class="math inline">\int_0^\infty\frac{\sin
+t}te^{-pt}dt=\frac\pi2-\operatorname{arctg}p</span>, o įstačius <span
+class="math inline">p=0</span> gaunama <span
+class="math inline">\frac\pi2</span>.</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-12.html">12. Laplaso transformacija</a> · <strong>pratybos:</strong> <a href="pratybos.html#p11">11 p.</a> <a href="pratybos.html#p12">12 p.</a></p>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="klausimas-16.html"><span>← 16 klausimas</span><strong>Vėlavimas, poslinkis, periodinė funkcija</strong></a>
+  <a class="puslapis-kitas" href="klausimas-18.html"><span>18 klausimas →</span><strong>Stygos lygtis ir energija</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz.js?v=2"></script>
+</body>
+</html>

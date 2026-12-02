@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13. Furjė transformacija · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=12">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="25"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="12"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="12"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="12"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← Visi klausimai</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">III dalis · 13 klausimas iš 28</p>
+    <h1>Furjė transformacija</h1>
+    <p class="hero-info">Furjė transformacija ir jos savybės; Furjė integralas kompleksinėje plokštumoje.</p>
+    <label class="egz-moku-zyme"><input type="checkbox" id="egz-moku" data-k="13"> Moku šį klausimą</label>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis" data-k="13">
+<div class="deze teorija"><div class="deze-antraste">Ką parašyti per egzaminą</div>
+<p><strong>Apibrėžimas</strong> (kurso žymėjimas): <span
+class="math display">\tilde
+f(k)=\frac1{\sqrt{2\pi}}\int_{-\infty}^{\infty}f(x)\,e^{ikx}\,dx,\qquad
+f(x)=\frac1{\sqrt{2\pi}}\int_{-\infty}^{\infty}\tilde f(k)\,e^{-ikx}\,dk
+.</span> Pakanka, kad <span class="math inline">f</span> būtų
+absoliučiai integruojama (<span
+class="math inline">\int|f|&lt;\infty</span>) ir dalimis glodi; trūkio
+taške atvirkštinė formulė duoda <span
+class="math inline">\frac{f(x+0)+f(x-0)}2</span>.</p>
+<p><strong>Savybės:</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Originalas</th>
+<th>Vaizdas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\alpha f+\beta g</span></td>
+<td><span class="math inline">\alpha\tilde f+\beta\tilde g</span></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">f(x-a)</span></td>
+<td><span class="math inline">e^{ika}\tilde f(k)</span></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">e^{-iax}f(x)</span></td>
+<td><span class="math inline">\tilde f(k-a)</span></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">f(ax)</span>, <span
+class="math inline">a&gt;0</span></td>
+<td><span class="math inline">\frac1a\tilde f\!\left(\frac
+ka\right)</span></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">f&#39;(x)</span></td>
+<td><span class="math inline">-ik\,\tilde f(k)</span></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">xf(x)</span></td>
+<td><span class="math inline">-i\,\tilde f&#39;(k)</span></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">e^{-x^2/2}</span></td>
+<td><span class="math inline">e^{-k^2/2}</span></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">e^{-a\lvert x\rvert}</span></td>
+<td><span
+class="math inline">\frac1{\sqrt{2\pi}}\frac{2a}{a^2+k^2}</span></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\delta(x)</span></td>
+<td><span class="math inline">\frac1{\sqrt{2\pi}}</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Parsevalio lygybė:</strong> <span
+class="math inline">\int|f|^2dx=\int|\tilde f|^2dk</span>.
+<strong>Neapibrėžtumas:</strong> kuo siauresnė <span
+class="math inline">f</span>, tuo platesnė <span
+class="math inline">\tilde f</span> (<span class="math inline">\Delta
+x\,\Delta k\gtrsim1</span>).</p>
+<p><strong>Furjė integralas kompleksinėje plokštumoje:</strong> vaizdus
+ir originalus dažnai skaičiuojame reziduumais. Kai <span
+class="math inline">x&gt;0</span>, integralą <span
+class="math inline">\int\tilde f(k)e^{-ikx}dk</span> uždarome
+<strong>apatinėje</strong> pusplokštumėje (ten <span
+class="math inline">e^{-ikx}\to0</span>), o kai <span
+class="math inline">x&lt;0</span>, <strong>viršutinėje</strong> (Žordano
+lema).</p>
+</div>
+<h2 id="issamiai">Išsamiai</h2>
+<p class="egz-pastaba">Pilnas išvedimas žingsniais. Pirmiausia pabandyk atkurti jį pati, tada pasitikrink.</p>
+<details class="egz-issamiai"><summary>Rodyti išsamų atsakymą</summary>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Iš Furjė eilutės į Furjė integralą</div>
+<p>Funkcija intervale <span class="math inline">(-L,L)</span>
+išskleidžiama eilute <span class="math inline">\sum
+c_ne^{-ik_nx}</span>, <span class="math inline">k_n=\frac{\pi
+n}L</span>, <span
+class="math inline">c_n=\frac1{2L}\int_{-L}^Lfe^{ik_nx}dx</span>. Kai
+<span class="math inline">L\to\infty</span>, <span
+class="math inline">\Delta k=\frac\pi L\to0</span>, suma virsta
+integralu pagal <span class="math inline">k</span>, o <span
+class="math inline">c_n\cdot\frac{L}{\pi}\sqrt{2\pi}\to\tilde
+f(k)</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Daugiklius <span class="math inline">\frac1{\sqrt{2\pi}}</span>
+paskirstome simetriškai tarp tiesioginės ir atvirkštinės transformacijų.
+Kitose knygose <span class="math inline">\frac1{2\pi}</span> būna tik
+vienoje pusėje; svarbu laikytis vieno žymėjimo.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Išvestinės vaizdas</div>
+<p>Integruojame dalimis: <span
+class="math inline">\frac1{\sqrt{2\pi}}\int
+f&#39;e^{ikx}dx=\frac1{\sqrt{2\pi}}\big[fe^{ikx}\big]_{-\infty}^\infty-\frac{ik}{\sqrt{2\pi}}\int
+fe^{ikx}dx=-ik\tilde f</span>, nes <span
+class="math inline">f(\pm\infty)=0</span>. Todėl diferencialinė lygtis
+su pastoviais koeficientais virsta algebrine.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Gauso funkcijos vaizdas</div>
+<p>Išskiriame pilną kvadratą: <span
+class="math inline">-\frac{x^2}2+ikx=-\frac12(x-ik)^2-\frac{k^2}2</span>.
+Integralas <span class="math inline">\int
+e^{-\frac12(x-ik)^2}dx=\sqrt{2\pi}</span> (kontūrą galima pastumti į
+realiąją ašį pagal Koši teoremą). Todėl <span
+class="math inline">\widetilde{e^{-x^2/2}}=e^{-k^2/2}</span>: Gauso
+funkcija yra pati sau vaizdas.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Eksponentės vaizdas ir atgal reziduumais</div>
+<p><span class="math inline">\sqrt{2\pi}\tilde f=\int_0^\infty
+e^{(ik-a)x}dx+\int_{-\infty}^0e^{(ik+a)x}dx=\frac1{a-ik}+\frac1{a+ik}=\frac{2a}{a^2+k^2}</span>.
+Atgal: <span
+class="math inline">f(x)=\frac1{2\pi}\int\frac{2a\,e^{-ikx}}{k^2+a^2}dk</span>.
+Kai <span class="math inline">x&gt;0</span> uždarome apačioje, polius
+<span class="math inline">k=-ia</span>, kryptis neigiama: <span
+class="math inline">f=\frac1{2\pi}(-2\pi
+i)\frac{2a\,e^{-ax}}{-2ia}=e^{-ax}</span> ✓.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Masteliai ir neapibrėžtumas</div>
+<p><span class="math inline">f(ax)\to\frac1a\tilde f(k/a)</span>:
+suspaudus funkciją <span class="math inline">a</span> kartų, vaizdas
+išsiplečia <span class="math inline">a</span> kartų. Gauso pločio <span
+class="math inline">\sigma</span> funkcijos vaizdas turi plotį <span
+class="math inline">\frac1\sigma</span>.</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div>
+<ul>
+<li>Ženklų konvencija: čia tiesioginėje <span
+class="math inline">e^{+ikx}</span>, todėl <span
+class="math inline">f&#39;\to-ik\tilde f</span>. Su kita konvencija
+ženklas priešingas.</li>
+<li>Furjė transformacija reikalauja <span
+class="math inline">f\to0</span> abiejose pusėse; augančioms funkcijoms
+ji neegzistuoja (tada Laplasas).</li>
+<li>Uždarant kontūrą reziduumais pusplokštumė priklauso nuo <span
+class="math inline">x</span> ženklo.</li>
+</ul>
+</div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti per pokalbį. Atsakyk garsiai arba raštu, tada atidenk atsakymą ir pažymėk, ar mokėjai. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnų vietų sąrašą</a>.</p>
+<div class="pok-k" data-pk="13.1"><p class="pok-q"><span class="pok-nr">13.1</span> Kodėl Furjė transformacija paverčia DL algebrine lygtimi?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Nes <span class="math inline">e^{ikx}</span> yra diferencijavimo
+tikrinė funkcija: <span class="math inline">\frac{d}{dx}</span> vaizdų
+erdvėje tampa daugyba iš <span class="math inline">-ik</span>. Lygtis su
+pastoviais koeficientais virsta polinomu nuo <span
+class="math inline">k</span>.</p></div></div>
+<div class="pok-k" data-pk="13.2"><p class="pok-q"><span class="pok-nr">13.2</span> Kas atsitinka trūkio taške?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Atvirkštinis integralas konverguoja į kairės ir dešinės ribų vidurkį
+<span class="math inline">\frac{f(x+0)+f(x-0)}{2}</span>.</p></div></div>
+<div class="pok-k" data-pk="13.3"><p class="pok-q"><span class="pok-nr">13.3</span> Kaip apskaičiuoti originalą reziduumais ir kuri pusplokštumė?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span class="math inline">f(x)=\frac1{\sqrt{2\pi}}\int\tilde
+fe^{-ikx}dk</span>. Kai <span class="math inline">x&gt;0</span>, <span
+class="math inline">|e^{-ikx}|=e^{x\operatorname{Im}k}</span> mažėja,
+kai <span class="math inline">\operatorname{Im}k&lt;0</span>, todėl
+uždarome apačioje (su ženklu <span class="math inline">-2\pi i</span>).
+Kai <span class="math inline">x&lt;0</span>, viršuje.</p></div></div>
+<div class="pok-k" data-pk="13.4"><p class="pok-q"><span class="pok-nr">13.4</span> Ką sako Parsevalio lygybė fizikiškai?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Energija (signalo kvadrato integralas) ta pati laiko ir dažnių
+erdvėje: transformacija yra unitari.</p></div></div>
+<div class="pok-k" data-pk="13.5"><p class="pok-q"><span class="pok-nr">13.5</span> Kodėl siaura funkcija turi platų spektrą?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Iš mastelio savybės <span class="math inline">f(ax)\to\frac1a\tilde
+f(k/a)</span>. Kraštutinis atvejis: <span
+class="math inline">\delta(x)</span> vaizdas pastovus, o pastovios
+funkcijos vaizdas yra <span class="math inline">\delta(k)</span>.</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-11.html">11. Furjė transformacija</a></p>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="klausimas-12.html"><span>← 12 klausimas</span><strong>Balno metodas</strong></a>
+  <a class="puslapis-kitas" href="klausimas-14.html"><span>14 klausimas →</span><strong>Furjė sąsūka</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10. Reziduumai ir integralai · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=12">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="25"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="12"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="12"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="12"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← Visi klausimai</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">II dalis · 10 klausimas iš 28</p>
+    <h1>Reziduumai ir integralai</h1>
+    <p class="hero-info">Reziduumas, pagrindinė reziduumų teorema ir jos taikymas integralams.</p>
+    <label class="egz-moku-zyme"><input type="checkbox" id="egz-moku" data-k="10"> Moku šį klausimą</label>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis" data-k="10">
+<div class="deze teorija"><div class="deze-antraste">Ką parašyti per egzaminą</div>
+<p><strong>Reziduumas</strong> izoliuotame ypatingajame taške <span
+class="math inline">a</span>: <span
+class="math display">\operatorname*{Res}_{z=a}f=\frac1{2\pi
+i}\oint_{|z-a|=\varepsilon}f(z)\,dz=c_{-1},</span> kur <span
+class="math inline">c_{-1}</span> yra koeficientas prie <span
+class="math inline">(z-a)^{-1}</span> Lorano eilutėje.</p>
+<p><strong>Skaičiavimo taisyklės:</strong></p>
+<ul>
+<li>Pirmos eilės polius: <span
+class="math inline">\operatorname{Res}=\lim_{z\to a}(z-a)f(z)</span>;
+jei <span class="math inline">f=\frac{\varphi}{\psi}</span>, <span
+class="math inline">\psi(a)=0</span>, <span
+class="math inline">\psi&#39;(a)\ne0</span>: <span
+class="math inline">\operatorname{Res}=\frac{\varphi(a)}{\psi&#39;(a)}</span>.</li>
+<li><span class="math inline">m</span>-tos eilės polius: <span
+class="math inline">\operatorname{Res}=\dfrac1{(m-1)!}\lim_{z\to
+a}\dfrac{d^{m-1}}{dz^{m-1}}\big[(z-a)^mf(z)\big]</span>.</li>
+<li>Esminis ypatingasis taškas: tik per Lorano eilutę.</li>
+<li>Begalybėje: <span
+class="math inline">\operatorname*{Res}_{\infty}f=-c_{-1}</span> (Lorano
+eilutėje ties <span class="math inline">\infty</span>); visų reziduumų
+suma (su <span class="math inline">\infty</span>) lygi nuliui.</li>
+</ul>
+<p><strong>Pagrindinė reziduumų teorema:</strong> jei <span
+class="math inline">f</span> analizinė kontūro <span
+class="math inline">C</span> viduje, išskyrus taškus <span
+class="math inline">a_1,\dots,a_n</span>: <span
+class="math display">\oint_Cf(z)\,dz=2\pi
+i\sum_k\operatorname*{Res}_{z=a_k}f .</span></p>
+<p><strong>Taikymai realiesiems integralams:</strong></p>
+<ol type="1">
+<li><span class="math inline">\int_0^{2\pi}R(\cos t,\sin t)dt</span>:
+<span class="math inline">z=e^{it}</span>, <span
+class="math inline">\cos t=\frac{z+z^{-1}}2</span>, <span
+class="math inline">\sin t=\frac{z-z^{-1}}{2i}</span>, <span
+class="math inline">dt=\frac{dz}{iz}</span>, integralas per <span
+class="math inline">|z|=1</span>.</li>
+<li><span class="math inline">\int_{-\infty}^\infty R(x)dx</span>
+(vardiklio laipsnis bent 2 didesnis): uždarome viršutiniu
+pusapskritimiu, <span class="math inline">=2\pi
+i\sum_{\operatorname{Im}a&gt;0}\operatorname{Res}</span>.</li>
+<li><span class="math inline">\int_{-\infty}^\infty
+R(x)e^{ikx}dx</span>, <span class="math inline">k&gt;0</span>:
+<strong>Žordano lema</strong> (<span class="math inline">R\to0</span>
+pakanka), <span class="math inline">=2\pi
+i\sum_{\text{viršuje}}\operatorname{Res}[Re^{ikz}]</span>; <span
+class="math inline">\cos</span> ir <span class="math inline">\sin</span>
+integralai yra realioji ir menamoji dalys.</li>
+</ol>
+</div>
+<h2 id="issamiai">Išsamiai</h2>
+<p class="egz-pastaba">Pilnas išvedimas žingsniais. Pirmiausia pabandyk atkurti jį pati, tada pasitikrink.</p>
+<details class="egz-issamiai"><summary>Rodyti išsamų atsakymą</summary>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Kodėl reziduumas yra $c_{-1}$</div>
+<p>Lorano eilutė <span class="math inline">f=\sum_{n=-\infty}^\infty
+c_n(z-a)^n</span> integruojama nariais. Pagal 9 klausimo integralą <span
+class="math inline">\oint(z-a)^ndz=0</span>, kai <span
+class="math inline">n\ne-1</span>, ir <span class="math inline">2\pi
+i</span>, kai <span class="math inline">n=-1</span>. Taigi <span
+class="math inline">\oint f\,dz=2\pi ic_{-1}</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Pagrindinės teoremos įrodymas</div>
+<p>Kiekvieną ypatingąjį tašką apgaubiame mažu apskritimu. Srityje tarp
+<span class="math inline">C</span> ir apskritimų <span
+class="math inline">f</span> analizinė, todėl pagal Koši teoremą
+daugiajungei sričiai <span
+class="math inline">\oint_C=\sum_k\oint_{|z-a_k|=\varepsilon}=2\pi
+i\sum\operatorname{Res}</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. $m$-tos eilės poliaus formulė</div>
+<p><span
+class="math inline">(z-a)^mf=c_{-m}+\dots+c_{-1}(z-a)^{m-1}+c_0(z-a)^m+\dots</span>.
+Išdiferencijavus <span class="math inline">m-1</span> kartą ir įstačius
+<span class="math inline">z=a</span>, lieka <span
+class="math inline">(m-1)!\,c_{-1}</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Pavyzdys: racionalioji funkcija</div>
+<p><span
+class="math inline">\int_{-\infty}^\infty\frac{dx}{x^2+1}</span>:
+viršuje polius <span class="math inline">z=i</span>, <span
+class="math inline">\operatorname{Res}=\frac1{2i}</span>, integralas
+<span class="math inline">2\pi i\cdot\frac1{2i}=\pi</span> ✓ (sutampa su
+<span class="math inline">\operatorname{arctg}</span>).</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Kodėl didelio lanko integralas nyksta</div>
+<p>Jei <span class="math inline">|R(z)|\le\frac M{|z|^2}</span>, tai
+<span class="math inline">\left|\int_{C_R}\right|\le\frac M{R^2}\pi
+R\to0</span>. Su <span class="math inline">e^{ikz}</span> (<span
+class="math inline">k&gt;0</span>) viršutinėje pusplokštumėje <span
+class="math inline">|e^{ikz}|=e^{-ky}\le1</span>, o Žordano lema leidžia
+net <span class="math inline">|R|\to0</span> bet kaip lėtai.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">6. Pavyzdys su Žordano lema</div>
+<p><span class="math inline">\int_{-\infty}^\infty\frac{\cos
+x}{x^2+1}dx=\operatorname{Re}\,2\pi
+i\operatorname*{Res}_{z=i}\frac{e^{iz}}{z^2+1}=\operatorname{Re}\,2\pi
+i\frac{e^{-1}}{2i}=\frac\pi e</span>.</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div>
+<ul>
+<li>Reziduumas pirmos eilės poliuje <span
+class="math inline">\frac{\varphi}{\psi&#39;}</span>, ne <span
+class="math inline">\frac{\varphi&#39;}{\psi&#39;}</span>.</li>
+<li>Kai <span class="math inline">k&lt;0</span>, kontūrą uždarome
+<strong>apačioje</strong>, o tada kryptis neigiama: <span
+class="math inline">-2\pi i\sum</span>.</li>
+<li>Imant <span class="math inline">\operatorname{Re}</span> ar <span
+class="math inline">\operatorname{Im}</span>, reikia, kad <span
+class="math inline">R(x)</span> būtų realus. Patikrink, ar atsakymas
+realus ir teisingo ženklo.</li>
+<li>Polius ant realiosios ašies: integralas suprantamas Koši pagrindinės
+reikšmės prasme, o mažas pusapskritimis duoda <span
+class="math inline">\pi i\operatorname{Res}</span>.</li>
+</ul>
+</div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti per pokalbį. Atsakyk garsiai arba raštu, tada atidenk atsakymą ir pažymėk, ar mokėjai. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnų vietų sąrašą</a>.</p>
+<div class="pok-k" data-pk="10.1"><p class="pok-q"><span class="pok-nr">10.1</span> Kodėl reziduumą lemia tik <span
+class="math inline">c_{-1}</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Visi kiti laipsniai <span class="math inline">(z-a)^n</span>, kai
+<span class="math inline">n\ne-1</span>, turi pirmykštę funkciją (<span
+class="math inline">\frac{(z-a)^{n+1}}{n+1}</span>), todėl jų integralas
+per uždarą kontūrą lygus nuliui. Tik <span
+class="math inline">\frac1{z-a}</span> duoda logaritmą, kuris apėjus
+pakinta <span class="math inline">2\pi i</span>.</p></div></div>
+<div class="pok-k" data-pk="10.2"><p class="pok-q"><span class="pok-nr">10.2</span> Ką teigia Žordano lema ir kam ji reikalinga?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Jei <span class="math inline">R(z)\to0</span> tolygiai, kai <span
+class="math inline">|z|\to\infty</span> viršutinėje pusplokštumėje, ir
+<span class="math inline">k&gt;0</span>, tai <span
+class="math inline">\int_{C_R}R(z)e^{ikz}dz\to0</span>. Ji leidžia
+uždaryti kontūrą net kai <span class="math inline">R</span> mažėja tik
+kaip <span class="math inline">\frac1z</span>, pvz., <span
+class="math inline">\int\frac{x\sin x}{x^2+1}</span>.</p></div></div>
+<div class="pok-k" data-pk="10.3"><p class="pok-q"><span class="pok-nr">10.3</span> Kaip apskaičiuoti reziduumą begalybėje ir kam jis naudingas?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span class="math inline">\operatorname*{Res}_\infty f=-c_{-1}</span>
+eilutėje ties <span class="math inline">\infty</span>, arba <span
+class="math inline">=-\operatorname*{Res}_{w=0}\frac{1}{w^2}f(\frac1w)</span>.
+Kadangi visų reziduumų suma lygi nuliui, kartais vieną reziduumą
+begalybėje skaičiuoti lengviau nei daug baigtinių.</p></div></div>
+<div class="pok-k" data-pk="10.4"><p class="pok-q"><span class="pok-nr">10.4</span> Kaip atpažinti poliaus eilę?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Jei <span class="math inline">f=\frac{\varphi}{\psi}</span>, <span
+class="math inline">\varphi(a)\ne0</span>, eilė lygi <span
+class="math inline">\psi</span> nulio eilei taške <span
+class="math inline">a</span> (kiek išvestinių lygios nuliui). Arba eilė
+yra mažiausias <span class="math inline">m</span>, su kuriuo <span
+class="math inline">(z-a)^mf</span> turi baigtinę nenulinę ribą.</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-08.html">8. Reziduumai</a> · <strong>pratybos:</strong> <a href="pratybos.html#p8">8 p.</a> <a href="pratybos.html#p9">9 p.</a></p>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="klausimas-09.html"><span>← 9 klausimas</span><strong>Koši teorema ir integralinė formulė</strong></a>
+  <a class="puslapis-kitas" href="klausimas-11.html"><span>11 klausimas →</span><strong>Begalinės sumos reziduumais</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz.js?v=2"></script>
+</body>
+</html>
