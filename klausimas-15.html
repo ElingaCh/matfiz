@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>15. Laplaso transformacija ir Melino formulė · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=12">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="25"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="12"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="12"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="12"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← Visi klausimai</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">III dalis · 15 klausimas iš 28</p>
+    <h1>Laplaso transformacija ir Melino formulė</h1>
+    <p class="hero-info">Laplaso transformacija: Rymano ir Melino formulė, kai kurių funkcijų vaizdai.</p>
+    <label class="egz-moku-zyme"><input type="checkbox" id="egz-moku" data-k="15"> Moku šį klausimą</label>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis" data-k="15">
+<div class="deze teorija"><div class="deze-antraste">Ką parašyti per egzaminą</div>
+<p><strong>Laplaso transformacija:</strong> originalas <span
+class="math inline">f(t)</span>, <span class="math inline">t\ge0</span>
+(<span class="math inline">f=0</span>, kai <span
+class="math inline">t&lt;0</span>), auga ne greičiau nei <span
+class="math inline">Me^{s_0t}</span>. Vaizdas: <span
+class="math display">F(p)=\int_0^\infty f(t)\,e^{-pt}\,dt,\qquad
+\operatorname{Re}p&gt;s_0;\qquad f(t)\ \dot=\ F(p).</span> <span
+class="math inline">F(p)</span> analizinė pusplokštumėje <span
+class="math inline">\operatorname{Re}p&gt;s_0</span> ir <span
+class="math inline">F\to0</span>, kai <span
+class="math inline">\operatorname{Re}p\to\infty</span>.</p>
+<p><strong>Rymano ir Melino (atvirkštinė) formulė:</strong> <span
+class="math display">f(t)=\frac1{2\pi
+i}\int_{\gamma-i\infty}^{\gamma+i\infty}F(p)\,e^{pt}\,dp,\qquad
+\gamma&gt;s_0 .</span> Kai <span class="math inline">F</span> turi tik
+polius ir <span class="math inline">F\to0</span>, kontūrą uždarome
+kairėje, todėl <span
+class="math inline">f(t)=\sum\operatorname{Res}\big[F(p)e^{pt}\big]</span>
+(visuose poliuose).</p>
+<p><strong>Pagrindiniai vaizdai:</strong> <span class="math display">1\
+\dot=\ \frac1p,\quad t^n\ \dot=\ \frac{n!}{p^{n+1}},\quad t^\mu\ \dot=\
+\frac{\Gamma(\mu+1)}{p^{\mu+1}},\quad e^{at}\ \dot=\ \frac1{p-a},\quad
+\sin\omega t\ \dot=\ \frac{\omega}{p^2+\omega^2},\quad \cos\omega t\
+\dot=\ \frac{p}{p^2+\omega^2},</span> <span
+class="math display">\operatorname{sh}\omega t\ \dot=\
+\frac{\omega}{p^2-\omega^2},\quad \operatorname{ch}\omega t\ \dot=\
+\frac{p}{p^2-\omega^2},\quad \theta(t)\ \dot=\ \frac1p,\quad \delta(t)\
+\dot=\ 1 .</span> <strong>Išvestinės:</strong> <span
+class="math inline">f&#39;\ \dot=\ pF-f(0)</span>, <span
+class="math inline">\ f&#39;&#39;\ \dot=\
+p^2F-pf(0)-f&#39;(0)</span>.</p>
+</div>
+<h2 id="issamiai">Išsamiai</h2>
+<p class="egz-pastaba">Pilnas išvedimas žingsniais. Pirmiausia pabandyk atkurti jį pati, tada pasitikrink.</p>
+<details class="egz-issamiai"><summary>Rodyti išsamų atsakymą</summary>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Kodėl reikia augimo sąlygos</div>
+<p>Jei <span class="math inline">|f|\le Me^{s_0t}</span>, tai <span
+class="math inline">|f e^{-pt}|\le
+Me^{-(\operatorname{Re}p-s_0)t}</span>, ir integralas konverguoja
+absoliučiai, kai <span
+class="math inline">\operatorname{Re}p&gt;s_0</span>. Pvz., <span
+class="math inline">e^{t^2}</span> neturi vaizdo.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Ryšys su Furjė transformacija</div>
+<p>Kai <span class="math inline">p=\gamma+i\omega</span>: <span
+class="math inline">F(\gamma+i\omega)=\int_0^\infty\big(f(t)e^{-\gamma
+t}\big)e^{-i\omega t}dt</span>, t. y. funkcijos <span
+class="math inline">f e^{-\gamma t}\theta(t)</span> Furjė vaizdas.
+Daugiklis <span class="math inline">e^{-\gamma t}</span> „užgesina“
+augimą, todėl Laplaso transformacija tinka ir augančioms funkcijoms.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Melino formulės išvedimas</div>
+<p>Taikome atvirkštinę Furjė formulę: <span
+class="math inline">f(t)e^{-\gamma t}=\frac1{2\pi}\int_{-\infty}^\infty
+F(\gamma+i\omega)e^{i\omega t}d\omega</span>. Padauginame iš <span
+class="math inline">e^{\gamma t}</span> ir keičiame <span
+class="math inline">p=\gamma+i\omega</span>, <span
+class="math inline">dp=i\,d\omega</span>: <span
+class="math display">f(t)=\frac1{2\pi
+i}\int_{\gamma-i\infty}^{\gamma+i\infty}F(p)e^{pt}dp .</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Tiesė <span class="math inline">\operatorname{Re}p=\gamma</span> turi
+būti dešiniau už visus <span class="math inline">F</span> ypatinguosius
+taškus. Tada, kai <span class="math inline">t&lt;0</span>, uždarius
+dešinėje gaunama <span class="math inline">f=0</span>, kaip ir turi
+būti.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Originalas reziduumais</div>
+<p>Kai <span class="math inline">t&gt;0</span>, <span
+class="math inline">|e^{pt}|=e^{t\operatorname{Re}p}</span> mažėja
+kairėje, o pagal Žordano lemą didelio lanko integralas nyksta, jei <span
+class="math inline">F\to0</span>. Todėl <span
+class="math inline">f(t)=\sum_k\operatorname*{Res}_{p_k}F(p)e^{pt}</span>.
+Pvz., <span class="math inline">F=\frac1{p^2+1}</span>: <span
+class="math inline">\operatorname*{Res}_{\pm i}=\frac{e^{\pm
+it}}{\pm2i}</span>, suma <span class="math inline">\sin t</span> ✓.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Pagrindinių vaizdų išvedimas</div>
+<p><span class="math inline">\int_0^\infty
+e^{at}e^{-pt}dt=\frac1{p-a}</span>. Iš jo per Oilerio formulę: <span
+class="math inline">\cos\omega t=\frac{e^{i\omega t}+e^{-i\omega t}}2\
+\dot=\ \frac12\big(\frac1{p-i\omega}+\frac1{p+i\omega}\big)=\frac
+p{p^2+\omega^2}</span>. <span class="math inline">t^\mu</span>: keitinys
+<span class="math inline">pt=s</span> duoda <span
+class="math inline">\frac{1}{p^{\mu+1}}\int_0^\infty s^\mu
+e^{-s}ds=\frac{\Gamma(\mu+1)}{p^{\mu+1}}</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">6. Išvestinės vaizdas</div>
+<p>Integruojame dalimis: <span class="math inline">\int_0^\infty
+f&#39;e^{-pt}dt=\big[fe^{-pt}\big]_0^\infty+p\int_0^\infty
+fe^{-pt}dt=-f(0)+pF</span>. Todėl pradinės sąlygos įeina į vaizdą
+automatiškai.</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div>
+<ul>
+<li>Laplaso originalas laikomas lygiu nuliui, kai <span
+class="math inline">t&lt;0</span>; <span class="math inline">\sin
+t</span> iš tikrųjų reiškia <span class="math inline">\theta(t)\sin
+t</span>.</li>
+<li>Tiesė <span class="math inline">\operatorname{Re}p=\gamma</span>
+dešiniau <strong>visų</strong> ypatingųjų taškų.</li>
+<li>Jei <span class="math inline">F</span> turi šakojimosi tašką (pvz.,
+<span class="math inline">\frac1{\sqrt p}</span>), reziduumų suma
+netinka: reikia kontūro su pjūviu.</li>
+<li><span class="math inline">t^\mu</span> formulė galioja, kai <span
+class="math inline">\mu&gt;-1</span>.</li>
+</ul>
+</div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti per pokalbį. Atsakyk garsiai arba raštu, tada atidenk atsakymą ir pažymėk, ar mokėjai. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnų vietų sąrašą</a>.</p>
+<div class="pok-k" data-pk="15.1"><p class="pok-q"><span class="pok-nr">15.1</span> Kodėl Laplaso transformacija tinka augančioms funkcijoms, o Furjė
+ne?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Daugiklis <span class="math inline">e^{-\gamma t}</span> su
+pakankamai dideliu <span class="math inline">\gamma</span> užgesina
+eksponentinį augimą. Laplaso vaizdas yra funkcijos <span
+class="math inline">f e^{-\gamma t}</span> Furjė vaizdas.</p></div></div>
+<div class="pok-k" data-pk="15.2"><p class="pok-q"><span class="pok-nr">15.2</span> Kodėl <span class="math inline">F(p)\to0</span>, kai <span
+class="math inline">p\to\infty</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Dideliam <span class="math inline">p</span> daugiklis <span
+class="math inline">e^{-pt}</span> greitai nyksta visur, išskyrus <span
+class="math inline">t\approx0</span>, todėl <span
+class="math inline">F\approx\frac{f(0)}{p}\to0</span>. Todėl, pvz.,
+<span class="math inline">F=p</span> negali būti įprastos funkcijos
+vaizdas (tai <span class="math inline">\delta&#39;</span>).</p></div></div>
+<div class="pok-k" data-pk="15.3"><p class="pok-q"><span class="pok-nr">15.3</span> Kodėl atvirkštinėje formulėje originalą gauname reziduumų suma?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Kai <span class="math inline">t&gt;0</span>, kontūrą uždarome kairėje
+(ten <span class="math inline">e^{pt}\to0</span>). Žordano lema
+užtikrina, kad lankas nieko neduoda, o reziduumų teorema duoda reziduumų
+sumą visuose poliuose.</p></div></div>
+<div class="pok-k" data-pk="15.4"><p class="pok-q"><span class="pok-nr">15.4</span> Kam lygus <span class="math inline">f(t)</span> trūkio taške pagal
+Melino formulę?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Kairės ir dešinės ribų vidurkiui, pvz., <span
+class="math inline">\theta(t)</span> taške <span
+class="math inline">t=0</span> gaunama <span
+class="math inline">\frac12</span>.</p></div></div>
+<div class="pok-k" data-pk="15.5"><p class="pok-q"><span class="pok-nr">15.5</span> Iš kur <span class="math inline">\delta(t)\ \dot=\ 1</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span
+class="math inline">\int_0^\infty\delta(t)e^{-pt}dt=e^0=1</span>
+(laikant, kad <span class="math inline">\delta</span> visa yra intervale
+<span class="math inline">[0,\infty)</span>). Tai suderinama su <span
+class="math inline">\theta&#39;=\delta</span> ir <span
+class="math inline">p\cdot\frac1p-\theta(0^-)=1</span>.</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-12.html">12. Laplaso transformacija</a> · <strong>pratybos:</strong> <a href="pratybos.html#p10">10 p.</a> <a href="pratybos.html#p11">11 p.</a></p>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="klausimas-14.html"><span>← 14 klausimas</span><strong>Furjė sąsūka</strong></a>
+  <a class="puslapis-kitas" href="klausimas-16.html"><span>16 klausimas →</span><strong>Vėlavimas, poslinkis, periodinė funkcija</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz.js?v=2"></script>
+</body>
+</html>

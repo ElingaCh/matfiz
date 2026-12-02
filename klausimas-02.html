@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2. Sferinė koordinačių sistema · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=12">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="25"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="12"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="12"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="12"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← Visi klausimai</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">I dalis · 2 klausimas iš 28</p>
+    <h1>Sferinė koordinačių sistema</h1>
+    <p class="hero-info">Tas pats <b>sferinėje</b> koordinačių sistemoje.</p>
+    <label class="egz-moku-zyme"><input type="checkbox" id="egz-moku" data-k="2"> Moku šį klausimą</label>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis" data-k="2">
+<div class="deze teorija"><div class="deze-antraste">Ką parašyti per egzaminą</div>
+<p>Bendroji dalis (kreivinės koordinatės, paviršiai, kreivės, Lamė
+koeficientai, <span class="math inline">ds^2</span>, <span
+class="math inline">dV</span>) tokia pati kaip 1 klausime.</p>
+<p><strong>Sferinė sistema</strong> <span
+class="math inline">(r,\theta,\varphi)</span>: <span
+class="math inline">x=r\sin\theta\cos\varphi</span>, <span
+class="math inline">y=r\sin\theta\sin\varphi</span>, <span
+class="math inline">z=r\cos\theta</span>; <span
+class="math inline">r\ge0</span>, <span
+class="math inline">0\le\theta\le\pi</span>, <span
+class="math inline">0\le\varphi&lt;2\pi</span>. Paviršiai: <span
+class="math inline">r=\text{const}</span> sfera, <span
+class="math inline">\theta=\text{const}</span> kūgis, <span
+class="math inline">\varphi=\text{const}</span> pusplokštumė. <span
+class="math display">h_r=1,\quad h_\theta=r,\quad
+h_\varphi=r\sin\theta,\qquad
+ds^2=dr^2+r^2d\theta^2+r^2\sin^2\theta\,d\varphi^2,\qquad
+dV=r^2\sin\theta\,dr\,d\theta\,d\varphi .</span></p>
+<p><strong>Operatoriai:</strong> <span class="math display">\nabla
+f=f_r\vec e_r+\frac1rf_\theta\vec
+e_\theta+\frac1{r\sin\theta}f_\varphi\vec e_\varphi,</span> <span
+class="math display">\operatorname{div}\vec
+a=\frac1{r^2}\frac{\partial(r^2a_r)}{\partial
+r}+\frac1{r\sin\theta}\frac{\partial(\sin\theta\,a_\theta)}{\partial\theta}+\frac1{r\sin\theta}\frac{\partial
+a_\varphi}{\partial\varphi},</span> <span class="math display">\Delta
+f=\frac1{r^2}\frac{\partial}{\partial r}\Big(r^2\frac{\partial
+f}{\partial
+r}\Big)+\frac1{r^2\sin\theta}\frac{\partial}{\partial\theta}\Big(\sin\theta\frac{\partial
+f}{\partial\theta}\Big)+\frac1{r^2\sin^2\theta}\frac{\partial^2f}{\partial\varphi^2},</span>
+<span class="math display">\operatorname{rot}\vec
+a=\frac1{r^2\sin\theta}\begin{vmatrix}\vec e_r&amp;r\vec
+e_\theta&amp;r\sin\theta\,\vec e_\varphi\\
+\partial_r&amp;\partial_\theta&amp;\partial_\varphi\\
+a_r&amp;ra_\theta&amp;r\sin\theta\,a_\varphi\end{vmatrix}.</span></p>
+</div>
+<h2 id="issamiai">Išsamiai</h2>
+<p class="egz-pastaba">Pilnas išvedimas žingsniais. Pirmiausia pabandyk atkurti jį pati, tada pasitikrink.</p>
+<details class="egz-issamiai"><summary>Rodyti išsamų atsakymą</summary>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Lamė koeficientai</div>
+<p><span class="math inline">\partial_r\vec
+r=(\sin\theta\cos\varphi,\sin\theta\sin\varphi,\cos\theta)</span>, ilgis
+<span class="math inline">1</span>. <span class="math inline">\
+\partial_\theta\vec
+r=r(\cos\theta\cos\varphi,\cos\theta\sin\varphi,-\sin\theta)</span>,
+ilgis <span class="math inline">r</span>. <span class="math inline">\
+\partial_\varphi\vec r=r\sin\theta(-\sin\varphi,\cos\varphi,0)</span>,
+ilgis <span class="math inline">r\sin\theta</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">h_\varphi=r\sin\theta</span>, nes sukantis
+apie <span class="math inline">z</span> ašį taškas juda apskritimu,
+kurio spindulys yra atstumas iki ašies <span
+class="math inline">\rho=r\sin\theta</span>.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Ortogonalumas</div>
+<p>Trys vektoriai <span class="math inline">\partial_r\vec
+r,\partial_\theta\vec r,\partial_\varphi\vec r</span> poromis statmeni
+(patikrinama skaliarinėmis sandaugomis), todėl <span
+class="math inline">ds^2=dr^2+r^2d\theta^2+r^2\sin^2\theta\,d\varphi^2</span>
+ir <span class="math inline">dV=h_rh_\theta
+h_\varphi\,dr\,d\theta\,d\varphi=r^2\sin\theta\,dr\,d\theta\,d\varphi</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Gradientas ir divergencija iš bendrų formulių</div>
+<p><span class="math inline">\nabla f=\sum\frac1{h_i}\partial_if\,\vec
+e_i</span>. Divergencijai: <span
+class="math inline">\operatorname{div}\vec
+a=\frac1{h_1h_2h_3}\sum\partial_i\big(\frac{H}{h_i}a_i\big)</span>,
+<span class="math inline">H=r^2\sin\theta</span>: <span
+class="math display">\frac1{r^2\sin\theta}\Big[\partial_r(r^2\sin\theta\,a_r)+\partial_\theta(r\sin\theta\,a_\theta)+\partial_\varphi(r\,a_\varphi)\Big],</span>
+iš kur, suprastinus, gaunama formulė iš santraukos.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Laplaso operatorius</div>
+<p><span class="math inline">\Delta f=\operatorname{div}\nabla f</span>
+su <span class="math inline">a_r=f_r</span>, <span
+class="math inline">a_\theta=\frac1rf_\theta</span>, <span
+class="math inline">a_\varphi=\frac{1}{r\sin\theta}f_\varphi</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Radiali dalis</div>
+<p>Jei <span class="math inline">f=f(r)</span>, lieka <span
+class="math inline">\Delta
+f=\frac1{r^2}(r^2f&#39;)&#39;=f&#39;&#39;+\frac2rf&#39;</span>. Pvz.,
+<span class="math inline">\Delta\frac1r=0</span>, kai <span
+class="math inline">r\ne0</span> (taškinio krūvio potencialas).</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div>
+<ul>
+<li>Mokykis vieną konvenciją: <span class="math inline">\theta</span>
+yra polinis kampas nuo <span class="math inline">z</span> ašies, <span
+class="math inline">\varphi</span> yra azimutas. Kitose knygose raidės
+sukeistos.</li>
+<li><span
+class="math inline">\frac1{r^2}\partial_r(r^2\partial_rf)=f_{rr}+\frac2rf_r</span>,
+ne <span class="math inline">f_{rr}+\frac1rf_r</span> (tai
+cilindrinė).</li>
+<li>Ties <span class="math inline">\theta=0,\pi</span> ir <span
+class="math inline">r=0</span> sistema išsigimsta (<span
+class="math inline">h_\varphi=0</span>).</li>
+<li><span class="math inline">dV</span> nepamiršk <span
+class="math inline">\sin\theta</span>: be jo sferos tūris neišeina <span
+class="math inline">\frac43\pi R^3</span>.</li>
+</ul>
+</div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti per pokalbį. Atsakyk garsiai arba raštu, tada atidenk atsakymą ir pažymėk, ar mokėjai. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnų vietų sąrašą</a>.</p>
+<div class="pok-k" data-pk="2.1"><p class="pok-q"><span class="pok-nr">2.1</span> Kodėl <span class="math inline">h_\varphi=r\sin\theta</span>, o ne
+<span class="math inline">r</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Nes <span class="math inline">\varphi</span> yra sukimas apie <span
+class="math inline">z</span> ašį, o taško atstumas iki ašies yra <span
+class="math inline">r\sin\theta</span>. Prie ašigalių (<span
+class="math inline">\theta\to0</span>) sukimas beveik nepajudina
+taško.</p></div></div>
+<div class="pok-k" data-pk="2.2"><p class="pok-q"><span class="pok-nr">2.2</span> Patikrink <span class="math inline">dV</span> suskaičiuodama rutulio
+tūrį.</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span class="math inline">\int_0^R
+r^2dr\int_0^\pi\sin\theta\,d\theta\int_0^{2\pi}d\varphi=\frac{R^3}3\cdot2\cdot2\pi=\frac43\pi
+R^3</span> ✓.</p></div></div>
+<div class="pok-k" data-pk="2.3"><p class="pok-q"><span class="pok-nr">2.3</span> Koks yra <span class="math inline">\Delta\frac1r</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span class="math inline">f=\frac1r</span>, <span
+class="math inline">f&#39;=-\frac1{r^2}</span>, <span
+class="math inline">r^2f&#39;=-1</span>, todėl <span
+class="math inline">(r^2f&#39;)&#39;=0</span> ir <span
+class="math inline">\Delta\frac1r=0</span>, kai <span
+class="math inline">r\ne0</span>. Visoje erdvėje <span
+class="math inline">\Delta\frac1r=-4\pi\delta(\vec r)</span>.</p></div></div>
+<div class="pok-k" data-pk="2.4"><p class="pok-q"><span class="pok-nr">2.4</span> Kuo skiriasi cilindrinė ir sferinė radiali Laplaso dalis?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Cilindrinė: <span
+class="math inline">\frac1r(rf&#39;)&#39;=f&#39;&#39;+\frac1rf&#39;</span>;
+sferinė: <span
+class="math inline">\frac1{r^2}(r^2f&#39;)&#39;=f&#39;&#39;+\frac2rf&#39;</span>.
+Skirtumas iš <span class="math inline">h_1h_2h_3</span>: <span
+class="math inline">r</span> prieš <span
+class="math inline">r^2\sin\theta</span>, t. y. paviršiaus plotas auga
+kaip <span class="math inline">r</span> arba kaip <span
+class="math inline">r^2</span>.</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-01.html">1. Kreivinės koordinatės</a> · <strong>pratybos:</strong> <a href="pratybos.html#p1">1 p.</a> <a href="pratybos.html#p2">2 p.</a> <a href="pratybos.html#p3">3 p.</a></p>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="klausimas-01.html"><span>← 1 klausimas</span><strong>Cilindrinė koordinačių sistema</strong></a>
+  <a class="puslapis-kitas" href="klausimas-03.html"><span>3 klausimas →</span><strong>Pirmos eilės DL</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz.js?v=2"></script>
+</body>
+</html>

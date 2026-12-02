@@ -90,6 +90,20 @@
       try { egz = JSON.parse(localStorage.getItem("matfiz-egz-klausimai") || "{}") || {}; } catch (e) {}
       egzSk.textContent = Object.keys(egz).filter(function (k) { return egz[k]; }).length;
     }
+    var silpSk = document.getElementById("silpnos-sk");
+    if (silpSk) {
+      var g = function (r) { try { return JSON.parse(localStorage.getItem(r) || "{}") || {}; } catch (e) { return {}; } };
+      var nep = g("matfiz-nepavyko"), isp = g("matfiz-isspresta"), pok = g("matfiz-egz-pokalbis"), mk = g("matfiz-egz-klausimai"), rk = g("matfiz-egz-kartojimas");
+      var sk = Object.keys(nep).filter(function (k) { return nep[k] && !isp[k]; }).length +
+               Object.keys(pok).filter(function (k) { return pok[k] === "n"; }).length;
+      var INT = [3, 7, 14], dabar = Date.now();
+      Object.keys(mk).forEach(function (k) {
+        if (!mk[k]) return;
+        var x = rk[k] || { t: typeof mk[k] === "number" ? mk[k] : 0, l: 0 };
+        if (x.l < INT.length && dabar - x.t >= INT[x.l] * 864e5) sk++;
+      });
+      silpSk.textContent = sk;
+    }
     pilnumas(document.getElementById("bendras-juosta"), viso, +document.body.dataset.uzduociu);
     var testi = document.getElementById("testi");
     if (viso > 0 && pirmaNebaigta) {

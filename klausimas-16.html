@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>16. Vėlavimas, poslinkis, periodinė funkcija · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=12">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="25"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="12"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="12"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="12"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← Visi klausimai</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">III dalis · 16 klausimas iš 28</p>
+    <h1>Vėlavimas, poslinkis, periodinė funkcija</h1>
+    <p class="hero-info">Laplaso transformacija: vėlavimo ir poslinkio teoremos, periodinės funkcijos vaizdas.</p>
+    <label class="egz-moku-zyme"><input type="checkbox" id="egz-moku" data-k="16"> Moku šį klausimą</label>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis" data-k="16">
+<div class="deze teorija"><div class="deze-antraste">Ką parašyti per egzaminą</div>
+<p>Kai <span class="math inline">f(t)\ \dot=\ F(p)</span>:</p>
+<ul>
+<li><strong>Vėlavimo teorema</strong> (<span
+class="math inline">a&gt;0</span>): <span
+class="math display">\theta(t-a)\,f(t-a)\ \dot=\ e^{-ap}F(p).</span>
+Daugyba iš <span class="math inline">e^{-ap}</span> vaizde reiškia, kad
+originalas pastumiamas į dešinę per <span class="math inline">a</span>
+ir iki <span class="math inline">t=a</span> lygus nuliui.</li>
+<li><strong>Poslinkio teorema</strong> (poslinkis vaizde): <span
+class="math display">e^{\alpha t}f(t)\ \dot=\ F(p-\alpha).</span> Pvz.,
+<span class="math inline">e^{\alpha t}\sin\omega t\ \dot=\
+\frac{\omega}{(p-\alpha)^2+\omega^2}</span>, <span
+class="math inline">te^{\alpha t}\ \dot=\
+\frac1{(p-\alpha)^2}</span>.</li>
+<li><strong>Periodinės funkcijos vaizdas:</strong> jei <span
+class="math inline">f(t+T)=f(t)</span>, <span
+class="math display">F(p)=\frac{1}{1-e^{-pT}}\int_0^Tf(t)\,e^{-pt}\,dt
+.</span></li>
+<li>Laiptinės ir impulsinės funkcijos užrašomos per <span
+class="math inline">\theta</span>: stačiakampis impulsas <span
+class="math inline">\theta(t)-\theta(t-a)\ \dot=\
+\frac{1-e^{-ap}}{p}</span>.</li>
+</ul>
+</div>
+<h2 id="issamiai">Išsamiai</h2>
+<p class="egz-pastaba">Pilnas išvedimas žingsniais. Pirmiausia pabandyk atkurti jį pati, tada pasitikrink.</p>
+<details class="egz-issamiai"><summary>Rodyti išsamų atsakymą</summary>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Vėlavimo teoremos įrodymas</div>
+<p><span
+class="math inline">\int_0^\infty\theta(t-a)f(t-a)e^{-pt}dt=\int_a^\infty
+f(t-a)e^{-pt}dt</span>. Keitinys <span class="math inline">s=t-a</span>:
+<span class="math inline">=\int_0^\infty
+f(s)e^{-p(s+a)}ds=e^{-pa}F(p)</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Daugiklis <span class="math inline">\theta(t-a)</span> būtinas: be jo
+<span class="math inline">f(t-a)</span>, kai <span
+class="math inline">0&lt;t&lt;a</span>, imtų reikšmes <span
+class="math inline">f</span> ties neigiamais argumentais, o vaizdas būtų
+kitoks.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Poslinkio teoremos įrodymas</div>
+<p><span class="math inline">\int_0^\infty e^{\alpha
+t}f(t)e^{-pt}dt=\int_0^\infty f(t)e^{-(p-\alpha)t}dt=F(p-\alpha)</span>,
+kai <span
+class="math inline">\operatorname{Re}(p-\alpha)&gt;s_0</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Periodinės funkcijos vaizdo išvedimas</div>
+<p>Skaidome integralą į periodus: <span
+class="math inline">F=\sum_{n=0}^\infty\int_{nT}^{(n+1)T}fe^{-pt}dt</span>.
+Kiekviename keičiame <span class="math inline">t=s+nT</span> ir
+naudojame <span class="math inline">f(s+nT)=f(s)</span>: <span
+class="math inline">\int_0^Tf(s)e^{-ps}ds\cdot e^{-npT}</span>.
+Geometrinė progresija: <span class="math inline">\sum
+e^{-npT}=\frac1{1-e^{-pT}}</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Pavyzdys: meandras</div>
+<p><span class="math inline">f=1</span>, kai <span
+class="math inline">0&lt;t&lt;a</span>, <span
+class="math inline">f=-1</span>, kai <span
+class="math inline">a&lt;t&lt;2a</span>, periodas <span
+class="math inline">2a</span>. <span
+class="math inline">\int_0^{2a}fe^{-pt}dt=\frac{(1-e^{-ap})^2}{p}</span>.
+Todėl <span
+class="math inline">F=\frac{(1-e^{-ap})^2}{p(1-e^{-2ap})}=\frac{1-e^{-ap}}{p(1+e^{-ap})}=\frac1p\operatorname{th}\frac{ap}2</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Pavyzdys: pavėluota eksponentė (11 pratybos)</div>
+<p><span class="math inline">f=\theta(t-a)e^{-b(t-a)}</span>: <span
+class="math inline">g=e^{-bt}\ \dot=\ \frac1{p+b}</span>, todėl <span
+class="math inline">F=\frac{e^{-ap}}{p+b}</span>.</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div>
+<ul>
+<li>Vėlavimas taikomas <span
+class="math inline">f(t-a)\theta(t-a)</span>, o ne <span
+class="math inline">f(t)\theta(t-a)</span>. Pastarajam pirmiausia
+perrašyk <span class="math inline">f(t)=f((t-a)+a)</span>.</li>
+<li>Vėlavimas originale ⇔ eksponentė vaizde; eksponentė originale ⇔
+poslinkis vaizde. Jų nesupainiok.</li>
+<li>Periodinės funkcijos formulėje integruojama per
+<strong>vieną</strong> periodą.</li>
+</ul>
+</div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti per pokalbį. Atsakyk garsiai arba raštu, tada atidenk atsakymą ir pažymėk, ar mokėjai. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnų vietų sąrašą</a>.</p>
+<div class="pok-k" data-pk="16.1"><p class="pok-q"><span class="pok-nr">16.1</span> Koks skirtumas tarp vėlavimo ir poslinkio teoremų?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Vėlavimas: originalo poslinkis <span class="math inline">t\to
+t-a</span> ⇔ vaizdo daugyba iš <span class="math inline">e^{-ap}</span>.
+Poslinkis: originalo daugyba iš <span class="math inline">e^{\alpha
+t}</span> ⇔ vaizdo poslinkis <span class="math inline">p\to
+p-\alpha</span>. Jos „dualios“.</p></div></div>
+<div class="pok-k" data-pk="16.2"><p class="pok-q"><span class="pok-nr">16.2</span> Kodėl vėlavimo teoremoje būtinas <span
+class="math inline">\theta(t-a)</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Laplaso originalas turi būti lygus nuliui, kol signalas „neįsijungė“.
+Be <span class="math inline">\theta</span> funkcija <span
+class="math inline">f(t-a)</span> intervale <span
+class="math inline">(0,a)</span> nebūtų nulinė, o integralas nuo <span
+class="math inline">0</span> duotų papildomą narį.</p></div></div>
+<div class="pok-k" data-pk="16.3"><p class="pok-q"><span class="pok-nr">16.3</span> Kaip gauti periodinės funkcijos vaizdo formulę?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Suskaidyti integralą į periodus, kiekviename pakeisti kintamąjį ir
+pastebėti, kad gaunama geometrinė progresija su daugikliu <span
+class="math inline">e^{-pT}</span>.</p></div></div>
+<div class="pok-k" data-pk="16.4"><p class="pok-q"><span class="pok-nr">16.4</span> Kaip atpažinti vėlavimą iš vaizdo?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Jei vaizde yra daugiklis <span class="math inline">e^{-ap}</span>,
+originalas „įsijungia“ tik nuo <span class="math inline">t=a</span>.
+Pavyzdžiui, <span class="math inline">\frac{e^{-2p}}{p^2}\ \dot=\
+(t-2)\theta(t-2)</span>.</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-12.html">12. Laplaso transformacija</a> · <strong>pratybos:</strong> <a href="pratybos.html#p11">11 p.</a></p>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="klausimas-15.html"><span>← 15 klausimas</span><strong>Laplaso transformacija ir Melino formulė</strong></a>
+  <a class="puslapis-kitas" href="klausimas-17.html"><span>17 klausimas →</span><strong>Laplaso sąsūka, vaizdo išvestinė ir integralas</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz.js?v=2"></script>
+</body>
+</html>

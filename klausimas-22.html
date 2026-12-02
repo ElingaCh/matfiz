@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>22. Kintamųjų atskyrimas, Laplaso lygtis · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=12">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="25"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="12"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="12"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="12"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← Visi klausimai</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">IV dalis · 22 klausimas iš 28</p>
+    <h1>Kintamųjų atskyrimas, Laplaso lygtis</h1>
+    <p class="hero-info">Kintamųjų atskyrimo (Furjė) metodas. Laplaso lygtis plokštumoje, Dirichlė ir Noimano uždaviniai.</p>
+    <label class="egz-moku-zyme"><input type="checkbox" id="egz-moku" data-k="22"> Moku šį klausimą</label>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis" data-k="22">
+<div class="deze teorija"><div class="deze-antraste">Ką parašyti per egzaminą</div>
+<p><strong>Kintamųjų atskyrimo (Furjė) metodas:</strong> ieškome
+sprendinių pavidalo <span class="math inline">u=X(x)Y(y)</span> (arba
+<span class="math inline">X(x)T(t)</span>). Lygtis suskyla į
+paprastąsias DL su atskyrimo konstanta <span
+class="math inline">\lambda</span>; iš kraštinių sąlygų gaunamas
+<strong>Šturmo ir Liuvilio uždavinys</strong> su tikrinėmis reikšmėmis
+<span class="math inline">\lambda_n</span> ir funkcijomis <span
+class="math inline">X_n</span>. Sprendinys yra eilutė <span
+class="math inline">u=\sum c_nX_nY_n</span>, o <span
+class="math inline">c_n</span> randami iš likusių sąlygų pagal
+ortogonalumą.</p>
+<p><strong>Laplaso lygtis</strong> <span
+class="math inline">u_{xx}+u_{yy}=0</span> (stacionari temperatūra,
+elektrostatinis potencialas).</p>
+<ul>
+<li><strong>Dirichlė uždavinys:</strong> duota <span
+class="math inline">u|_\Gamma=f</span>. Sprendinys vienintelis.</li>
+<li><strong>Noimano uždavinys:</strong> duota <span
+class="math inline">\partial_nu|_\Gamma=g</span>. Sprendžiamas tik, kai
+<span class="math inline">\oint_\Gamma g\,ds=0</span>, o sprendinys
+vienintelis iki konstantos.</li>
+</ul>
+<p><strong>Skritulys</strong> <span class="math inline">r&lt;R</span>,
+Dirichlė <span class="math inline">u(R,\varphi)=f(\varphi)</span>:
+polinėse koordinatėse <span
+class="math inline">u=R(r)\Phi(\varphi)</span> ⇒ <span
+class="math inline">\Phi&#39;&#39;+n^2\Phi=0</span> (periodiškumas ⇒
+<span class="math inline">n</span> sveikas), <span
+class="math inline">r^2R&#39;&#39;+rR&#39;-n^2R=0</span> ⇒ <span
+class="math inline">R=r^n</span> (aprėžtumas centre): <span
+class="math display">u(r,\varphi)=\frac{a_0}2+\sum_{n=1}^\infty\Big(\frac
+rR\Big)^n(a_n\cos n\varphi+b_n\sin n\varphi),</span> kur <span
+class="math inline">a_n,b_n</span> yra <span
+class="math inline">f</span> Furjė koeficientai. Suma duoda
+<strong>Puasono integralą</strong>: <span
+class="math display">u(r,\varphi)=\frac1{2\pi}\int_0^{2\pi}\frac{R^2-r^2}{R^2-2Rr\cos(\varphi-\alpha)+r^2}f(\alpha)\,d\alpha
+.</span></p>
+</div>
+<h2 id="issamiai">Išsamiai</h2>
+<p class="egz-pastaba">Pilnas išvedimas žingsniais. Pirmiausia pabandyk atkurti jį pati, tada pasitikrink.</p>
+<details class="egz-issamiai"><summary>Rodyti išsamų atsakymą</summary>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Atskyrimas stačiakampyje</div>
+<p><span class="math inline">0&lt;x&lt;a</span>, <span
+class="math inline">0&lt;y&lt;b</span>, <span
+class="math inline">u=0</span> ant trijų kraštinių, <span
+class="math inline">u(x,b)=f(x)</span>. Įstatę <span
+class="math inline">u=XY</span>: <span
+class="math inline">\frac{X&#39;&#39;}{X}=-\frac{Y&#39;&#39;}{Y}=-\lambda</span>.
+Kairė priklauso tik nuo <span class="math inline">x</span>, dešinė tik
+nuo <span class="math inline">y</span>, todėl abi lygios konstantai.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Jei <span class="math inline">g(x)=h(y)</span> visiems <span
+class="math inline">x,y</span>, tai pakeitus tik <span
+class="math inline">x</span>, dešinė nesikeičia, todėl <span
+class="math inline">g</span> pastovi.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Tikrinės funkcijos</div>
+<p><span class="math inline">X&#39;&#39;+\lambda X=0</span>, <span
+class="math inline">X(0)=X(a)=0</span> ⇒ <span
+class="math inline">X_n=\sin\frac{\pi nx}a</span>, <span
+class="math inline">\lambda_n=(\frac{\pi n}a)^2</span>. Tada <span
+class="math inline">Y&#39;&#39;-\lambda_nY=0</span>, <span
+class="math inline">Y(0)=0</span> ⇒ <span
+class="math inline">Y_n=\operatorname{sh}\frac{\pi ny}a</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Koeficientai</div>
+<p><span class="math inline">u=\sum c_n\sin\frac{\pi
+nx}a\operatorname{sh}\frac{\pi ny}a</span>. Iš <span
+class="math inline">u(x,b)=f</span>: <span
+class="math inline">c_n\operatorname{sh}\frac{\pi
+nb}a=\frac2a\int_0^af\sin\frac{\pi nx}adx</span> (ortogonalumas: <span
+class="math inline">\int_0^a\sin\frac{\pi nx}a\sin\frac{\pi mx}adx=\frac
+a2\delta_{nm}</span>).</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Skritulys: kodėl $n$ sveikas ir $R=r^n$</div>
+<p><span class="math inline">\Phi(\varphi+2\pi)=\Phi(\varphi)</span>
+reikalauja <span class="math inline">\Phi=\cos n\varphi,\sin
+n\varphi</span> su sveiku <span class="math inline">n</span>. Oilerio
+lygties <span class="math inline">r^2R&#39;&#39;+rR&#39;-n^2R=0</span>
+sprendiniai <span class="math inline">r^n</span> ir <span
+class="math inline">r^{-n}</span> (o <span
+class="math inline">n=0</span>: <span class="math inline">1</span>,
+<span class="math inline">\ln r</span>). Skritulio viduje <span
+class="math inline">r^{-n}</span> ir <span class="math inline">\ln
+r</span> neaprėžti centre, todėl atmetami. Išorei (<span
+class="math inline">r&gt;R</span>) atvirkščiai, imami <span
+class="math inline">r^{-n}</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Dirichlė vienatis</div>
+<p>Dviejų sprendinių skirtumas <span class="math inline">w</span>
+tenkina <span class="math inline">\Delta w=0</span>, <span
+class="math inline">w|_\Gamma=0</span>. Pagal maksimumo principą
+harmoninė funkcija ekstremumus įgyja ant krašto, todėl <span
+class="math inline">w\equiv0</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">6. Noimano suderinamumo sąlyga</div>
+<p>Iš Gauso teoremos <span class="math inline">\iint\Delta
+u\,dS=\oint\partial_nu\,ds</span>. Kai <span class="math inline">\Delta
+u=0</span>, būtina <span class="math inline">\oint g\,ds=0</span>: kiek
+šilumos įteka, tiek turi ištekėti, kad būsena būtų stacionari.</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div>
+<ul>
+<li>Atskyrimo konstantos ženklą parenkame taip, kad kraštinių sąlygų
+kryptimi gautume osciliuojančius sprendinius (sin, cos), o kita kryptimi
+eksponentes ar sh, ch.</li>
+<li>Skritulyje pamirštamas aprėžtumo reikalavimas, nulemiantis <span
+class="math inline">r^n</span>, o ne <span
+class="math inline">r^{-n}</span>.</li>
+<li>Noimano uždavinys be suderinamumo sąlygos sprendinio neturi; jo
+sprendinys nustatytas tik iki konstantos.</li>
+<li>Metodas reikalauja, kad sritis būtų „koordinatinė“ (stačiakampis,
+skritulys, žiedas ir pan.).</li>
+</ul>
+</div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti per pokalbį. Atsakyk garsiai arba raštu, tada atidenk atsakymą ir pažymėk, ar mokėjai. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnų vietų sąrašą</a>.</p>
+<div class="pok-k" data-pk="22.1"><p class="pok-q"><span class="pok-nr">22.1</span> Kodėl atskyrus kintamuosius abi pusės lygios konstantai?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Kairė priklauso tik nuo <span class="math inline">x</span>, dešinė
+tik nuo <span class="math inline">y</span>, o jos lygios visiems <span
+class="math inline">x</span> ir <span class="math inline">y</span>.
+Fiksavus <span class="math inline">y</span> ir keičiant <span
+class="math inline">x</span> gaunama, kad kairė pastovi.</p></div></div>
+<div class="pok-k" data-pk="22.2"><p class="pok-q"><span class="pok-nr">22.2</span> Kodėl Noimano uždaviniui reikia <span class="math inline">\oint
+g\,ds=0</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Iš Gauso teoremos <span
+class="math inline">\oint\partial_nu\,ds=\iint\Delta u=0</span>.
+Fizikiškai: stacionariai būsenai visas šilumos srautas pro kraštą turi
+būti lygus nuliui.</p></div></div>
+<div class="pok-k" data-pk="22.3"><p class="pok-q"><span class="pok-nr">22.3</span> Kodėl Dirichlė uždavinio sprendinys vienintelis?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Skirtumas <span class="math inline">w</span> harmoninis ir ant krašto
+lygus nuliui. Pagal maksimumo principą <span class="math inline">\max
+w</span> ir <span class="math inline">\min w</span> įgyjami ant krašto,
+todėl <span class="math inline">w\equiv0</span>.</p></div></div>
+<div class="pok-k" data-pk="22.4"><p class="pok-q"><span class="pok-nr">22.4</span> Ką reiškia Puasono integralas?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Harmoninės funkcijos reikšmė skritulio viduje yra krašto reikšmių
+svertinis vidurkis su teigiamu branduoliu. Centre (<span
+class="math inline">r=0</span>) tai paprastas vidurkis (vidutinės
+reikšmės teorema).</p></div></div>
+<div class="pok-k" data-pk="22.5"><p class="pok-q"><span class="pok-nr">22.5</span> Kodėl skritulyje imame <span class="math inline">r^n</span>, o ne
+<span class="math inline">r^{-n}</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Sprendinys turi būti aprėžtas centre. <span
+class="math inline">r^{-n}</span> ir <span class="math inline">\ln
+r</span> ten neaprėžti, todėl jų koeficientai lygūs nuliui.</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-15.html">15. Kintamųjų atskyrimas</a></p>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="klausimas-21.html"><span>← 21 klausimas</span><strong>D&#x27;Alambero formulė</strong></a>
+  <a class="puslapis-kitas" href="klausimas-23.html"><span>23 klausimas →</span><strong>Šturmo–Liuvilio uždavinys</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz.js?v=2"></script>
+</body>
+</html>

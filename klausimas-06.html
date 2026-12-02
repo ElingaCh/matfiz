@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6. Kraštinis uždavinys ir Gryno funkcija · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=12">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="25"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="12"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="12"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="12"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← Visi klausimai</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">I dalis · 6 klausimas iš 28</p>
+    <h1>Kraštinis uždavinys ir Gryno funkcija</h1>
+    <p class="hero-info">Kraštinis uždavinys ir Gryno funkcija.</p>
+    <label class="egz-moku-zyme"><input type="checkbox" id="egz-moku" data-k="6"> Moku šį klausimą</label>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis" data-k="6">
+<div class="deze teorija"><div class="deze-antraste">Ką parašyti per egzaminą</div>
+<p><strong>Kraštinis uždavinys:</strong> <span
+class="math inline">L[y]\equiv(p(x)y&#39;)&#39;+q(x)y=-f(x)</span>,
+<span class="math inline">a&lt;x&lt;b</span>, su kraštinėmis sąlygomis
+<span class="math inline">\alpha_1y(a)+\beta_1y&#39;(a)=0</span>, <span
+class="math inline">\alpha_2y(b)+\beta_2y&#39;(b)=0</span>. Skiriasi nuo
+Koši uždavinio: sąlygos dviejuose taškuose, todėl sprendinys gali
+neegzistuoti arba būti nevienintelis.</p>
+<p><strong>Gryno funkcija</strong> <span
+class="math inline">G(x,s)</span> yra sprendinys taškiniam šaltiniui:
+<span class="math inline">L_xG=-\delta(x-s)</span>. Savybės:</p>
+<ol type="1">
+<li>Kai <span class="math inline">x\ne s</span>, <span
+class="math inline">L_xG=0</span>.</li>
+<li><span class="math inline">G</span> tenkina kraštines sąlygas ties
+<span class="math inline">x=a</span> ir <span
+class="math inline">x=b</span>.</li>
+<li><span class="math inline">G</span> <strong>tolydi</strong> ties
+<span class="math inline">x=s</span>.</li>
+<li>Išvestinė ties <span class="math inline">x=s</span> turi
+<strong>šuolį</strong>: <span class="math inline">\
+G_x(s+0,s)-G_x(s-0,s)=-\dfrac1{p(s)}</span>.</li>
+</ol>
+<p><strong>Sprendinys:</strong> <span
+class="math inline">y(x)=\displaystyle\int_a^bG(x,s)f(s)\,ds</span>.</p>
+<p><strong>Konstrukcija:</strong> <span class="math inline">y_1</span>
+tenkina kairę sąlygą, <span class="math inline">y_2</span> dešinę; tada
+<span
+class="math display">G(x,s)=-\frac1{p\,W}\begin{cases}y_1(x)\,y_2(s),&amp;x\le
+s,\\ y_1(s)\,y_2(x),&amp;x\ge s,\end{cases}\qquad
+pW=p(y_1y_2&#39;-y_1&#39;y_2)=\text{const}.</span> Egzistuoja, kai
+homogeninis uždavinys turi tik nulinį sprendinį. Saviadjunguotam
+operatoriui <span class="math inline">G(x,s)=G(s,x)</span>
+(simetrija).</p>
+</div>
+<h2 id="issamiai">Išsamiai</h2>
+<p class="egz-pastaba">Pilnas išvedimas žingsniais. Pirmiausia pabandyk atkurti jį pati, tada pasitikrink.</p>
+<details class="egz-issamiai"><summary>Rodyti išsamų atsakymą</summary>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Kodėl $G$ yra „atsakas į taškinį šaltinį“</div>
+<p>Jei <span class="math inline">L_xG=-\delta(x-s)</span>, tai <span
+class="math inline">y=\int G(x,s)f(s)ds</span> tenkina <span
+class="math inline">L[y]=\int
+L_xG\,f(s)ds=-\int\delta(x-s)f(s)ds=-f(x)</span>, o kraštines sąlygas
+tenkina, nes jas tenkina <span class="math inline">G</span>. Taigi <span
+class="math inline">f</span> išskaidoma į taškinius šaltinius, ir jų
+atsakai sudedami (superpozicija).</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Šuolio sąlyga</div>
+<p>Suintegruojame <span
+class="math inline">(pG_x)&#39;+qG=-\delta(x-s)</span> per <span
+class="math inline">[s-\varepsilon,s+\varepsilon]</span>: <span
+class="math inline">pG_x\big|_{s-\varepsilon}^{s+\varepsilon}+\int
+qG=-1</span>. Kai <span class="math inline">\varepsilon\to0</span>,
+integralas nyksta (nes <span class="math inline">G</span> aprėžta),
+lieka <span class="math inline">p(s)[G_x]=-1</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Jei <span class="math inline">G</span> turėtų šuolį, <span
+class="math inline">G_x</span> turėtų <span
+class="math inline">\delta</span>, o <span
+class="math inline">G&#39;&#39;</span> turėtų <span
+class="math inline">\delta&#39;</span>, kurio dešinėje nėra. Todėl <span
+class="math inline">G</span> tolydi, o šuolį turi tik <span
+class="math inline">G_x</span>.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Konstrukcija</div>
+<p>Kairėje (<span class="math inline">x&lt;s</span>) <span
+class="math inline">G=A\,y_1(x)</span>, dešinėje <span
+class="math inline">G=B\,y_2(x)</span> (taip kraštinės sąlygos
+tenkinamos automatiškai). Tolydumas: <span
+class="math inline">Ay_1(s)=By_2(s)</span>, todėl imame <span
+class="math inline">A=\kappa\,y_2(s)</span>, <span
+class="math inline">B=\kappa\,y_1(s)</span>. Šuolis: <span
+class="math inline">By_2&#39;(s)-Ay_1&#39;(s)=\kappa\,(y_1y_2&#39;-y_1&#39;y_2)(s)=\kappa
+W(s)=-\frac1{p(s)}</span>, todėl <span
+class="math inline">\kappa=-\dfrac1{p(s)W(s)}</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">(pW)&#39;=0</span> saviadjunguotai lygčiai,
+todėl <span class="math inline">p(s)W(s)</span> nepriklauso nuo <span
+class="math inline">s</span> ir <span class="math inline">G</span>
+simetriška.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Pavyzdys</div>
+<p><span class="math inline">y&#39;&#39;=-f</span>, <span
+class="math inline">y(0)=y(1)=0</span>. <span
+class="math inline">y_1=x</span>, <span
+class="math inline">y_2=1-x</span>, <span
+class="math inline">p=1</span>, <span
+class="math inline">W=x(-1)-1\cdot(1-x)=-1</span>, <span
+class="math inline">\kappa=-\frac1{pW}=1</span>: <span
+class="math display">G(x,s)=\begin{cases}x(1-s),&amp;x\le s\\
+s(1-x),&amp;x\ge s\end{cases}.</span> Patikrinimas: <span
+class="math inline">G_x(s+0)-G_x(s-0)=-s-(1-s)=-1</span> ✓. Kai <span
+class="math inline">f=1</span>: <span
+class="math inline">y=\int_0^1G\,ds=\frac{x(1-x)}2</span>, o tai tenkina
+<span class="math inline">y&#39;&#39;=-1</span> ✓.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Kada Gryno funkcijos nėra</div>
+<p>Jei homogeninis uždavinys turi nenulinį sprendinį (pvz., <span
+class="math inline">y&#39;&#39;+\pi^2y=0</span>, <span
+class="math inline">y(0)=y(1)=0</span> turi <span
+class="math inline">\sin\pi x</span>), tai <span
+class="math inline">y_1</span> ir <span class="math inline">y_2</span>
+proporcingos, <span class="math inline">W=0</span>, ir <span
+class="math inline">G</span> neegzistuoja. Tada nehomogeninis uždavinys
+sprendžiamas tik su sąlyga, kad <span class="math inline">f</span>
+ortogonali tam sprendiniui.</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div>
+<ul>
+<li>Ženklų konvencija: kai kur <span class="math inline">L[y]=f</span>,
+kai kur <span class="math inline">L[y]=-f</span>. Nuo to priklauso
+šuolio ženklas. Laikykis vienos ir patikrink paprastu pavyzdžiu.</li>
+<li><span class="math inline">y_1</span> turi tenkinti
+<strong>kairę</strong>, <span class="math inline">y_2</span>
+<strong>dešinę</strong> sąlygą, ne atvirkščiai.</li>
+<li>Nehomogeninės kraštinės sąlygos pirmiausia perkeliamos į dešinę pusę
+(atimant funkciją, tenkinančią sąlygas).</li>
+</ul>
+</div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti per pokalbį. Atsakyk garsiai arba raštu, tada atidenk atsakymą ir pažymėk, ar mokėjai. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnų vietų sąrašą</a>.</p>
+<div class="pok-k" data-pk="6.1"><p class="pok-q"><span class="pok-nr">6.1</span> Kodėl Gryno funkcija tolydi, bet jos išvestinė turi šuolį?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Lygtyje <span class="math inline">(pG&#39;)&#39;+qG=-\delta</span>
+dešinėje yra <span class="math inline">\delta</span>. Ją gali duoti tik
+<span class="math inline">G&#39;&#39;</span>, jei <span
+class="math inline">G&#39;</span> turi šuolį. Jei pati <span
+class="math inline">G</span> turėtų šuolį, <span
+class="math inline">G&#39;&#39;</span> turėtų <span
+class="math inline">\delta&#39;</span>, kurio nėra.</p></div></div>
+<div class="pok-k" data-pk="6.2"><p class="pok-q"><span class="pok-nr">6.2</span> Kokia fizikinė Gryno funkcijos prasmė?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Stygos pavyzdyje tai įlinkis taške <span
+class="math inline">x</span>, kai taške <span
+class="math inline">s</span> pridėta vienetinė jėga. Bet kokią apkrovą
+<span class="math inline">f</span> galima laikyti taškinių jėgų suma,
+todėl <span class="math inline">y=\int G(x,s)f(s)ds</span>.</p></div></div>
+<div class="pok-k" data-pk="6.3"><p class="pok-q"><span class="pok-nr">6.3</span> Kodėl <span class="math inline">G(x,s)=G(s,x)</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Operatorius <span class="math inline">(py&#39;)&#39;+qy</span> yra
+saviadjunguotas, o <span class="math inline">pW</span> pastovus.
+Fizikiškai: jėga taške <span class="math inline">s</span> taške <span
+class="math inline">x</span> sukelia tokį pat įlinkį kaip jėga taške
+<span class="math inline">x</span> taške <span
+class="math inline">s</span> (abipusiškumas).</p></div></div>
+<div class="pok-k" data-pk="6.4"><p class="pok-q"><span class="pok-nr">6.4</span> Kada kraštinis uždavinys neturi Gryno funkcijos?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Kai homogeninis uždavinys turi nenulinį sprendinį (pvz., <span
+class="math inline">\lambda</span> yra tikrinė reikšmė). Tada <span
+class="math inline">y_1\parallel y_2</span>, <span
+class="math inline">W=0</span>, o sprendinys egzistuoja tik tada, kai
+<span class="math inline">f</span> ortogonali tam sprendiniui (Fredholmo
+alternatyva).</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-04.html">4. Gryno funkcija</a></p>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="klausimas-05.html"><span>← 5 klausimas</span><strong>Antros eilės tiesinės DL: metodai</strong></a>
+  <a class="puslapis-kitas" href="klausimas-07.html"><span>7 klausimas →</span><strong>Paprastųjų DL sistemos</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz.js?v=2"></script>
+</body>
+</html>

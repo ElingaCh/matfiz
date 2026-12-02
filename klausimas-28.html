@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>28. Lūžio taškai: Vejerštraso ir Erdmano sąlygos · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=12">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="25"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="12"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="12"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="12"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← Visi klausimai</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">V dalis · 28 klausimas iš 28</p>
+    <h1>Lūžio taškai: Vejerštraso ir Erdmano sąlygos</h1>
+    <p class="hero-info">Ekstremalės su lūžio taškais; Vejerštraso ir Erdmano sąlygos.</p>
+    <label class="egz-moku-zyme"><input type="checkbox" id="egz-moku" data-k="28"> Moku šį klausimą</label>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis" data-k="28">
+<div class="deze teorija"><div class="deze-antraste">Ką parašyti per egzaminą</div>
+<p><strong>Lūžio taškai.</strong> Kartais ekstremalės klasėje <span
+class="math inline">C^1</span> nėra, bet yra <strong>dalimis
+glodi</strong> ekstremalė: tolydi kreivė, kurios <span
+class="math inline">y&#39;</span> taške <span
+class="math inline">x=c</span> turi šuolį. Kiekvienoje dalyje ji tenkina
+Eulerio lygtį.</p>
+<p><strong>Vejerštraso ir Erdmano sąlygos</strong> lūžio taške <span
+class="math inline">c</span>: <span
+class="math display">F_{y&#39;}\big|_{c-0}=F_{y&#39;}\big|_{c+0},\qquad
+\big(F-y&#39;F_{y&#39;}\big)\big|_{c-0}=\big(F-y&#39;F_{y&#39;}\big)\big|_{c+0}.</span>
+Kartu su tolydumu <span class="math inline">y(c-0)=y(c+0)</span> jos
+duoda tiek lygčių, kiek reikia papildomoms konstantoms ir taškui <span
+class="math inline">c</span> rasti.</p>
+<p>Fizikiniu požiūriu: impulsas <span
+class="math inline">p=F_{y&#39;}</span> ir Hamiltono funkcija <span
+class="math inline">\mathcal H=y&#39;F_{y&#39;}-F</span> lūžio taške yra
+tolydūs.</p>
+<p><strong>Būtina lūžio sąlyga:</strong> jei <span
+class="math inline">F_{y&#39;y&#39;}\neq0</span> visur, lūžio taškų
+nėra. Lūžis įmanomas tik ten, kur <span
+class="math inline">F_{y&#39;y&#39;}=0</span> (pvz. <span
+class="math inline">F</span> tiesinė pagal <span
+class="math inline">y&#39;</span> ar ne iškiloji).</p>
+</div>
+<h2 id="issamiai">Išsamiai</h2>
+<p class="egz-pastaba">Pilnas išvedimas žingsniais. Pirmiausia pabandyk atkurti jį pati, tada pasitikrink.</p>
+<details class="egz-issamiai"><summary>Rodyti išsamų atsakymą</summary>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Uždavinio sudarymas</div>
+<p><span class="math inline">J=\int_a^cF\,dx+\int_c^bF\,dx</span>, kur
+<span class="math inline">c</span> irgi kinta. Kiekvienai daliai tai
+uždavinys su <strong>judamu</strong> galu taške <span
+class="math inline">(c,y(c))</span>, todėl kiekviena dalis tenkina
+Eulerio lygtį, o lūžio taške atsiranda ribiniai nariai.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Judamo galo variacija</div>
+<p>Jei dešinysis galas pasislenka per <span class="math inline">\delta
+x</span>, <span class="math inline">\delta y</span>, tai <span
+class="math display">\delta
+J=\int\Big(F_y-\frac{d}{dx}F_{y&#39;}\Big)\eta\,dx+\Big[F_{y&#39;}\,\delta
+y+\big(F-y&#39;F_{y&#39;}\big)\delta x\Big]_{\text{gale}} .</span>
+Kairėje daliai lūžio taškas yra dešinysis galas (ženklas <span
+class="math inline">+</span>), dešinėje daliai kairysis (ženklas <span
+class="math inline">-</span>).</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Pasislinkus galui pagal <span class="math inline">x</span>,
+integralas pasikeičia per <span class="math inline">F\,\delta x</span>.
+Bet tada <span class="math inline">y</span> gale pasikeičia ne tik per
+<span class="math inline">\eta</span>, bet ir per <span
+class="math inline">y&#39;\delta x</span>, todėl atsiranda <span
+class="math inline">-y&#39;F_{y&#39;}\delta x</span>.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Sąlygų išvedimas</div>
+<p>Eulerio lygtis abiejose dalyse, todėl lieka tik ribiniai nariai lūžio
+taške: <span
+class="math display">\Big(F_{y&#39;}\big|_{c-0}-F_{y&#39;}\big|_{c+0}\Big)\delta
+y+\Big((F-y&#39;F_{y&#39;})\big|_{c-0}-(F-y&#39;F_{y&#39;})\big|_{c+0}\Big)\delta
+x=0 .</span> <span class="math inline">\delta x</span> ir <span
+class="math inline">\delta y</span> nepriklausomi, todėl abu skliaustai
+lygūs nuliui.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Pavyzdys</div>
+<p><span class="math inline">J=\int_0^2y&#39;^2(1-y&#39;)^2dx</span>,
+<span class="math inline">y(0)=0</span>, <span
+class="math inline">y(2)=1</span>. <span
+class="math inline">F=y&#39;^2(1-y&#39;)^2\ge0</span>, ir <span
+class="math inline">F=0</span>, kai <span
+class="math inline">y&#39;=0</span> arba <span
+class="math inline">y&#39;=1</span>. Laužtė: <span
+class="math inline">y=x</span> intervale <span
+class="math inline">[0,1]</span>, <span class="math inline">y=1</span>
+intervale <span class="math inline">[1,2]</span> (ar kita tvarka) duoda
+<span class="math inline">J=0</span>, t. y. minimumą. Tikrinimas: <span
+class="math inline">F_{y&#39;}=2y&#39;(1-y&#39;)(1-2y&#39;)</span> yra
+<span class="math inline">0</span> abiem pusėse; <span
+class="math inline">F-y&#39;F_{y&#39;}=0</span> abiem pusėse. Sąlygos
+tenkinamos. Glodi ekstremalė <span class="math inline">y=x/2</span>
+duoda <span
+class="math inline">J=2\cdot\frac14\cdot\frac14=\frac18&gt;0</span>.</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div>
+<ul>
+<li>Lūžio taške tolydi pati <span class="math inline">y</span>, bet ne
+<span class="math inline">y&#39;</span>.</li>
+<li>Dvi sąlygos: <span class="math inline">F_{y&#39;}</span> tolydi ir
+<span class="math inline">F-y&#39;F_{y&#39;}</span> tolydi. Viena be
+kitos nepakanka.</li>
+<li>Jei <span class="math inline">F_{y&#39;y&#39;}\neq0</span>, iš <span
+class="math inline">F_{y&#39;}</span> tolydumo išplaukia <span
+class="math inline">y&#39;</span> tolydumas, todėl lūžio nėra (pvz.
+<span class="math inline">F=\sqrt{1+y&#39;^2}</span>: trumpiausia kreivė
+laužtė būti negali).</li>
+<li>Ženklas: <span class="math inline">F-y&#39;F_{y&#39;}</span> ir
+<span class="math inline">y&#39;F_{y&#39;}-F</span> abu tinka (skiriasi
+tik ženklu), bet būk nuoseklus.</li>
+</ul>
+</div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti per pokalbį. Atsakyk garsiai arba raštu, tada atidenk atsakymą ir pažymėk, ar mokėjai. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnų vietų sąrašą</a>.</p>
+<div class="pok-k" data-pk="28.1"><p class="pok-q"><span class="pok-nr">28.1</span> Suformuluok Vejerštraso ir Erdmano sąlygas.</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Lūžio taške <span class="math inline">c</span> tolydžios <span
+class="math inline">F_{y&#39;}</span> ir <span
+class="math inline">F-y&#39;F_{y&#39;}</span>: jų reikšmės iš kairės ir
+iš dešinės sutampa.</p></div></div>
+<div class="pok-k" data-pk="28.2"><p class="pok-q"><span class="pok-nr">28.2</span> Iš kur jos gaunamos?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Abi dalys yra uždaviniai su judamu galu lūžio taške. Ribinis narys
+<span class="math inline">F_{y&#39;}\delta y+(F-y&#39;F_{y&#39;})\delta
+x</span> turi išnykti su bet kokiais <span class="math inline">\delta
+x</span>, <span class="math inline">\delta y</span>, todėl abu
+koeficientai turi būti tolydūs.</p></div></div>
+<div class="pok-k" data-pk="28.3"><p class="pok-q"><span class="pok-nr">28.3</span> Kada lūžio taškų būti negali?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Kai <span class="math inline">F_{y&#39;y&#39;}\neq0</span>: tada
+<span class="math inline">F_{y&#39;}</span> griežtai monotoniška pagal
+<span class="math inline">y&#39;</span>, ir jos tolydumas reiškia <span
+class="math inline">y&#39;</span> tolydumą.</p></div></div>
+<div class="pok-k" data-pk="28.4"><p class="pok-q"><span class="pok-nr">28.4</span> Ar trumpiausia kreivė gali turėti lūžį?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Ne. <span class="math inline">F=\sqrt{1+y&#39;^2}</span>, <span
+class="math inline">F_{y&#39;y&#39;}=(1+y&#39;^2)^{-3/2}&gt;0</span>,
+todėl lūžio nėra.</p></div></div>
+<div class="pok-k" data-pk="28.5"><p class="pok-q"><span class="pok-nr">28.5</span> Pateik ekstremalės su lūžiu pavyzdį.</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span class="math inline">\int_0^2y&#39;^2(1-y&#39;)^2dx</span>,
+<span class="math inline">y(0)=0</span>, <span
+class="math inline">y(2)=1</span>: laužtė su <span
+class="math inline">y&#39;=1</span> ir <span
+class="math inline">y&#39;=0</span> dalimis duoda <span
+class="math inline">J=0</span>, o abi sąlygos tenkinamos (<span
+class="math inline">F_{y&#39;}=0</span>, <span
+class="math inline">F-y&#39;F_{y&#39;}=0</span> abiem pusėse).</p></div></div>
+<div class="pok-k" data-pk="28.6"><p class="pok-q"><span class="pok-nr">28.6</span> Ką fizikiškai reiškia šios sąlygos?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Impulsas <span class="math inline">p=F_{y&#39;}</span> ir energija
+<span class="math inline">\mathcal H=y&#39;F_{y&#39;}-F</span> lūžio
+taške nešoka.</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-19.html">19. Judamieji rėžiai</a></p>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="klausimas-27.html"><span>← 27 klausimas</span><strong>Stygos variacinis principas</strong></a>
+  <a class="puslapis-kitas" href="silpnos-vietos.html"><span>Toliau →</span><strong>Silpnos vietos</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz.js?v=2"></script>
+</body>
+</html>

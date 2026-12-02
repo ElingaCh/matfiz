@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11. Begalinės sumos reziduumais · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=12">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="25"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="12"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="12"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="12"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← Visi klausimai</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">II dalis · 11 klausimas iš 28</p>
+    <h1>Begalinės sumos reziduumais</h1>
+    <p class="hero-info">Begalinių sumų skaičiavimas reziduumais.</p>
+    <label class="egz-moku-zyme"><input type="checkbox" id="egz-moku" data-k="11"> Moku šį klausimą</label>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis" data-k="11">
+<div class="deze teorija"><div class="deze-antraste">Ką parašyti per egzaminą</div>
+<p><strong>Idėja:</strong> surasti funkciją, kurios reziduumai
+sveikuosiuose taškuose <span class="math inline">z=n</span> lygūs <span
+class="math inline">f(n)</span>. Tokia yra <span
+class="math inline">\pi\operatorname{ctg}\pi z</span>: jos poliai <span
+class="math inline">z=n</span> pirmos eilės, <span
+class="math inline">\operatorname*{Res}_{z=n}\pi\operatorname{ctg}\pi
+z=1</span>.</p>
+<p><strong>Formulės</strong> (kai <span class="math inline">f</span>
+racionali, vardiklio laipsnis bent 2 didesnis, ir <span
+class="math inline">f</span> polių <span class="math inline">z_k</span>
+nėra sveikuose taškuose): <span
+class="math display">\sum_{n=-\infty}^{\infty}f(n)=-\sum_k\operatorname*{Res}_{z=z_k}\big[\pi\operatorname{ctg}(\pi
+z)\,f(z)\big],</span> <span
+class="math display">\sum_{n=-\infty}^{\infty}(-1)^nf(n)=-\sum_k\operatorname*{Res}_{z=z_k}\Big[\frac{\pi}{\sin\pi
+z}\,f(z)\Big].</span></p>
+<p><strong>Pavyzdys:</strong> <span
+class="math inline">\displaystyle\sum_{n=-\infty}^\infty\frac1{n^2+a^2}=\frac\pi
+a\operatorname{cth}(\pi a)</span>, ir todėl <span
+class="math inline">\displaystyle\sum_{n=1}^\infty\frac1{n^2}=\frac{\pi^2}6</span>
+(riba <span class="math inline">a\to0</span>).</p>
+<p>Jei <span class="math inline">f</span> lyginė, <span
+class="math inline">\sum_{n=1}^\infty
+f(n)=\frac12\Big(\sum_{-\infty}^\infty f(n)-f(0)\Big)</span>.</p>
+</div>
+<h2 id="issamiai">Išsamiai</h2>
+<p class="egz-pastaba">Pilnas išvedimas žingsniais. Pirmiausia pabandyk atkurti jį pati, tada pasitikrink.</p>
+<details class="egz-issamiai"><summary>Rodyti išsamų atsakymą</summary>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Reziduumai sveikuosiuose taškuose</div>
+<p><span class="math inline">\pi\operatorname{ctg}\pi z=\frac{\pi\cos\pi
+z}{\sin\pi z}</span>; <span class="math inline">\sin\pi z</span> nulis
+taške <span class="math inline">n</span> pirmos eilės, <span
+class="math inline">(\sin\pi z)&#39;=\pi\cos\pi z</span>. Todėl <span
+class="math inline">\operatorname{Res}=\frac{\pi\cos\pi n}{\pi\cos\pi
+n}=1</span>. Panašiai <span
+class="math inline">\operatorname*{Res}_{z=n}\frac\pi{\sin\pi
+z}=\frac{\pi}{\pi\cos\pi n}=(-1)^n</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Kontūras</div>
+<p>Imame kvadratą <span class="math inline">C_N</span> su viršūnėmis
+<span class="math inline">(\pm(N+\frac12),\pm(N+\frac12))</span>, kuris
+eina tarp sveikųjų taškų. Pagal reziduumų teoremą <span
+class="math display">\frac1{2\pi i}\oint_{C_N}\pi\operatorname{ctg}(\pi
+z)f(z)dz=\sum_{|n|\le N}f(n)+\sum_{z_k\in
+C_N}\operatorname*{Res}_{z_k}[\pi\operatorname{ctg}\pi z\,f].</span></p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Kodėl integralas nyksta</div>
+<p>Ant <span class="math inline">C_N</span> funkcija <span
+class="math inline">|\operatorname{ctg}\pi z|</span> aprėžta konstanta,
+nepriklausančia nuo <span class="math inline">N</span> (kontūras nueina
+toli nuo polių). Jei <span class="math inline">|f|\le\frac
+M{|z|^2}</span>, integralas <span
+class="math inline">\le\frac{M&#39;}{N^2}\cdot8N\to0</span>. Lieka: suma
++ reziduumai <span class="math inline">f</span> poliuose <span
+class="math inline">=0</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Todėl formulėje yra <strong>minusas</strong>: sumą išreiškiame per
+<span class="math inline">f</span> polių reziduumus, perkėlę juos į kitą
+pusę.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Pavyzdys</div>
+<p><span class="math inline">f=\frac1{z^2+a^2}</span>, poliai <span
+class="math inline">\pm ia</span>. <span
+class="math inline">\operatorname*{Res}_{ia}\frac{\pi\operatorname{ctg}\pi
+z}{z^2+a^2}=\frac{\pi\operatorname{ctg}(i\pi a)}{2ia}</span>. Kadangi
+<span
+class="math inline">\operatorname{ctg}(ix)=-i\operatorname{cth}x</span>,
+tai reziduumas lygus <span
+class="math inline">-\frac{\pi\operatorname{cth}\pi a}{2a}</span>; taške
+<span class="math inline">-ia</span> tas pats. Suma: <span
+class="math inline">-2\cdot\big(-\frac{\pi\operatorname{cth}\pi
+a}{2a}\big)=\frac\pi a\operatorname{cth}\pi a</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. $\zeta(2)$</div>
+<p><span
+class="math inline">\sum_{n\ge1}\frac1{n^2+a^2}=\frac12\big(\frac\pi
+a\operatorname{cth}\pi a-\frac1{a^2}\big)</span>. Kai <span
+class="math inline">a\to0</span>: <span
+class="math inline">\operatorname{cth}x\approx\frac1x+\frac x3</span>,
+todėl <span class="math inline">\frac\pi a\operatorname{cth}\pi
+a\approx\frac1{a^2}+\frac{\pi^2}3</span>, ir suma <span
+class="math inline">\to\frac{\pi^2}6</span>.</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div>
+<ul>
+<li>Pamirštamas minusas formulėje.</li>
+<li>Jei <span class="math inline">f</span> turi polių sveikame taške
+(pvz., <span class="math inline">\frac1{n^2}</span> ties <span
+class="math inline">0</span>), tas narys sumoje praleidžiamas, o
+reziduumas tame taške skaičiuojamas kartu (jis aukštesnės eilės).</li>
+<li>Formulė duoda sumą nuo <span class="math inline">-\infty</span> iki
+<span class="math inline">\infty</span>; sumai nuo 1 reikia lyginumo ir
+atskirai <span class="math inline">f(0)</span>.</li>
+<li>Alternuojančiai sumai imama <span
+class="math inline">\frac{\pi}{\sin\pi z}</span>, ne <span
+class="math inline">\pi\operatorname{ctg}</span>.</li>
+</ul>
+</div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti per pokalbį. Atsakyk garsiai arba raštu, tada atidenk atsakymą ir pažymėk, ar mokėjai. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnų vietų sąrašą</a>.</p>
+<div class="pok-k" data-pk="11.1"><p class="pok-q"><span class="pok-nr">11.1</span> Kodėl pasirenkama būtent <span
+class="math inline">\pi\operatorname{ctg}\pi z</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Ji turi pirmos eilės polius visuose sveikuose taškuose su reziduumu
+1, o ant kvadratų <span class="math inline">C_N</span> yra aprėžta.
+Todėl ji „ištraukia“ <span class="math inline">f(n)</span> kaip
+reziduumus.</p></div></div>
+<div class="pok-k" data-pk="11.2"><p class="pok-q"><span class="pok-nr">11.2</span> Kaip suskaičiuoti alternuojančią sumą?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Imti <span class="math inline">\frac{\pi}{\sin\pi z}</span>, kurios
+reziduumai taškuose <span class="math inline">n</span> yra <span
+class="math inline">(-1)^n</span>. Formulė ta pati, su minusu.</p></div></div>
+<div class="pok-k" data-pk="11.3"><p class="pok-q"><span class="pok-nr">11.3</span> Kodėl kontūras eina per <span
+class="math inline">N+\frac12</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Kad nekirstų <span class="math inline">\operatorname{ctg}\pi z</span>
+polių ir kad <span class="math inline">|\operatorname{ctg}\pi z|</span>
+ant jo būtų aprėžta vienodai visiems <span class="math inline">N</span>.
+Tada integralas nyksta.</p></div></div>
+<div class="pok-k" data-pk="11.4"><p class="pok-q"><span class="pok-nr">11.4</span> Ką daryti, jei <span class="math inline">f</span> turi polių sveikame
+taške?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Tą narį pašalinti iš sumos, o <span
+class="math inline">\pi\operatorname{ctg}\pi z\,f(z)</span> reziduumą
+tame taške (dabar aukštesnės eilės) įskaičiuoti tarp <span
+class="math inline">f</span> polių reziduumų. Taip gaunama, pvz., <span
+class="math inline">\sum_{n\ne0}\frac1{n^2}=-\operatorname*{Res}_0\frac{\pi\operatorname{ctg}\pi
+z}{z^2}=\frac{\pi^2}3</span>.</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-09.html">9. Sumos, Hevisaidas, Dirakas</a> · <strong>pratybos:</strong> <a href="pratybos.html#p10">10 p.</a></p>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="klausimas-10.html"><span>← 10 klausimas</span><strong>Reziduumai ir integralai</strong></a>
+  <a class="puslapis-kitas" href="klausimas-12.html"><span>12 klausimas →</span><strong>Balno metodas</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>18. Stygos lygtis ir energija · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=12">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="25"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="12"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="12"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="12"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← Visi klausimai</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">IV dalis · 18 klausimas iš 28</p>
+    <h1>Stygos lygtis ir energija</h1>
+    <p class="hero-info">Elementariųjų fizikinių vyksmų lygtys. Stygos svyravimų lygtis, kinetinė ir potencinė energija.</p>
+    <label class="egz-moku-zyme"><input type="checkbox" id="egz-moku" data-k="18"> Moku šį klausimą</label>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis" data-k="18">
+<div class="deze teorija"><div class="deze-antraste">Ką parašyti per egzaminą</div>
+<p><strong>Pagrindinės matematinės fizikos lygtys:</strong></p>
+<ul>
+<li>bangavimo (styga, garsas): <span
+class="math inline">u_{tt}=a^2\Delta u+f</span>;</li>
+<li>šilumos laidumo / difuzijos: <span class="math inline">u_t=a^2\Delta
+u+f</span> (difuzijai <span class="math inline">n_t=D\Delta
+n</span>);</li>
+<li>Laplaso / Puasono (stacionarūs laukai): <span
+class="math inline">\Delta u=0</span> / <span class="math inline">\Delta
+u=-f</span>.</li>
+</ul>
+<p>Uždavinį sudaro lygtis, <strong>pradinės</strong> sąlygos (laiko
+momentu <span class="math inline">t=0</span>) ir
+<strong>kraštinės</strong> sąlygos (ant srities krašto): I rūšies <span
+class="math inline">u|_\Gamma</span> (Dirichlė), II rūšies <span
+class="math inline">\partial_nu|_\Gamma</span> (Noimano), III rūšies
+<span class="math inline">(\partial_nu+hu)|_\Gamma</span>.</p>
+<p><strong>Stygos svyravimų lygtis.</strong> Styga įtempta jėga <span
+class="math inline">T</span>, tiesinis tankis <span
+class="math inline">\rho</span>, maži skersiniai poslinkiai <span
+class="math inline">u(x,t)</span>, išorinė jėga ilgio vienetui <span
+class="math inline">F(x,t)</span>: <span
+class="math display">\rho\,u_{tt}=T\,u_{xx}+F(x,t)\quad\Longleftrightarrow\quad
+u_{tt}=a^2u_{xx}+f,\qquad a=\sqrt{T/\rho}.</span> Pradinės sąlygos:
+<span class="math inline">u(x,0)=\varphi(x)</span>, <span
+class="math inline">u_t(x,0)=\psi(x)</span>. Kraštai įtvirtinti: <span
+class="math inline">u(0,t)=u(l,t)=0</span>; laisvas galas: <span
+class="math inline">u_x=0</span>.</p>
+<p><strong>Energija:</strong> <span
+class="math display">E_k=\frac12\int_0^l\rho\,u_t^2\,dx,\qquad
+E_p=\frac12\int_0^lT\,u_x^2\,dx,\qquad \frac{d}{dt}(E_k+E_p)=0\ \
+(\text{įtvirtinti kraštai, }F=0).</span></p>
+</div>
+<h2 id="issamiai">Išsamiai</h2>
+<p class="egz-pastaba">Pilnas išvedimas žingsniais. Pirmiausia pabandyk atkurti jį pati, tada pasitikrink.</p>
+<details class="egz-issamiai"><summary>Rodyti išsamų atsakymą</summary>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Prielaidos</div>
+<p>Svyravimai maži (<span class="math inline">|u_x|\ll1</span>), todėl
+<span
+class="math inline">\sin\alpha\approx\operatorname{tg}\alpha=u_x</span>,
+<span class="math inline">\cos\alpha\approx1</span>; styga tobulai
+lanksti (nėra lenkimo standumo); įtempimas <span
+class="math inline">T</span> visur toks pat (horizontaliai jėgų
+nėra).</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Jėgų balansas mažam elementui</div>
+<p>Elementas <span class="math inline">[x,x+dx]</span>, masė <span
+class="math inline">\rho\,dx</span>. Vertikalioji įtempimo jėgos
+dedamoji: <span class="math inline">T\sin\alpha\approx Tu_x</span>.
+Atstojamoji: <span class="math inline">T u_x(x+dx)-Tu_x(x)\approx
+Tu_{xx}dx</span>. Antrasis Niutono dėsnis: <span
+class="math inline">\rho\,dx\,u_{tt}=Tu_{xx}dx+F\,dx</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Kreivumas (<span class="math inline">u_{xx}</span>) lemia
+atstojamąją: jei styga tiesi, abiejų galų jėgos atsveria viena kitą.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Kinetinė energija</div>
+<p>Elemento masė <span class="math inline">\rho\,dx</span>, greitis
+<span class="math inline">u_t</span>: <span
+class="math inline">dE_k=\frac12\rho u_t^2dx</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Potencinė energija</div>
+<p>Tai įtempimo darbas ištempiant stygą: elemento ilgis <span
+class="math inline">\sqrt{1+u_x^2}\,dx\approx(1+\frac12u_x^2)dx</span>,
+pailgėjimas <span class="math inline">\frac12u_x^2dx</span>, darbas
+<span class="math inline">T\cdot\frac12u_x^2dx</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Energijos tvermė</div>
+<p><span class="math inline">\frac{d}{dt}(E_k+E_p)=\int_0^l(\rho
+u_tu_{tt}+Tu_xu_{xt})dx</span>. Antrąjį integruojame dalimis: <span
+class="math inline">\big[Tu_xu_t\big]_0^l-\int Tu_{xx}u_tdx</span>.
+Įstatę <span class="math inline">\rho u_{tt}=Tu_{xx}</span>, integralai
+išsiprastina, o ribinis narys lygus nuliui, nes <span
+class="math inline">u_t=0</span> įtvirtintuose galuose.</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div>
+<ul>
+<li><span class="math inline">a^2=\frac T\rho</span>, o ne <span
+class="math inline">\frac\rho T</span> (patikrink dimensijas: <span
+class="math inline">[T]=</span> N, <span
+class="math inline">[\rho]=</span> kg/m, <span class="math inline">\frac
+T\rho</span> yra greičio kvadratas).</li>
+<li>Antros eilės lygčiai pagal <span class="math inline">t</span> reikia
+<strong>dviejų</strong> pradinių sąlygų (<span
+class="math inline">u</span> ir <span class="math inline">u_t</span>),
+šilumos lygčiai tik vienos.</li>
+<li>Energija tvermi tik be išorinės jėgos ir su įtvirtintais ar laisvais
+galais.</li>
+</ul>
+</div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti per pokalbį. Atsakyk garsiai arba raštu, tada atidenk atsakymą ir pažymėk, ar mokėjai. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnų vietų sąrašą</a>.</p>
+<div class="pok-k" data-pk="18.1"><p class="pok-q"><span class="pok-nr">18.1</span> Kokios prielaidos daromos išvedant stygos lygtį?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Maži nuokrypiai (<span class="math inline">u_x\ll1</span>, <span
+class="math inline">\sin\alpha\approx u_x</span>), tobulai lanksti
+styga, pastovus įtempimas, tik skersiniai poslinkiai, nėra trinties.</p></div></div>
+<div class="pok-k" data-pk="18.2"><p class="pok-q"><span class="pok-nr">18.2</span> Kodėl potencinė energija proporcinga <span
+class="math inline">u_x^2</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Ji lygi įtempimo darbui ištempiant stygą. Elemento ilgis <span
+class="math inline">\sqrt{1+u_x^2}dx\approx(1+\frac12u_x^2)dx</span>,
+todėl pailgėjimas <span class="math inline">\frac12u_x^2dx</span>.</p></div></div>
+<div class="pok-k" data-pk="18.3"><p class="pok-q"><span class="pok-nr">18.3</span> Kodėl stygos lygčiai reikia dviejų pradinių sąlygų, o šilumos lygčiai
+vienos?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Stygos lygtis antros eilės pagal <span class="math inline">t</span>
+(Niutono dėsnis: reikia padėties ir greičio), o šilumos lygtis pirmos
+eilės pagal <span class="math inline">t</span>.</p></div></div>
+<div class="pok-k" data-pk="18.4"><p class="pok-q"><span class="pok-nr">18.4</span> Kokia <span class="math inline">a</span> fizikinė prasmė?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Bangos sklidimo greitis stygoje: D’Alambero sprendinyje <span
+class="math inline">u=F(x-at)+G(x+at)</span> profiliai juda greičiu
+<span class="math inline">a=\sqrt{T/\rho}</span>.</p></div></div>
+<div class="pok-k" data-pk="18.5"><p class="pok-q"><span class="pok-nr">18.5</span> Įrodyk energijos tvermę.</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Išdiferencijuoti <span class="math inline">E_k+E_p</span> pagal <span
+class="math inline">t</span>, antrą narį integruoti dalimis ir įstatyti
+lygtį. Lieka <span class="math inline">[Tu_xu_t]_0^l</span>, kuris lygus
+nuliui įtvirtintiems galams.</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-13.html">13. Styga ir difuzija</a></p>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="klausimas-17.html"><span>← 17 klausimas</span><strong>Laplaso sąsūka, vaizdo išvestinė ir integralas</strong></a>
+  <a class="puslapis-kitas" href="klausimas-19.html"><span>19 klausimas →</span><strong>Difuzijos lygtis</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz.js?v=2"></script>
+</body>
+</html>

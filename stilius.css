@@ -582,3 +582,39 @@ svg.grafikas polygon { stroke: none; }
 .egz-filtras button { font: 500 .9rem var(--ui-sriftas); padding: .4rem .9rem; border-radius: 999px; border: 1px solid var(--linija); background: var(--pavirsius); color: var(--tekstas); cursor: pointer; }
 .egz-filtras button[aria-pressed="true"] { background: var(--akcentas); border-color: var(--akcentas); color: #fff; }
 .egz-bilietas .egz-meta { display: inline; margin: 0; }
+.egz-moku-zyme { display: inline-flex; gap: .5rem; align-items: center; margin-top: .8rem; font: 600 .95rem var(--ui-sriftas); padding: .45rem .9rem; border: 1px solid var(--linija); border-radius: 999px; background: var(--pavirsius); cursor: pointer; }
+.egz-pastaba { color: var(--pilka); font-size: .95rem; }
+.egz-issamiai { margin: 1rem 0 1.5rem; }
+.egz-issamiai > summary { cursor: pointer; font: 600 .95rem var(--ui-sriftas); color: var(--akcentas); padding: .5rem 0; }
+.egz-issamiai .zingsnis { display: block; }
+.pok-k { border: 1px solid var(--linija); border-radius: 12px; padding: .7rem 1rem; margin: .7rem 0; background: var(--pavirsius); }
+.pok-k.pok-mokejau { border-color: var(--sprendimas); }
+.pok-k.pok-nezinojau { border-color: var(--klaidos); }
+.pok-q { margin: 0 0 .5rem; font-weight: 600; }
+.pok-nr { font: 600 .78rem var(--ui-sriftas); color: var(--pilka); margin-right: .3rem; }
+.pok-valdymas { display: flex; flex-wrap: wrap; gap: .4rem; }
+.pok-valdymas button { font: 500 .85rem var(--ui-sriftas); padding: .3rem .75rem; border-radius: 999px; border: 1px solid var(--linija); background: transparent; color: var(--tekstas); cursor: pointer; }
+.pok-mokejau .pok-ats { background: var(--sprendimas); color: #fff; border-color: var(--sprendimas); }
+.pok-nezinojau .pok-nez { background: var(--klaidos); color: #fff; border-color: var(--klaidos); }
+.pok-a { margin-top: .6rem; padding-top: .5rem; border-top: 1px dashed var(--linija); }
+.egz-susieta { margin-top: 2rem; font: .9rem var(--ui-sriftas); color: var(--pilka); }
+.egz-susieta a, .sv-sarasas a { color: var(--akcentas); }
+.sv-sarasas { list-style: none; padding: 0; }
+.sv-sarasas li { border: 1px solid var(--linija); border-radius: 10px; padding: .55rem .9rem; margin: .5rem 0; background: var(--pavirsius); }
+.sv-sarasas .sv-meta { display: block; font: .82rem var(--ui-sriftas); color: var(--pilka); margin-top: .2rem; }
+.sv-sarasas button { font: 500 .82rem var(--ui-sriftas); padding: .25rem .7rem; border-radius: 999px; border: 1px solid var(--linija); background: transparent; color: var(--tekstas); cursor: pointer; margin: .4rem .3rem 0 0; }
+.sv-tuscia { color: var(--pilka); font-style: italic; }
+.egz-bilietas .bil-uzd { margin-top: .8rem; padding-top: .6rem; border-top: 1px dashed var(--linija); }
+.egz-pok-dezė, .egz-pokalbis-rezimas { margin: 1rem 0; }
+.egz-klausimas .egz-atsakymas-nuoroda { font-weight: 600; }
+.egz-pok-nustatymai { font: .9rem var(--ui-sriftas); margin: .5rem 0; display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: center; }
+.egz-pok-nustatymai label { display: inline-flex; gap: .3rem; align-items: center; cursor: pointer; }
+.egz-kitas { font: 600 .9rem var(--ui-sriftas); padding: .45rem 1rem; border-radius: 999px; border: 1px solid var(--akcentas); background: var(--akcentas); color: #fff; cursor: pointer; }
+.pok-nuoroda { font: 500 .85rem var(--ui-sriftas); color: var(--akcentas); align-self: center; margin-left: auto; text-decoration: none; }
+.sv-salyga { margin-top: .4rem; }
+.sv-salyga p { margin: .2rem 0; }
+.sv-glaustas { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 0 .6rem; }
+.sv-glaustas a { text-decoration: none; }
+.sv-skaicius { display: inline-block; min-width: 1.6rem; padding: 0 .45rem; margin-left: .3rem; border-radius: 999px; background: var(--akcentas); color: #fff; font: 600 .8rem/1.5 var(--ui-sriftas); text-align: center; vertical-align: middle; }
+.sv-planas { color: var(--pilka); font: .88rem var(--ui-sriftas); }
+.pok-a, .sv-salyga, .bil-uzd { overflow-x: auto; }

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>21. D&#x27;Alambero formulė · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=12">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="25"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="12"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="12"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="12"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← Visi klausimai</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">IV dalis · 21 klausimas iš 28</p>
+    <h1>D&#x27;Alambero formulė</h1>
+    <p class="hero-info">Koši uždavinys: D'Alambero formulė; baigtinės stygos svyravimai.</p>
+    <label class="egz-moku-zyme"><input type="checkbox" id="egz-moku" data-k="21"> Moku šį klausimą</label>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis" data-k="21">
+<div class="deze teorija"><div class="deze-antraste">Ką parašyti per egzaminą</div>
+<p><strong>Koši uždavinys begalinei stygai:</strong> <span
+class="math display">u_{tt}=a^2u_{xx},\quad -\infty&lt;x&lt;\infty,\
+t&gt;0;\qquad u(x,0)=\varphi(x),\quad u_t(x,0)=\psi(x).</span>
+<strong>D’Alambero formulė:</strong> <span
+class="math display">u(x,t)=\frac{\varphi(x-at)+\varphi(x+at)}2+\frac1{2a}\int_{x-at}^{x+at}\psi(\xi)\,d\xi
+.</span> Interpretacija: dvi bangos <span
+class="math inline">F(x-at)</span> ir <span
+class="math inline">G(x+at)</span>, sklindančios į dešinę ir kairę
+greičiu <span class="math inline">a</span>. Taške <span
+class="math inline">(x,t)</span> sprendinį lemia pradiniai duomenys
+<strong>priklausomybės intervale</strong> <span
+class="math inline">[x-at,x+at]</span>.</p>
+<p><strong>Baigtinė styga</strong> <span
+class="math inline">0&lt;x&lt;l</span>, <span
+class="math inline">u(0,t)=u(l,t)=0</span>: <span
+class="math inline">\varphi,\psi</span> pratęsiame
+<strong>nelyginiai</strong> ir <span
+class="math inline">2l</span>-periodiškai, ir taikome tą pačią formulę
+(atspindžiai nuo galų su ženklo pakeitimu). Ekvivalentiškai (Furjė
+metodas): <span
+class="math display">u=\sum_{n=1}^\infty\Big(A_n\cos\frac{\pi
+nat}{l}+B_n\sin\frac{\pi nat}{l}\Big)\sin\frac{\pi nx}{l},\quad
+A_n=\frac2l\int_0^l\varphi\sin\frac{\pi nx}ldx,\ B_n=\frac2{\pi
+na}\int_0^l\psi\sin\frac{\pi nx}ldx .</span></p>
+</div>
+<h2 id="issamiai">Išsamiai</h2>
+<p class="egz-pastaba">Pilnas išvedimas žingsniais. Pirmiausia pabandyk atkurti jį pati, tada pasitikrink.</p>
+<details class="egz-issamiai"><summary>Rodyti išsamų atsakymą</summary>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Charakteristikos ir bendrasis sprendinys</div>
+<p>Keitinys <span class="math inline">\xi=x-at</span>, <span
+class="math inline">\eta=x+at</span>. Tada <span
+class="math inline">u_x=u_\xi+u_\eta</span>, <span
+class="math inline">u_t=-au_\xi+au_\eta</span>, <span
+class="math inline">u_{xx}=u_{\xi\xi}+2u_{\xi\eta}+u_{\eta\eta}</span>,
+<span
+class="math inline">u_{tt}=a^2(u_{\xi\xi}-2u_{\xi\eta}+u_{\eta\eta})</span>.
+Įstatę: <span class="math inline">-4a^2u_{\xi\eta}=0</span>, todėl <span
+class="math inline">u_{\xi\eta}=0</span> ir <span
+class="math inline">u=F(\xi)+G(\eta)=F(x-at)+G(x+at)</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Pradinės sąlygos</div>
+<p><span class="math inline">t=0</span>: <span
+class="math inline">F(x)+G(x)=\varphi(x)</span>, <span
+class="math inline">-aF&#39;(x)+aG&#39;(x)=\psi(x)</span>. Antrą
+suintegravę: <span
+class="math inline">-F+G=\frac1a\int_0^x\psi+C</span>. Išsprendę: <span
+class="math display">F=\frac\varphi2-\frac1{2a}\int_0^x\psi-\frac
+C2,\qquad G=\frac\varphi2+\frac1{2a}\int_0^x\psi+\frac C2 .</span></p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Formulė</div>
+<p><span
+class="math inline">u=F(x-at)+G(x+at)=\frac{\varphi(x-at)+\varphi(x+at)}2+\frac1{2a}\Big(\int_0^{x+at}\psi-\int_0^{x-at}\psi\Big)</span>,
+konstanta <span class="math inline">C</span> išsiprastina.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Formulė rodo korektiškumą: sprendinys egzistuoja, vienintelis ir
+tolydžiai priklauso nuo pradinių duomenų.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Baigtinė styga: atspindys</div>
+<p>Jei <span class="math inline">\varphi,\psi</span> pratęstos
+nelyginiai apie <span class="math inline">x=0</span>, tai <span
+class="math inline">u(0,t)=\frac{\varphi(-at)+\varphi(at)}2+\frac1{2a}\int_{-at}^{at}\psi=0</span>.
+Nelyginis pratęsimas ir apie <span class="math inline">x=l</span> duoda
+<span class="math inline">2l</span> periodiškumą. Banga atsispindi nuo
+įtvirtinto galo apversta.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Ryšys su Furjė metodu</div>
+<p>Atskyrus kintamuosius <span class="math inline">u=X(x)T(t)</span>:
+<span class="math inline">X&#39;&#39;+\lambda X=0</span>, <span
+class="math inline">X(0)=X(l)=0</span> ⇒ <span
+class="math inline">X_n=\sin\frac{\pi nx}l</span>, <span
+class="math inline">\lambda_n=(\frac{\pi n}l)^2</span>; <span
+class="math inline">T&#39;&#39;+a^2\lambda_nT=0</span>. Kiekviena
+harmonika yra stovinčioji banga, o <span
+class="math inline">\sin\frac{\pi nx}l\cos\frac{\pi
+nat}l=\frac12\big[\sin\frac{\pi n(x-at)}l+\sin\frac{\pi
+n(x+at)}l\big]</span> yra dviejų bėgančių bangų suma, todėl abu būdai
+sutampa.</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div>
+<ul>
+<li>Integralo daugiklis <span class="math inline">\frac1{2a}</span>, ne
+<span class="math inline">\frac1a</span>.</li>
+<li>Integralo rėžiai <span class="math inline">x-at</span> ir <span
+class="math inline">x+at</span>, ne <span class="math inline">0</span>
+ir <span class="math inline">x</span>.</li>
+<li>Baigtinei stygai pratęsimas nelyginis (įtvirtinti galai). Laisvam
+galui (<span class="math inline">u_x=0</span>) reikia lyginio
+pratęsimo.</li>
+<li><span class="math inline">B_n</span> vardiklyje yra <span
+class="math inline">\pi na</span>, nes <span
+class="math inline">T_n&#39;(0)</span> duoda daugiklį <span
+class="math inline">\frac{\pi na}l</span>.</li>
+</ul>
+</div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti per pokalbį. Atsakyk garsiai arba raštu, tada atidenk atsakymą ir pažymėk, ar mokėjai. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnų vietų sąrašą</a>.</p>
+<div class="pok-k" data-pk="21.1"><p class="pok-q"><span class="pok-nr">21.1</span> Ką reiškia priklausomybės intervalas?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Sprendinį taške <span class="math inline">(x,t)</span> lemia tik
+pradiniai duomenys atkarpoje <span
+class="math inline">[x-at,x+at]</span>, kurią išpjauna charakteristikos
+per tą tašką. Trikdys sklinda baigtiniu greičiu <span
+class="math inline">a</span>.</p></div></div>
+<div class="pok-k" data-pk="21.2"><p class="pok-q"><span class="pok-nr">21.2</span> Kodėl baigtinei stygai pratęsiame nelyginiai?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Kad <span class="math inline">u(0,t)=0</span>: nelyginei <span
+class="math inline">\varphi</span> yra <span
+class="math inline">\varphi(-at)=-\varphi(at)</span>, o nelyginės <span
+class="math inline">\psi</span> integralas per simetrinį intervalą lygus
+nuliui. Fizikiškai tai atspindys su apvertimu.</p></div></div>
+<div class="pok-k" data-pk="21.3"><p class="pok-q"><span class="pok-nr">21.3</span> Kas atsitinka, jei pradinis poslinkis yra „kupra“, o greitis
+nulinis?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Kupra skyla į dvi perpus mažesnes kupras, kurios bėga priešingomis
+kryptimis greičiu <span class="math inline">a</span> (narys <span
+class="math inline">\frac{\varphi(x-at)+\varphi(x+at)}2</span>).</p></div></div>
+<div class="pok-k" data-pk="21.4"><p class="pok-q"><span class="pok-nr">21.4</span> Kaip D’Alambero formulė susijusi su charakteristikomis?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Lygtis hiperbolinė, charakteristikos <span class="math inline">x\pm
+at=\text{const}</span>. Kanoniniuose kintamuosiuose <span
+class="math inline">u_{\xi\eta}=0</span>, todėl sprendinys yra dviejų
+funkcijų nuo charakteristikų kintamųjų suma.</p></div></div>
+<div class="pok-k" data-pk="21.5"><p class="pok-q"><span class="pok-nr">21.5</span> Ar D’Alambero formulė duoda sprendinį, jei <span
+class="math inline">\varphi</span> nediferencijuojama?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Formaliai taip: gaunamas apibendrintas (silpnasis) sprendinys, o
+trūkiai sklinda charakteristikomis. Klasikiniam sprendiniui reikia <span
+class="math inline">\varphi\in C^2</span>, <span
+class="math inline">\psi\in C^1</span>.</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-14.html">14. DIDL klasifikacija, D'Alamberas</a></p>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="klausimas-20.html"><span>← 20 klausimas</span><strong>DIDL klasifikacija ir charakteristikos</strong></a>
+  <a class="puslapis-kitas" href="klausimas-22.html"><span>22 klausimas →</span><strong>Kintamųjų atskyrimas, Laplaso lygtis</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz.js?v=2"></script>
+</body>
+</html>
