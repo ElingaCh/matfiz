@@ -24,7 +24,7 @@
 </script>
 <link rel="stylesheet" href="katex/katex.min.css" />
 </head>
-<body class="temos-puslapis su-sonine" data-tema="12" data-uzduociu="25">
+<body class="temos-puslapis su-sonine" data-tema="12" data-uzduociu="27">
 <aside class="sonine" id="sonine" aria-label="Temos">
 <div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
 <a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
@@ -49,11 +49,11 @@
 </ol>
 <div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
 <li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
-<li><a href="tema-12.html" data-tema="12" data-uzduociu="25" class="aktyvi" aria-current="page"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="27" class="aktyvi" aria-current="page"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
 </ol>
 <div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
 <li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
-<li><a href="tema-14.html" data-tema="14" data-uzduociu="12"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="14"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
 <li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
 <li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
 </ol>
@@ -87,7 +87,7 @@
   <div class="hero-vidus">
     <p class="antzenklis">12 tema · Integralinės transformacijos</p>
     <h1>Laplaso transformacija</h1>
-    <p class="hero-info">3 išspręsti pavyzdžiai · 25 užduotys · sprendimai atidengiami po žingsnį</p>
+    <p class="hero-info">3 išspręsti pavyzdžiai · 27 užduotys · sprendimai atidengiami po žingsnį</p>
     <div class="juosta"><div class="juosta-uzpildas"></div></div>
   </div>
 </header>
@@ -1635,6 +1635,76 @@ class="math inline">\boxed{U=\dfrac{F+a\Psi+b\Phi}{ap+bq+c},\ \ u\
 <blockquote>
 <p>Formulės patikrintos SymPy (įstatant į lygtį ir sąlygas) ir
 charakteristikų metodu.</p>
+</blockquote>
+</div>
+</div>
+<h2 id="pratybos-13">13 pratybų uždaviniai</h2>
+<div class="deze uzduotis" id="uzd-12-26" data-nr="12.26"><div class="deze-antraste">12.26 užduotis <span class="lygis lygis-2">★★☆ Vidutinė</span></div>
+<p>Apskaičiuokite <span class="math inline">I=\displaystyle\int_0^x y\,e^{-y}\cos(x-y)\,dy</span> (užrašų atsakymas: <span class="math inline">\frac12(\cos x-xe^{-x})</span>; patikrinkite).</p>
+<div class="sprendimas">
+<div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
+<p><strong>Greitas patikrinimas.</strong> Kai <span class="math inline">x=0</span>, integralas nuo <span class="math inline">0</span> iki <span class="math inline">0</span> lygus <span class="math inline">0</span>, todėl turi būti <span class="math inline">I(0)=0</span>. Užrašų atsakymas duoda <span class="math inline">\frac12(\cos0-0)=\frac12\neq0</span>, vadinasi, jame klaida.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">2 žingsnis</div>
+<p><strong>Sąsūka.</strong> Rėžiai <span class="math inline">0\ldots x</span>, <span class="math inline">\cos</span> priklauso nuo <span class="math inline">x-y</span>, <span class="math inline">ye^{-y}</span> nuo <span class="math inline">y</span>: <span class="math inline">I=(f*g)(x)</span>, kur <span class="math inline">f(x)=\cos x</span>, <span class="math inline">g(x)=xe^{-x}</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Abi funkcijas rašome kaip <span class="math inline">x</span> funkcijas: <span class="math inline">f(x-y)=\cos(x-y)\Rightarrow f(x)=\cos x</span>, <span class="math inline">g(y)=ye^{-y}\Rightarrow g(x)=xe^{-x}</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">3 žingsnis</div>
+<p><strong>Vaizdai.</strong> <span class="math inline">\cos x\ \dot=\ \dfrac p{p^2+1}</span>, o <span class="math inline">xe^{-x}\ \dot=\ -\dfrac{d}{dp}\dfrac1{p+1}=\dfrac1{(p+1)^2}</span>. Sąsūka virsta sandauga: <span class="math display">I\ \dot=\ \frac{p}{(p^2+1)(p+1)^2}.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Savybė <span class="math inline">xf(x)\ \dot=\ -F'(p)</span> su <span class="math inline">f=e^{-x}</span>, <span class="math inline">F=\frac1{p+1}</span>; <span class="math inline">\frac{d}{dp}(p+1)^{-1}=-(p+1)^{-2}</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">4 žingsnis</div>
+<p><strong>Paprastosios trupmenos.</strong> <span class="math inline">\dfrac{p}{(p^2+1)(p+1)^2}=\dfrac A{p+1}+\dfrac B{(p+1)^2}+\dfrac{Cp+D}{p^2+1}</span>, t. y. <span class="math inline">p=A(p+1)(p^2+1)+B(p^2+1)+(Cp+D)(p+1)^2</span>.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">5 žingsnis</div>
+<p><strong>Koeficientai.</strong> Prie <span class="math inline">p^3</span>: <span class="math inline">A+C=0</span>; prie <span class="math inline">p^1</span>: <span class="math inline">A+C+2D=1\Rightarrow D=\frac12</span>. Įstačius <span class="math inline">p=-1</span>: <span class="math inline">-1=2B\Rightarrow B=-\frac12</span>. Prie <span class="math inline">p^0</span>: <span class="math inline">A+B+D=0\Rightarrow A=0</span>, tada <span class="math inline">C=0</span>. Patikrinimas prie <span class="math inline">p^2</span>: <span class="math inline">A+B+2C+D=0-\frac12+0+\frac12=0</span> ✓.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Atskliaudus: <span class="math inline">(p+1)(p^2+1)=p^3+p^2+p+1</span>, <span class="math inline">(Cp+D)(p^2+2p+1)=Cp^3+(2C+D)p^2+(C+2D)p+D</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">6 žingsnis</div>
+<p><strong>Originalas.</strong> <span class="math display">I\ \dot=\ \frac12\cdot\frac1{p^2+1}-\frac12\cdot\frac1{(p+1)^2}\ \Longrightarrow\ I=\frac12\sin x-\frac12xe^{-x}.</span> Patikrinimas: <span class="math inline">I(0)=0</span> ✓, <span class="math inline">I'(0)=\frac12-\frac12=0</span> ✓ (iš Leibnico taisyklės <span class="math inline">I'(0)=0</span>). Tą patį duoda tiesioginis integravimas su <span class="math inline">\cos(x-y)=\operatorname{Re}e^{i(x-y)}</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">\dfrac1{p^2+1}\ \dot=\ \sin x</span>, o ne <span class="math inline">\cos x</span>; <span class="math inline">\cos x</span> vaizdas yra <span class="math inline">\dfrac p{p^2+1}</span>.</p>
+</div>
+</div>
+<p><strong>Atsakymas:</strong> <span class="math inline">\boxed{I=\tfrac12\left(\sin x-xe^{-x}\right)}</span></p>
+<blockquote class="pataisymas">
+<p><strong>Pataisymas.</strong> Užrašuose „<span class="math inline">\frac12(\cos x-xe^{-x})</span>“: vietoje <span class="math inline">\cos x</span> turi būti <span class="math inline">\sin x</span>, nes <span class="math inline">\frac1{p^2+1}\ \dot=\ \sin x</span>. Su <span class="math inline">\cos</span> gautųsi <span class="math inline">I(0)=\frac12</span>, o turi būti <span class="math inline">0</span>. Patikrinta SymPy.</p>
+</blockquote>
+</div>
+</div>
+<div class="deze uzduotis" id="uzd-12-27" data-nr="12.27"><div class="deze-antraste">12.27 užduotis <span class="lygis lygis-2">★★☆ Vidutinė</span></div>
+<p>Raskite <span class="math inline">U</span> iš integralinės lygties <span class="math inline">\operatorname{sh}x=\displaystyle\int_0^x\cos(x-y)\,U(y)\,dy</span>.</p>
+<div class="sprendimas">
+<div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
+<p><strong>Sąsūka.</strong> Dešinė pusė yra <span class="math inline">(\cos*U)(x)</span>. Pažymėkime <span class="math inline">U\ \dot=\ \bar U(p)</span> ir transformuokime abi puses: <span class="math display">\frac1{p^2-1}=\frac{p}{p^2+1}\,\bar U(p).</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">\operatorname{sh}x\ \dot=\ \frac1{p^2-1}</span>, <span class="math inline">\cos x\ \dot=\ \frac p{p^2+1}</span>, o sąsūka virsta vaizdų sandauga. Integralinė lygtis tampa algebrine.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">2 žingsnis</div>
+<p><strong>Išreiškiame vaizdą:</strong> <span class="math inline">\bar U=\dfrac{p^2+1}{p(p^2-1)}=\dfrac{p^2+1}{p(p-1)(p+1)}</span>.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">3 žingsnis</div>
+<p><strong>Paprastosios trupmenos</strong> (uždengimo būdu): <span class="math display">\bar U=\frac Ap+\frac B{p-1}+\frac C{p+1},\quad A=\frac{1}{(-1)(1)}=-1,\quad B=\frac{2}{1\cdot2}=1,\quad C=\frac{2}{(-1)(-2)}=1.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Pvz., <span class="math inline">A</span>: padauginame iš <span class="math inline">p</span> ir įstatome <span class="math inline">p=0</span>, tada lieka <span class="math inline">\frac{0+1}{(0-1)(0+1)}</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">4 žingsnis</div>
+<p><strong>Originalas:</strong> <span class="math inline">\frac1p\ \dot=\ 1</span>, <span class="math inline">\frac1{p\mp1}\ \dot=\ e^{\pm x}</span>, todėl <span class="math inline">U=-1+e^{x}+e^{-x}=2\operatorname{ch}x-1</span>. Kadangi lygtyje funkcija rašoma <span class="math inline">U(y)</span>, atsakymą rašome per <span class="math inline">y</span>.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">5 žingsnis</div>
+<p><strong>Patikrinimas be Laplaso.</strong> Diferencijuojame lygtį (Leibnico taisyklė): <span class="math inline">\operatorname{ch}x=U(x)-\int_0^x\sin(x-y)U(y)dy</span>, todėl <span class="math inline">U(0)=1</span>. Dar kartą: <span class="math inline">\operatorname{sh}x=U'(x)-\int_0^x\cos(x-y)U\,dy=U'-\operatorname{sh}x</span>, t. y. <span class="math inline">U'=2\operatorname{sh}x</span>, <span class="math inline">U=2\operatorname{ch}x-1</span> ✓.</p>
+</div>
+<p><strong>Atsakymas:</strong> <span class="math inline">\boxed{U(y)=2\operatorname{ch}y-1=e^y+e^{-y}-1}</span></p>
+<blockquote>
+<p>Užrašų atsakymas teisingas (tarpinėje išraiškoje <span class="math inline">e^x+e^{-x}</span> kintamasis turi būti <span class="math inline">y</span>).</p>
 </blockquote>
 </div>
 </div>

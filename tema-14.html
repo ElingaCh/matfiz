@@ -25,7 +25,7 @@ formulė · Matfizo pratybos</title>
 </script>
 <link rel="stylesheet" href="katex/katex.min.css" />
 </head>
-<body class="temos-puslapis su-sonine" data-tema="14" data-uzduociu="12">
+<body class="temos-puslapis su-sonine" data-tema="14" data-uzduociu="14">
 <aside class="sonine" id="sonine" aria-label="Temos">
 <div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
 <a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
@@ -50,11 +50,11 @@ formulė · Matfizo pratybos</title>
 </ol>
 <div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
 <li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
-<li><a href="tema-12.html" data-tema="12" data-uzduociu="25"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="27"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
 </ol>
 <div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
 <li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
-<li><a href="tema-14.html" data-tema="14" data-uzduociu="12" class="aktyvi" aria-current="page"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="14" class="aktyvi" aria-current="page"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
 <li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
 <li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
 </ol>
@@ -88,7 +88,7 @@ formulė · Matfizo pratybos</title>
     <p class="antzenklis">14 tema · Dalinių išvestinių lygtys</p>
     <h1>Dalinių išvestinių lygčių klasifikacija ir D’Alambero
 formulė</h1>
-    <p class="hero-info">2 išspręsti pavyzdžiai · 12 užduotys · sprendimai atidengiami po žingsnį</p>
+    <p class="hero-info">2 išspręsti pavyzdžiai · 14 užduotys · sprendimai atidengiami po žingsnį</p>
     <div class="juosta"><div class="juosta-uzpildas"></div></div>
   </div>
 </header>
@@ -736,6 +736,88 @@ s\,ds=-\frac23s^{3/2}</span>.</p>
 <p><strong>Atsakymas:</strong> charakteristikos (kai <span
 class="math inline">x&lt;0</span>) yra <span
 class="math inline">y\pm\dfrac23(-x)^{3/2}=\text{const}</span>.</p>
+</div>
+</div>
+<h2 id="pratybos-13">13 pratybų uždaviniai</h2>
+<div class="deze uzduotis" id="uzd-14-13" data-nr="14.13"><div class="deze-antraste">14.13 užduotis <span class="lygis lygis-2">★★☆ Vidutinė</span></div>
+<p>Raskite lygties <span class="math inline">U_{xx}+2U_{xy}+5U_{yy}-32U=0</span> kanoninį pavidalą.</p>
+<div class="sprendimas">
+<div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
+<p><strong>Tipas.</strong> <span class="math inline">A=1</span>, <span class="math inline">2B=2\Rightarrow B=1</span>, <span class="math inline">C=5</span>. <span class="math inline">B^2-AC=1-5=-4&lt;0</span>: lygtis <strong>elipsinė</strong>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Prie <span class="math inline">U_{xy}</span> stovi <span class="math inline">2B</span>, todėl <span class="math inline">B</span> yra pusė koeficiento.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">2 žingsnis</div>
+<p><strong>Charakteristikos.</strong> <span class="math inline">\dfrac{dy}{dx}=\dfrac{B\pm\sqrt{B^2-AC}}A=1\pm2i</span>, todėl <span class="math inline">y-x\mp2ix=\text{const}</span>. Imame realiąją ir menamąją dalis: <span class="math display">\lambda=y-x,\qquad\mu=2x.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">3 žingsnis</div>
+<p><strong>Išvestinės.</strong> <span class="math inline">\lambda_x=-1</span>, <span class="math inline">\lambda_y=1</span>, <span class="math inline">\mu_x=2</span>, <span class="math inline">\mu_y=0</span>: <span class="math display">U_{xx}=U_{\lambda\lambda}-4U_{\lambda\mu}+4U_{\mu\mu},\quad U_{xy}=-U_{\lambda\lambda}+2U_{\lambda\mu},\quad U_{yy}=U_{\lambda\lambda}.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">U_x=-U_\lambda+2U_\mu</span>, <span class="math inline">U_y=U_\lambda</span>; antrosios gaunamos dar kartą diferencijuojant: <span class="math inline">U_{xx}=U_{\lambda\lambda}\lambda_x^2+2U_{\lambda\mu}\lambda_x\mu_x+U_{\mu\mu}\mu_x^2</span> ir t. t.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">4 žingsnis</div>
+<p><strong>Sudedame.</strong> Prie <span class="math inline">U_{\lambda\lambda}</span>: <span class="math inline">1-2+5=4</span>; prie <span class="math inline">U_{\lambda\mu}</span>: <span class="math inline">-4+4+0=0</span>; prie <span class="math inline">U_{\mu\mu}</span>: <span class="math inline">4+0+0=4</span>. Gauname <span class="math inline">4U_{\lambda\lambda}+4U_{\mu\mu}-32U=0</span>, padaliję iš 4: <span class="math inline">U_{\lambda\lambda}+U_{\mu\mu}-8U=0</span>.</p>
+</div>
+<p><strong>Atsakymas:</strong> <span class="math inline">\boxed{U_{\lambda\lambda}+U_{\mu\mu}-8U=0},\ \lambda=y-x,\ \mu=2x</span></p>
+<blockquote>
+<p>Užrašų atsakymas teisingas (patikrinta SymPy įstatant <span class="math inline">U=V(y-x,2x)</span>).</p>
+</blockquote>
+</div>
+</div>
+<div class="deze uzduotis" id="uzd-14-14" data-nr="14.14"><div class="deze-antraste">14.14 užduotis (ND) <span class="lygis lygis-2">★★☆ Vidutinė</span></div>
+<p>Suteikite kanoninį pavidalą ir raskite charakteristikas: <span class="math inline">U_{xx}-2U_{xy}+U_{yy}+9U_x+9U_y-9U=0</span>.</p>
+<div class="sprendimas">
+<div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
+<p><strong>Koeficientai.</strong> <span class="math inline">A=1</span>; prie <span class="math inline">U_{xy}</span> stovi <span class="math inline">-2=2B</span>, todėl <span class="math inline">B=-1</span>; <span class="math inline">C=1</span>. Žemesnės eilės nariai tipo neįtakoja.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">2 žingsnis</div>
+<p><strong>Tipas.</strong> <span class="math inline">B^2-AC=(-1)^2-1\cdot1=0</span>: lygtis <strong>parabolinė</strong>, charakteristikų šeima tik viena.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Vyriausioji dalis yra pilnas kvadratas: <span class="math inline">\partial_x^2-2\partial_x\partial_y+\partial_y^2=(\partial_x-\partial_y)^2</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">3 žingsnis</div>
+<p><strong>Charakteristikos.</strong> <span class="math inline">A(dy)^2-2B\,dx\,dy+C(dx)^2=(dy)^2+2\,dx\,dy+(dx)^2=(dy+dx)^2=0</span>, todėl <span class="math inline">\dfrac{dy}{dx}=-1</span> ir <span class="math display">x+y=\text{const}.</span> Tai lygiagrečios tiesės <span class="math inline">y=-x+c</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Patikrinimas: <span class="math inline">\varphi=x+y</span> tenkina <span class="math inline">A\varphi_x^2+2B\varphi_x\varphi_y+C\varphi_y^2=1-2+1=0</span> ✓.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">4 žingsnis</div>
+<p><strong>Nauji kintamieji.</strong> <span class="math inline">\lambda=x+y</span> (charakteristika), <span class="math inline">\mu=y</span> (laisvai, kad būtų nepriklausomas: Jakobianas <span class="math inline">\begin{vmatrix}1&amp;1\\0&amp;1\end{vmatrix}=1\neq0</span>). Tada <span class="math inline">\lambda_x=\lambda_y=1</span>, <span class="math inline">\mu_x=0</span>, <span class="math inline">\mu_y=1</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Parabolinei lygčiai antros charakteristikos nėra, todėl antrą kintamąjį renkamės patys. Su <span class="math inline">\mu=x</span> gaunama ta pati galutinė lygtis.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">5 žingsnis</div>
+<p><strong>Pirmosios išvestinės.</strong> <span class="math inline">U_x=U_\lambda\cdot1+U_\mu\cdot0=U_\lambda</span>, <span class="math inline">\quad U_y=U_\lambda\cdot1+U_\mu\cdot1=U_\lambda+U_\mu</span>.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">6 žingsnis</div>
+<p><strong>Antrosios išvestinės.</strong> <span class="math inline">U_{xx}=(U_\lambda)_x=U_{\lambda\lambda}</span>; <span class="math inline">\ U_{xy}=(U_\lambda)_y=U_{\lambda\lambda}+U_{\lambda\mu}</span>; <span class="math inline">\ U_{yy}=(U_\lambda+U_\mu)_y=U_{\lambda\lambda}+2U_{\lambda\mu}+U_{\mu\mu}</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">(U_\lambda)_y=U_{\lambda\lambda}\lambda_y+U_{\lambda\mu}\mu_y</span> ir <span class="math inline">(U_\mu)_y=U_{\mu\lambda}\lambda_y+U_{\mu\mu}\mu_y</span>, o <span class="math inline">U_{\lambda\mu}=U_{\mu\lambda}</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">7 žingsnis</div>
+<p><strong>Vyriausioji dalis.</strong> <span class="math inline">U_{xx}-2U_{xy}+U_{yy}</span>: prie <span class="math inline">U_{\lambda\lambda}</span> <span class="math inline">1-2+1=0</span>, prie <span class="math inline">U_{\lambda\mu}</span> <span class="math inline">0-2+2=0</span>, prie <span class="math inline">U_{\mu\mu}</span> <span class="math inline">1</span>. Lieka tik <span class="math inline">U_{\mu\mu}</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Greičiau: <span class="math inline">U_x-U_y=-U_\mu</span>, todėl <span class="math inline">(\partial_x-\partial_y)^2U=U_{\mu\mu}</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">8 žingsnis</div>
+<p><strong>Žemesni nariai.</strong> <span class="math inline">9U_x+9U_y=9U_\lambda+9(U_\lambda+U_\mu)=18U_\lambda+9U_\mu</span>, o <span class="math inline">-9U</span> nesikeičia. Kanoninis pavidalas: <span class="math display">U_{\mu\mu}+18U_\lambda+9U_\mu-9U=0.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">9 žingsnis</div>
+<p><strong>Papildomai.</strong> Keitinys <span class="math inline">U=e^{\frac{13}8\lambda-\frac92\mu}W</span> pašalina <span class="math inline">U_\mu</span> ir <span class="math inline">U</span> narius: <span class="math inline">W_{\mu\mu}+18W_\lambda=0</span> (šilumos laidumo tipo lygtis).</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">U=e^{\beta\mu}V</span> duoda narį <span class="math inline">(2\beta+9)V_\mu</span>, todėl <span class="math inline">\beta=-\frac92</span>; tada lieka <span class="math inline">-\frac{117}4V</span>, kurį panaikina <span class="math inline">V=e^{\gamma\lambda}W</span> su <span class="math inline">18\gamma=\frac{117}4</span>, <span class="math inline">\gamma=\frac{13}8</span>.</p>
+</div>
+</div>
+<p><strong>Atsakymas:</strong> parabolinė; charakteristikos <span class="math inline">x+y=\text{const}</span>; <span class="math inline">\boxed{U_{\mu\mu}+18U_\lambda+9U_\mu-9U=0},\ \lambda=x+y,\ \mu=y</span></p>
+<blockquote>
+<p>Patikrinta SymPy: įstačius <span class="math inline">U=V(x+y,\,y)</span> į pradinę lygtį gaunama tiksliai <span class="math inline">V_{\mu\mu}+18V_\lambda+9V_\mu-9V</span>.</p>
+</blockquote>
 </div>
 </div>
 </main>
