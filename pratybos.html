@@ -119,8 +119,8 @@
 <button type="button" data-f="pr-pap" aria-pressed="false">Papildomi (4)</button>
 </div>
 </div>
-<div class="deze klaidos"><div class="deze-antraste">Kur užrašuose buvo klaidų (13)</div>
-<p class="pr-pataisymai"><a href="#uzd-P2-1">2.1</a> <a href="#uzd-P3-2">3.2</a> <a href="#uzd-P3-3">3.3</a> <a href="#uzd-P5-1">5.1</a> <a href="#uzd-P6-1">6.1</a> <a href="#uzd-P7-1">7.1</a> <a href="#uzd-P7-6">7.6</a> <a href="#uzd-P9-1">9.1</a> <a href="#uzd-P9-2">9.2</a> <a href="#uzd-P10-7">10.7</a> <a href="#uzd-P11-1">11.1</a> <a href="#uzd-P13-1">13.1</a> <a href="#uzd-P14-2">14.2</a></p>
+<div class="deze klaidos"><div class="deze-antraste">Kur užrašuose buvo klaidų (12)</div>
+<p class="pr-pataisymai"><a href="#uzd-P2-1">2.1</a> <a href="#uzd-P3-2">3.2</a> <a href="#uzd-P3-3">3.3</a> <a href="#uzd-P5-1">5.1</a> <a href="#uzd-P6-1">6.1</a> <a href="#uzd-P7-1">7.1</a> <a href="#uzd-P7-6">7.6</a> <a href="#uzd-P9-1">9.1</a> <a href="#uzd-P9-2">9.2</a> <a href="#uzd-P10-7">10.7</a> <a href="#uzd-P11-1">11.1</a> <a href="#uzd-P13-1">13.1</a></p>
 </div>
 <h2 id="p1">1 paskaita · Koordinačių sistemos ir vektorinė analizė</h2>
 <div class="deze teorija"><div class="deze-antraste">Ką reikia žinoti prieš pradedant</div><p>Operatorius <span class="math inline">\nabla=\vec i\,\partial_x+\vec j\,\partial_y+\vec k\,\partial_z</span> („nabla“) yra kartu ir <strong>išvestinė</strong>, ir <strong>vektorius</strong>. Todėl <span class="math inline">\operatorname{grad}f=\nabla f</span>, <span class="math inline">\operatorname{div}\vec a=\nabla\cdot\vec a</span>, <span class="math inline">\operatorname{rot}\vec a=\nabla\times\vec a</span>.</p>
@@ -2112,7 +2112,6 @@ charakteristikų metodu.</p>
 <h2 id="p14">14 paskaita · DIDL Koši uždavinys ir variacinis skaičiavimas</h2>
 <div class="deze uzduotis pr-klase" id="uzd-P14-1" data-nr="P14.1"><div class="deze-antraste">14.1 uždavinys <span class="lygis lygis-2">★★☆ Vidutinė</span></div>
 <p>Užbaikite praeitų pratybų uždavinį: bendrasis sprendinys <span class="math inline">u(x,y)=(y+2x)e^{y}+F(y+2x)+g(y)</span>, raskite sprendinį su sąlygomis <span class="math inline">u\big|_{x=0}=\varphi(y)</span>, <span class="math inline">\dfrac{\partial u}{\partial x}\Big|_{x=0}=\psi(y)</span>.</p>
-<p><em>Užrašuose prierašas: „gali būti kažkas panašaus sesijoj“.</em></p>
 <div class="sprendimas">
 <div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
 <p><strong>1 sąlyga.</strong> Įstatome <span class="math inline">x=0</span>: <span class="math display">u(x,y)\big|_{x=0}=y\,e^{y}+F(y)+g(y)=\varphi(y).</span></p>
@@ -2149,7 +2148,6 @@ charakteristikų metodu.</p>
 </div>
 <div class="deze uzduotis pr-klase" id="uzd-P14-2" data-nr="P14.2"><div class="deze-antraste">14.2 uždavinys <span class="lygis lygis-3">★★★ Sunki</span></div>
 <p>Išspręskite Koši uždavinį: <span class="math display">4y^2u_{xx}+2(1-y^2)u_{xy}-u_{yy}-\frac{2y}{1+y^2}\,(2u_x-u_y)=0,\qquad u\big|_{y=0}=\varphi(x),\quad u_y\big|_{y=0}=\psi(x).</span></p>
-<p><em>Užrašuose prierašas: „Nebus tokio sunkumo atsiskaityme“. Klasėje išspręsta iki <span class="math inline">u_{yy}</span> išraiškos, likusi dalis buvo „namuose (papildomas)“; ji čia užbaigta.</em></p>
 <div class="sprendimas">
 <div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
 <p><strong>Koeficientai.</strong> <span class="math inline">A=4y^2</span>, <span class="math inline">2B=2(1-y^2)\Rightarrow B=1-y^2</span>, <span class="math inline">C=-1</span>.</p>
@@ -2172,7 +2170,7 @@ charakteristikų metodu.</p>
 <div class="zingsnis"><div class="zingsnis-nr">5 žingsnis</div>
 <p><strong><span class="math inline">u_{yy}</span> operatoriumi.</strong> <span class="math display">\frac{\partial^2u}{\partial y^2}=\Big(-2y^2\frac{\partial}{\partial\lambda}+2\frac{\partial}{\partial\mu}\Big)\Big(-2y^2\frac{\partial}{\partial\lambda}+2\frac{\partial}{\partial\mu}\Big)u.</span></p>
 <div class="kodel"><span class="kodel-zyme">Kodėl?</span>
-<p>Užrašuose: „iškeliamas <span class="math inline">u</span> → atsiranda operatoriai → nieko negalima keisti vietomis → gausis teisingas atsakymas“. Kairysis <span class="math inline">\partial/\partial\lambda</span> veikia ir koeficientą <span class="math inline">-2y^2</span>, nes <span class="math inline">y</span> priklauso nuo <span class="math inline">\lambda,\mu</span>.</p>
+<p>Iškėlus <span class="math inline">u</span> lieka operatorių sandauga, jų negalima keisti vietomis. Kairysis <span class="math inline">\partial/\partial\lambda</span> veikia ir koeficientą <span class="math inline">-2y^2</span>, nes <span class="math inline">y</span> priklauso nuo <span class="math inline">\lambda,\mu</span>.</p>
 </div>
 </div>
 <div class="zingsnis"><div class="zingsnis-nr">6 žingsnis</div>
@@ -2194,9 +2192,6 @@ charakteristikų metodu.</p>
 <p><strong>Bendrasis sprendinys ir sąlygos.</strong> <span class="math inline">u=f(\lambda)+g(\mu)=f\big(x-\frac{2y^3}3\big)+g(x+2y)</span>. Prie <span class="math inline">y=0</span>: <span class="math inline">f(x)+g(x)=\varphi(x)</span>. <span class="math inline">u_y=-2y^2f'+2g'</span>, prie <span class="math inline">y=0</span>: <span class="math inline">2g'(x)=\psi(x)</span>, todėl <span class="math inline">g(x)=\frac12\int_0^x\psi(t)\,dt+C</span>, <span class="math inline">f=\varphi-g</span>.</p>
 </div>
 <p><strong>Atsakymas:</strong> <span class="math inline">\boxed{u_{\lambda\mu}=0,\quad u(x,y)=\varphi\Big(x-\frac{2y^3}{3}\Big)+\frac12\int_{x-\frac{2y^3}{3}}^{x+2y}\psi(t)\,dt}</span></p>
-<blockquote class="pataisymas">
-<p><strong>Pataisymas.</strong> Paskutinėje užrašų eilutėje parašyta <span class="math inline">4y^2\,\partial^2u/\partial\lambda^2</span>; iš ankstesnės eilutės turi būti <span class="math inline">4y^4</span>.</p>
-</blockquote>
 <blockquote>
 <p>Patikrinta SymPy: <span class="math inline">u=f(x-2y^3/3)+g(x+2y)</span> tenkina lygtį tapačiai.</p>
 </blockquote>
@@ -2204,7 +2199,6 @@ charakteristikų metodu.</p>
 </div>
 <div class="deze uzduotis pr-nd" id="uzd-P14-3" data-nr="P14.3"><div class="deze-antraste">14.3 uždavinys (namų darbas) <span class="lygis lygis-2">★★☆ Vidutinė</span></div>
 <p>Raskite bendrąjį sprendinį: <span class="math display">\frac{\partial}{\partial y}(u_x+u)+2x^2y\,(u_x+u)=0.</span></p>
-<p><em>Užuomina užrašuose: „skliaustus pažymėti kintamuoju“. Užrašuose buvo tik sąlyga, sprendimas parašytas pagal užuominą.</em></p>
 <div class="sprendimas">
 <div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
 <p><strong>Keitinys.</strong> Pažymime <span class="math inline">v=u_x+u</span>: <span class="math display">v_y+2x^2y\,v=0\ \Longrightarrow\ \frac{v_y}{v}=-2x^2y.</span></p>
@@ -2230,7 +2224,6 @@ charakteristikų metodu.</p>
 <div class="deze teorija"><div class="deze-antraste">Nauja tema: variacinis skaičiavimas</div><p>Ieškomi integralo ekstremumai: <span class="math inline">J=\int_a^b F\big(x,y(x),y'_x(x)\big)dx</span> yra <strong>funkcionalas</strong>. Variacija: <span class="math inline">\delta y=\bar y(x)-y(x)</span>, <span class="math inline">\bar y=y+\delta y</span>. Iš <span class="math inline">\delta J=0</span> gaunama <strong>Eulerio lygtis</strong> <span class="math display">\frac{\partial F}{\partial y}-\frac{d}{dx}\frac{\partial F}{\partial y'}=0</span> + kraštinės sąlygos <span class="math inline">y(a)=y_a</span>, <span class="math inline">y(b)=y_b</span>. Jos sprendinys vadinamas <strong>ekstremale</strong>.</p></div>
 <div class="deze uzduotis pr-klase" id="uzd-P14-4" data-nr="P14.4"><div class="deze-antraste">14.4 uždavinys <span class="lygis lygis-1">★☆☆ Lengva</span></div>
 <p>Raskite funkcionalo <span class="math inline">J=\displaystyle\int\big(y^2+2xy\,y'_x\big)\,dx</span> ekstremalę.</p>
-<p><em>Nauja tema: variacinis skaičiavimas. Užrašuose prierašas: „Bus sausį“. Užrašuose sprendimas nukirptas po Eulerio lygties užrašymo.</em></p>
 <div class="sprendimas">
 <div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
 <p><strong>Eulerio lygtis.</strong> <span class="math display">\frac{\partial\big(y^2+2xy\,y'\big)}{\partial y}-\frac{d}{dx}\frac{\partial\big(y^2+2xy\,y'\big)}{\partial y'}=0.</span></p>
