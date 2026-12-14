@@ -618,3 +618,6 @@ svg.grafikas polygon { stroke: none; }
 .sv-skaicius { display: inline-block; min-width: 1.6rem; padding: 0 .45rem; margin-left: .3rem; border-radius: 999px; background: var(--akcentas); color: #fff; font: 600 .8rem/1.5 var(--ui-sriftas); text-align: center; vertical-align: middle; }
 .sv-planas { color: var(--pilka); font: .88rem var(--ui-sriftas); }
 .pok-a, .sv-salyga, .bil-uzd { overflow-x: auto; }
+
+/* virsutinė juosta: mygtukai nesusispaudžia, kai daug nuorodų */
+.virsus .meniu, .virsus .atgal { flex-shrink: 0; white-space: nowrap; }
