@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K1. Antros eilės tiesinės DL ir DL sistemos · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=14">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="27"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="17"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="18"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="14"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← K1–K19</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">K1 iš 19 · <span class="k-pr k-pr-A">A · išmokti iki galo + uždaviniai</span></p>
+    <h1>Antros eilės tiesinės DL ir DL sistemos</h1>
+    <p class="hero-info">Paprastosios antrosios eilės tiesinės diferencialinės lygtys.
+Bendrasis sprendinys. Vronskio determinantas. Antrosios eilės tiesinių
+diferencialinių lygčių sprendimo metodai. Diferencialinių lygčių sistemų
+pagrindiniai sprendimo metodai.</p>
+    <div class="k-spalva-juosta" id="k-spalva-juosta"></div>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis k-puslapis" data-k="K1" data-kn="1">
+<div class="deze k-testo-deze k-testas" id="testas"><div class="deze-antraste">Tuščio lapo testas</div>
+<p class="k-testas-info">Užverk viską, paimk lapą ir per 10 min parašyk šio klausimo skeletą iš atminties. Tada atidenk ir įvertink save spalva.</p>
+<div class="k-testas-valdymas"><button type="button" class="egz-kitas" id="k-testas-pradeti">▶ Pradėti testą (10 min)</button>
+<span class="k-laikmatis" id="k-laikmatis" hidden>10:00</span>
+<button type="button" class="k-testas-atidengti" id="k-testas-atidengti" hidden>Atidengti skeletą</button></div>
+<div class="k-vertinimas" id="k-vertinimas"><span>Kaip sekėsi?</span>
+<button type="button" data-s="z" class="k-sp k-sp-z">🟢 Žalia: viską parašiau</button>
+<button type="button" data-s="g" class="k-sp k-sp-g">🟡 Geltona: dalį pamiršau</button>
+<button type="button" data-s="r" class="k-sp k-sp-r">🔴 Raudona: nemoku</button></div>
+<p class="egz-meta k-kitas-kartas" id="k-kitas-kartas"></p>
+</div>
+<div class="k-slepiama">
+<h2 id="skeletas">Skeletas</h2>
+<p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
+<div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys → ⑤ uždavinys</div>
+<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+</div>
+<h2 id="pilnas">Pilnas atsakymas</h2>
+<details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>
+<h3 class="k-is-seno">Iš seno 4 klausimo: Antros eilės tiesinės DL: teorija</h3><div class="deze teorija"><div class="deze-antraste">Trumpai</div>
+<p><strong>Tiesinė antros eilės DL:</strong> <span
+class="math inline">L[y]\equiv y&#39;&#39;+p(x)y&#39;+q(x)y=f(x)</span>;
+homogeninė, kai <span class="math inline">f\equiv0</span>.</p>
+<ul>
+<li><strong>Superpozicija:</strong> jei <span
+class="math inline">y_1,y_2</span> homogeninės sprendiniai, tai ir <span
+class="math inline">c_1y_1+c_2y_2</span>.</li>
+<li><strong>Tiesinė nepriklausomybė:</strong> <span
+class="math inline">c_1y_1+c_2y_2\equiv0</span> tik tada, kai <span
+class="math inline">c_1=c_2=0</span>.</li>
+<li><strong>Vronskio determinantas:</strong> <span
+class="math inline">W(x)=\begin{vmatrix}y_1&amp;y_2\\y_1&#39;&amp;y_2&#39;\end{vmatrix}=y_1y_2&#39;-y_1&#39;y_2</span>.
+Homogeninės lygties sprendiniai nepriklausomi ⇔ <span
+class="math inline">W\ne0</span> (tada <span
+class="math inline">W\ne0</span> visame intervale).</li>
+<li><strong>Liuvilio formulė:</strong> <span
+class="math inline">W(x)=W(x_0)\,e^{-\int_{x_0}^xp(t)\,dt}</span>.</li>
+<li><strong>Bendrasis sprendinys:</strong> homogeninės <span
+class="math inline">y_h=c_1y_1+c_2y_2</span> (<span
+class="math inline">y_1,y_2</span> yra fundamentalioji sistema);
+nehomogeninės <span class="math inline">y=y_h+y_p</span>, kur <span
+class="math inline">y_p</span> bet koks atskirasis sprendinys.</li>
+<li>Žinant vieną sprendinį <span class="math inline">y_1</span>,
+antrasis iš Liuvilio formulės: <span class="math inline">\
+y_2=y_1\displaystyle\int\frac{e^{-\int p\,dx}}{y_1^2}\,dx</span>.</li>
+</ul>
+</div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Superpozicija</div>
+<p><span class="math inline">L</span> tiesinis: <span
+class="math inline">L[c_1y_1+c_2y_2]=c_1L[y_1]+c_2L[y_2]=0</span>.
+Dviejų nehomogeninės sprendinių skirtumas yra homogeninės sprendinys,
+todėl <span class="math inline">y=y_h+y_p</span> apima visus
+sprendinius.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Vronskio determinantas ir nepriklausomybė</div>
+<p>Jei <span class="math inline">c_1y_1+c_2y_2\equiv0</span>, tai ir
+<span class="math inline">c_1y_1&#39;+c_2y_2&#39;\equiv0</span>. Tai
+tiesinė sistema <span class="math inline">c_1,c_2</span> atžvilgiu su
+determinantu <span class="math inline">W</span>. Jei <span
+class="math inline">W\ne0</span>, vienintelis sprendinys <span
+class="math inline">c_1=c_2=0</span>, todėl funkcijos
+nepriklausomos.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Atvirkščiai (sprendiniams): jei <span
+class="math inline">W(x_0)=0</span>, sistema turi nenulinį <span
+class="math inline">(c_1,c_2)</span>. Tada <span
+class="math inline">y=c_1y_1+c_2y_2</span> tenkina <span
+class="math inline">y(x_0)=y&#39;(x_0)=0</span>, o pagal vienatį <span
+class="math inline">y\equiv0</span>, t. y. funkcijos priklausomos.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Liuvilio formulės išvedimas</div>
+<p><span
+class="math inline">W&#39;=y_1y_2&#39;&#39;-y_1&#39;&#39;y_2</span>
+(nariai <span class="math inline">y_1&#39;y_2&#39;</span> išsiprastina).
+Iš lygties <span
+class="math inline">y_i&#39;&#39;=-py_i&#39;-qy_i</span>: <span
+class="math display">W&#39;=y_1(-py_2&#39;-qy_2)-(-py_1&#39;-qy_1)y_2=-p(y_1y_2&#39;-y_1&#39;y_2)=-pW
+.</span> Tai pirmos eilės lygtis, todėl <span
+class="math inline">W=W(x_0)e^{-\int_{x_0}^xp}</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Iš formulės matyti, kad <span class="math inline">W</span> arba
+niekur nelygus nuliui, arba lygus nuliui visur, nes eksponentė niekada
+nelygi nuliui.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Antrasis sprendinys iš pirmojo</div>
+<p><span
+class="math inline">\Big(\frac{y_2}{y_1}\Big)&#39;=\frac{y_1y_2&#39;-y_1&#39;y_2}{y_1^2}=\frac
+W{y_1^2}</span>. Įstatę Liuvilio formulę ir suintegravę gauname <span
+class="math inline">y_2=y_1\int\frac{e^{-\int p}}{y_1^2}dx</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Pavyzdys</div>
+<p><span
+class="math inline">y&#39;&#39;-\frac2xy&#39;+\frac2{x^2}y=0</span>,
+<span class="math inline">y_1=x</span>. <span
+class="math inline">e^{-\int p}=e^{2\ln x}=x^2</span>, todėl <span
+class="math inline">y_2=x\int\frac{x^2}{x^2}dx=x^2</span>. Patikrinimas:
+<span class="math inline">2-\frac2x\cdot2x+\frac2{x^2}x^2=0</span>
+✓.</p></div>
+<h3 class="k-is-seno">Iš seno 5 klausimo: Antros eilės tiesinės DL: metodai</h3><div class="deze teorija"><div class="deze-antraste">Trumpai</div>
+<p><strong>Pastovūs koeficientai:</strong> <span
+class="math inline">y&#39;&#39;+py&#39;+qy=0</span>. Ieškome <span
+class="math inline">y=e^{\lambda x}</span>, gauname
+<strong>charakteristinę lygtį</strong> <span
+class="math inline">\lambda^2+p\lambda+q=0</span>:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Šaknys</th>
+<th>Fundamentalioji sistema</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>realios <span class="math inline">\lambda_1\ne\lambda_2</span></td>
+<td><span class="math inline">e^{\lambda_1x},\
+e^{\lambda_2x}</span></td>
+</tr>
+<tr class="even">
+<td>kartotinė <span class="math inline">\lambda</span></td>
+<td><span class="math inline">e^{\lambda x},\ xe^{\lambda x}</span></td>
+</tr>
+<tr class="odd">
+<td>kompleksinės <span class="math inline">\alpha\pm i\beta</span></td>
+<td><span class="math inline">e^{\alpha x}\cos\beta x,\ e^{\alpha
+x}\sin\beta x</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Nehomogeninė</strong> <span
+class="math inline">y&#39;&#39;+py&#39;+qy=f</span>: <span
+class="math inline">y=y_h+y_p</span>.</p>
+<ul>
+<li><strong>Neapibrėžtųjų koeficientų metodas</strong>, kai <span
+class="math inline">f=e^{ax}(P_n(x)\cos bx+Q_m(x)\sin bx)</span>: <span
+class="math inline">y_p=x^se^{ax}(R_k\cos bx+S_k\sin bx)</span>, <span
+class="math inline">k=\max(n,m)</span>, <span
+class="math inline">s</span> yra šaknies <span
+class="math inline">a+ib</span> kartotinumas.</li>
+<li><strong>Konstantų varijavimas</strong> (bet kokiai <span
+class="math inline">f</span>): <span
+class="math inline">y_p=C_1(x)y_1+C_2(x)y_2</span>, kur <span
+class="math display">C_1&#39;y_1+C_2&#39;y_2=0,\qquad
+C_1&#39;y_1&#39;+C_2&#39;y_2&#39;=f\ \Rightarrow\
+C_1&#39;=-\frac{y_2f}{W},\ C_2&#39;=\frac{y_1f}{W}.</span></li>
+<li><strong>Eilės mažinimas:</strong> <span
+class="math inline">y&#39;&#39;=f(x)</span> integruojame du kartus;
+<span class="math inline">F(x,y&#39;,y&#39;&#39;)=0</span>: <span
+class="math inline">y&#39;=z</span>; <span
+class="math inline">F(y,y&#39;,y&#39;&#39;)=0</span>: <span
+class="math inline">y&#39;=z(y)</span>, <span
+class="math inline">y&#39;&#39;=z\frac{dz}{dy}</span>.</li>
+<li><strong>Oilerio lygtis</strong> <span
+class="math inline">x^2y&#39;&#39;+axy&#39;+by=0</span>: keitinys <span
+class="math inline">x=e^t</span> arba <span
+class="math inline">y=x^\lambda</span>.</li>
+</ul>
+</div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Charakteristinė lygtis</div>
+<p>Įstačius <span class="math inline">y=e^{\lambda x}</span>: <span
+class="math inline">(\lambda^2+p\lambda+q)e^{\lambda x}=0</span>, o
+<span class="math inline">e^{\lambda x}\ne0</span>. Taip diferencialinė
+lygtis virsta algebrine.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Kartotinė šaknis</div>
+<p>Jei <span class="math inline">\lambda_0</span> dviguba, tai <span
+class="math inline">\lambda^2+p\lambda+q=(\lambda-\lambda_0)^2</span> ir
+<span class="math inline">p=-2\lambda_0</span>. Antrąjį sprendinį
+randame Liuvilio formule: <span
+class="math inline">y_2=e^{\lambda_0x}\int\frac{e^{2\lambda_0x}}{e^{2\lambda_0x}}dx=xe^{\lambda_0x}</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Kompleksinės šaknys</div>
+<p><span class="math inline">e^{(\alpha+i\beta)x}=e^{\alpha x}(\cos\beta
+x+i\sin\beta x)</span>. Lygtis turi realius koeficientus, todėl realioji
+ir menamoji dalys yra atskirai sprendiniai.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Konstantų varijavimas</div>
+<p>Ieškome <span class="math inline">y=C_1y_1+C_2y_2</span>. Papildoma
+sąlyga <span class="math inline">C_1&#39;y_1+C_2&#39;y_2=0</span>
+(laisvai pasirenkama) supaprastina <span
+class="math inline">y&#39;=C_1y_1&#39;+C_2y_2&#39;</span>. Tada <span
+class="math inline">y&#39;&#39;=C_1&#39;y_1&#39;+C_2&#39;y_2&#39;+C_1y_1&#39;&#39;+C_2y_2&#39;&#39;</span>.
+Įstačius į lygtį, nariai su <span class="math inline">C_i</span>
+išsiprastina (nes <span class="math inline">y_i</span> sprendiniai),
+lieka <span
+class="math inline">C_1&#39;y_1&#39;+C_2&#39;y_2&#39;=f</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Sistemos determinantas yra Vronskio <span
+class="math inline">W\ne0</span>, todėl ji visada išsprendžiama
+(Kramerio taisyklė).</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Rezonansas (kodėl $x^s$)</div>
+<p>Jei <span class="math inline">f=e^{ax}</span> ir <span
+class="math inline">a</span> yra charakteristinės lygties šaknis, tai
+<span class="math inline">Ae^{ax}</span> duoda <span
+class="math inline">L[Ae^{ax}]=0</span> ir negali būti lygu <span
+class="math inline">f</span>. Todėl dauginame iš <span
+class="math inline">x</span> (arba <span class="math inline">x^2</span>
+dvigubai šakniai). Pvz., <span class="math inline">y&#39;&#39;+y=\cos
+x</span>: <span class="math inline">y_p=\frac x2\sin x</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">6. Eilės mažinimas, kai nėra $x$</div>
+<p><span class="math inline">y&#39;&#39;=g(y,y&#39;)</span>: <span
+class="math inline">y&#39;=z(y)</span>, <span
+class="math inline">y&#39;&#39;=\frac{dz}{dx}=\frac{dz}{dy}\frac{dy}{dx}=z\frac{dz}{dy}</span>.
+Lieka pirmos eilės lygtis <span
+class="math inline">z\,z&#39;=g(y,z)</span>.</p></div>
+<h3 class="k-is-seno">Iš seno 7 klausimo: Paprastųjų DL sistemos</h3><div class="deze teorija"><div class="deze-antraste">Trumpai</div>
+<p><strong>Normalioji sistema:</strong> <span
+class="math inline">\dfrac{d\vec y}{dx}=\vec f(x,\vec y)</span>, <span
+class="math inline">\vec y=(y_1,\dots,y_n)</span>; Koši uždavinys <span
+class="math inline">\vec y(x_0)=\vec y_0</span>. Kiekvieną <span
+class="math inline">n</span>-tos eilės lygtį galima paversti sistema
+(<span class="math inline">y_1=y</span>, <span
+class="math inline">y_2=y&#39;</span>, …), ir atvirkščiai.</p>
+<p><strong>Sprendimo būdai:</strong></p>
+<ol type="1">
+<li><strong>Eliminavimas (suvedimas į vieną lygtį):</strong> iš vienos
+lygties išreiškiame vieną nežinomąjį, diferencijuojame ir įstatome į
+kitą. Gaunama aukštesnės eilės lygtis vienam nežinomajam.</li>
+<li><strong>Integruojamos kombinacijos:</strong> sudedame ar sudauginame
+lygtis taip, kad gautume lengvai integruojamą lygtį (pvz., <span
+class="math inline">(y+z)&#39;=\dots</span>). Gaunami pirmieji
+integralai.</li>
+<li><strong>Tiesinė sistema su pastoviais koeficientais</strong> <span
+class="math inline">\vec y&#39;=A\vec y</span>: ieškome <span
+class="math inline">\vec y=\vec v\,e^{\lambda x}</span>, gauname <span
+class="math inline">(A-\lambda I)\vec v=0</span>, <span
+class="math inline">\det(A-\lambda I)=0</span>. Bendrasis sprendinys
+<span class="math inline">\vec y=\sum c_k\vec v_ke^{\lambda_kx}</span>
+(kai tikrinės reikšmės skirtingos).</li>
+<li><strong>Nehomogeninė</strong> <span class="math inline">\vec
+y&#39;=A\vec y+\vec f</span>: <span class="math inline">\vec y=\vec
+y_h+\vec y_p</span>, <span class="math inline">\vec y_p</span> randamas
+konstantų varijavimu arba neapibrėžtais koeficientais; taip pat
+<strong>Laplaso transformacija</strong>.</li>
+</ol>
+</div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Pavyzdys: eliminavimas</div>
+<p><span class="math inline">y&#39;=z</span>, <span
+class="math inline">z&#39;=-y</span>. Iš pirmos <span
+class="math inline">z=y&#39;</span>, įstatome į antrą: <span
+class="math inline">y&#39;&#39;=-y</span>. Todėl <span
+class="math inline">y=c_1\cos x+c_2\sin x</span>, <span
+class="math inline">z=y&#39;=-c_1\sin x+c_2\cos x</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Tikrinių verčių metodas</div>
+<p><span class="math inline">\vec y=\vec ve^{\lambda x}</span>: <span
+class="math inline">\lambda\vec ve^{\lambda x}=A\vec ve^{\lambda
+x}</span> ⇒ <span class="math inline">(A-\lambda I)\vec v=0</span>.
+Nenulinis <span class="math inline">\vec v</span> egzistuoja tik tada,
+kai <span class="math inline">\det(A-\lambda I)=0</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Tai ta pati idėja kaip charakteristinė lygtis: eksponentė
+išdiferencijuota lieka eksponente, todėl diferencialinė lygtis virsta
+algebrine.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Kompleksinės ir kartotinės tikrinės reikšmės</div>
+<p>Kompleksinei <span class="math inline">\lambda=\alpha+i\beta</span>
+realiąją ir menamąją <span class="math inline">\vec ve^{\lambda
+x}</span> dalis imame kaip du realius sprendinius. Kartotinei, jei
+trūksta tikrinių vektorių, ieškome <span class="math inline">(\vec
+a+\vec bx)e^{\lambda x}</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Fundamentalioji matrica</div>
+<p>Iš <span class="math inline">n</span> nepriklausomų sprendinių
+sudaroma matrica <span class="math inline">\Phi(x)</span>; <span
+class="math inline">\vec y_h=\Phi\vec c</span>. Nehomogeninei
+varijuojame: <span class="math inline">\vec y=\Phi(x)\vec c(x)</span> ⇒
+<span class="math inline">\Phi\,\dfrac{d\vec c}{dx}=\vec f</span> ⇒
+<span class="math inline">\vec c=\int\Phi^{-1}\vec f\,dx</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Laplaso metodas</div>
+<p>Transformavus kiekvieną lygtį, <span class="math inline">p\vec Y-\vec
+y(0)=A\vec Y+\vec F</span> ⇒ <span class="math inline">\vec
+Y=(pI-A)^{-1}(\vec y(0)+\vec F)</span>. Pradinės sąlygos įeina
+iškart.</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div><ul>
+<li><span class="math inline">W\ne0</span> kaip nepriklausomybės
+kriterijus galioja <strong>tos pačios tiesinės lygties
+sprendiniams</strong>. Bet kokioms funkcijoms <span
+class="math inline">W\equiv0</span> nebūtinai reiškia
+priklausomybę.</li>
+<li>Liuvilio formulėje <span class="math inline">p</span> yra
+koeficientas prie <span class="math inline">y&#39;</span>, kai prie
+<span class="math inline">y&#39;&#39;</span> koeficientas lygus 1. Pirma
+padalyk lygtį iš koeficiento prie <span
+class="math inline">y&#39;&#39;</span>.</li>
+<li>Bendrasis nehomogeninės sprendinys yra <span
+class="math inline">y_h+y_p</span>, ne tik <span
+class="math inline">y_p</span>.</li>
+</ul>
+<ul>
+<li>Rezonanso atveju užmirštamas daugiklis <span
+class="math inline">x^s</span>.</li>
+<li>Neapibrėžtųjų koeficientų metodas tinka tik pastoviems koeficientams
+ir specialiai <span class="math inline">f</span> formai; kitais atvejais
+reikia varijavimo.</li>
+<li>Varijuojant pirma padalyk lygtį iš koeficiento prie <span
+class="math inline">y&#39;&#39;</span>, nes formulėje dešinėje turi būti
+būtent <span class="math inline">f</span> iš <span
+class="math inline">y&#39;&#39;+\dots=f</span>.</li>
+<li>Pradines sąlygas statyk į <strong>bendrąjį</strong> sprendinį <span
+class="math inline">y_h+y_p</span>, ne į <span
+class="math inline">y_h</span>.</li>
+</ul>
+<ul>
+<li>Eliminuojant gaunama aukštesnės eilės lygtis. Jos konstantos jau
+nusako ir antrąjį nežinomąjį, todėl antrojo nereikia integruoti atskirai
+(kitaip atsiranda per daug konstantų).</li>
+<li>Bendrajame sprendinyje turi būti tiek konstantų, kiek yra lygčių
+eilių suma.</li>
+<li>Tikriniai vektoriai nustatyti tik iki daugiklio, todėl tikrinkite
+įstatydami.</li>
+</ul></div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti po rašto darbo. Atsakyk garsiai, tada atidenk ir pažymėk. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnas vietas</a>.</p>
+<div class="pok-k" data-pk="4.1"><p class="pok-q"><span class="pok-nr">4.1</span> Kodėl Vronskio determinantas arba visur nelygus nuliui, arba visur
+lygus?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Iš Liuvilio formulės <span class="math inline">W(x)=W(x_0)e^{-\int
+p}</span>: eksponentė niekada nelygi nuliui, todėl <span
+class="math inline">W</span> ženklas ir „nuliškumas“ nusako <span
+class="math inline">W(x_0)</span>.</p></div></div>
+<div class="pok-k" data-pk="4.2"><p class="pok-q"><span class="pok-nr">4.2</span> Kodėl antros eilės lygties fundamentalioji sistema turi lygiai 2
+funkcijas?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Sprendinį vienareikšmiškai nusako dvi pradinės sąlygos <span
+class="math inline">y(x_0),y&#39;(x_0)</span>, todėl sprendinių erdvė
+yra izomorfinė <span class="math inline">\mathbb R^2</span>, t. y.
+dvimatė.</p></div></div>
+<div class="pok-k" data-pk="4.3"><p class="pok-q"><span class="pok-nr">4.3</span> Kaip rasti antrąjį sprendinį, jei žinomas vienas?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Iš Liuvilio formulės: <span
+class="math inline">(y_2/y_1)&#39;=W/y_1^2</span>, todėl <span
+class="math inline">y_2=y_1\int\frac{e^{-\int p}}{y_1^2}dx</span>. Arba
+keitiniu <span class="math inline">y=y_1v</span>, kuris sumažina
+eilę.</p></div></div>
+<div class="pok-k" data-pk="4.4"><p class="pok-q"><span class="pok-nr">4.4</span> Ar <span class="math inline">\sin x</span> ir <span
+class="math inline">\cos x</span> nepriklausomi? Įrodyk.</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span class="math inline">W=\sin x(-\sin x)-\cos x\cos
+x=-1\ne0</span>, todėl nepriklausomi. Tai atitinka Liuvilio formulę
+lygčiai <span class="math inline">y&#39;&#39;+y=0</span> (<span
+class="math inline">p=0</span> ⇒ <span
+class="math inline">W=\text{const}</span>).</p></div></div>
+<div class="pok-k" data-pk="5.1"><p class="pok-q"><span class="pok-nr">5.1</span> Kodėl kartotinės šaknies atveju atsiranda <span
+class="math inline">xe^{\lambda x}</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Iš Liuvilio formulės: <span class="math inline">W=e^{-\int
+p}=e^{2\lambda_0x}</span>, todėl <span
+class="math inline">(y_2/y_1)&#39;=1</span> ir <span
+class="math inline">y_2=xy_1</span>. Arba ribiniu perėjimu: <span
+class="math inline">\frac{e^{\lambda_1x}-e^{\lambda_2x}}{\lambda_1-\lambda_2}\to
+xe^{\lambda x}</span>.</p></div></div>
+<div class="pok-k" data-pk="5.2"><p class="pok-q"><span class="pok-nr">5.2</span> Kodėl konstantų varijavime galime laisvai reikalauti <span
+class="math inline">C_1&#39;y_1+C_2&#39;y_2=0</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Dvi nežinomos funkcijos <span class="math inline">C_1,C_2</span>
+nusakomos viena lygtimi, todėl turime laisvę uždėti dar vieną sąlygą. Ją
+pasirenkame taip, kad <span class="math inline">y&#39;</span> neturėtų
+<span class="math inline">C_i&#39;</span> ir <span
+class="math inline">y&#39;&#39;</span> turėtų tik pirmąsias
+išvestines.</p></div></div>
+<div class="pok-k" data-pk="5.3"><p class="pok-q"><span class="pok-nr">5.3</span> Kas yra rezonansas fizikiškai?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Kai išorinė jėga svyruoja sistemos savuoju dažniu (<span
+class="math inline">y&#39;&#39;+\omega^2y=\cos\omega t</span>),
+amplitudė auga tiesiškai laike: <span class="math inline">y_p=\frac
+t{2\omega}\sin\omega t</span>.</p></div></div>
+<div class="pok-k" data-pk="5.4"><p class="pok-q"><span class="pok-nr">5.4</span> Kada naudoti neapibrėžtus koeficientus, o kada varijavimą?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Neapibrėžtus koeficientus, kai koeficientai pastovūs, o <span
+class="math inline">f</span> yra eksponentės, polinomo, sinuso ar
+kosinuso sandauga (greičiau). Varijavimą bet kuriai tolydžiai <span
+class="math inline">f</span>, pvz., <span
+class="math inline">\frac1{\cos x}</span>, arba kai koeficientai
+kintami, bet žinomi <span class="math inline">y_1,y_2</span>.</p></div></div>
+<div class="pok-k" data-pk="7.1"><p class="pok-q"><span class="pok-nr">7.1</span> Kodėl <span class="math inline">n</span>-tos eilės lygtis ekvivalenti
+<span class="math inline">n</span> pirmos eilės lygčių sistemai?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Pažymėjus <span class="math inline">y_1=y</span>, <span
+class="math inline">y_2=y&#39;</span>, …, <span
+class="math inline">y_n=y^{(n-1)}</span> gaunama <span
+class="math inline">y_k&#39;=y_{k+1}</span>, <span
+class="math inline">y_n&#39;=f(x,y_1,\dots,y_n)</span>. Atvirkščiai,
+eliminuojant normaliąją sistemą galima suvesti į vieną lygtį.</p></div></div>
+<div class="pok-k" data-pk="7.2"><p class="pok-q"><span class="pok-nr">7.2</span> Kiek laisvų konstantų turi tiesinės <span
+class="math inline">n</span> lygčių sistemos bendrasis sprendinys?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span class="math inline">n</span> (kai sistema normalioji): tiek,
+kiek pradinių sąlygų <span class="math inline">\vec y(x_0)</span>.</p></div></div>
+<div class="pok-k" data-pk="7.3"><p class="pok-q"><span class="pok-nr">7.3</span> Kas yra pirmasis integralas?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Funkcija <span class="math inline">\Phi(x,\vec y)</span>, kuri
+išilgai sprendinio pastovi: <span class="math inline">\Phi=C</span>.
+Pvz., sistemai <span class="math inline">y&#39;=z</span>, <span
+class="math inline">z&#39;=-y</span>: <span
+class="math inline">y^2+z^2=C</span> (energijos tvermė).</p></div></div>
+<div class="pok-k" data-pk="7.4"><p class="pok-q"><span class="pok-nr">7.4</span> Kaip Laplaso transformacija padeda spręsti sistemas?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Išvestinės virsta daugyba iš <span class="math inline">p</span>,
+sistema virsta tiesine algebrine sistema vaizdams, pradinės sąlygos
+įeina iškart. Paskui atvirkštinė transformacija (dažnai per paprastąsias
+trupmenas arba reziduumus).</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-03.html">3. Antros eilės DL</a> · <a href="tema-05.html">5. DL sistemos</a> · <strong>pratybos:</strong> <a href="pratybos.html#p6">6 p.</a> <a href="pratybos.html#p7">7 p.</a> · <strong>senas sąrašas:</strong> <a href="klausimas-04.html">4</a>, <a href="klausimas-05.html">5</a>, <a href="klausimas-07.html">7</a></p>
+</div>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="egzaminas.html"><span>← Atgal</span><strong>Pasiruošimas egzaminui</strong></a>
+  <a class="puslapis-kitas" href="k-02.html"><span>K2 →</span><strong>Mechaninis osciliatorius</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz-duomenys.js?v=2"></script>
+<script src="egz.js?v=3"></script>
+<script src="egzk.js?v=1"></script>
+</body>
+</html>

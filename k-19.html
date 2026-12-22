@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K19. Sąlyginis ekstremumas, Lagranžas, Hamiltonas · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=14">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="27"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="17"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="18"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="14"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← K1–K19</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">K19 iš 19 · <span class="k-pr k-pr-B">B · apibrėžimai, formulė, idėja, pavyzdys</span></p>
+    <h1>Sąlyginis ekstremumas, Lagranžas, Hamiltonas</h1>
+    <p class="hero-info">Variacinis skaičiavimas. Pagrindinė teorema. Variaciniai sąlyginio
+ekstremumo uždaviniai. Eulerio teorema. Funkcionalas fizikoje. Lagranžo
+funkcija. Klasikinė Hamiltono funkcija. Mažiausiojo veikimo (Hamiltono)
+principas.</p>
+    <div class="k-spalva-juosta" id="k-spalva-juosta"></div>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis k-puslapis" data-k="K19" data-kn="19">
+<div class="deze k-testo-deze k-testas" id="testas"><div class="deze-antraste">Tuščio lapo testas</div>
+<p class="k-testas-info">Užverk viską, paimk lapą ir per 10 min parašyk šio klausimo skeletą iš atminties. Tada atidenk ir įvertink save spalva.</p>
+<div class="k-testas-valdymas"><button type="button" class="egz-kitas" id="k-testas-pradeti">▶ Pradėti testą (10 min)</button>
+<span class="k-laikmatis" id="k-laikmatis" hidden>10:00</span>
+<button type="button" class="k-testas-atidengti" id="k-testas-atidengti" hidden>Atidengti skeletą</button></div>
+<div class="k-vertinimas" id="k-vertinimas"><span>Kaip sekėsi?</span>
+<button type="button" data-s="z" class="k-sp k-sp-z">🟢 Žalia: viską parašiau</button>
+<button type="button" data-s="g" class="k-sp k-sp-g">🟡 Geltona: dalį pamiršau</button>
+<button type="button" data-s="r" class="k-sp k-sp-r">🔴 Raudona: nemoku</button></div>
+<p class="egz-meta k-kitas-kartas" id="k-kitas-kartas"></p>
+</div>
+<div class="k-slepiama">
+<h2 id="skeletas">Skeletas</h2>
+<p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
+<div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys</div>
+<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+</div>
+<h2 id="pilnas">Pilnas atsakymas</h2>
+<details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>
+<h3 class="k-is-seno">Iš seno 26 klausimo: Sąlyginis ekstremumas</h3><div class="deze teorija"><div class="deze-antraste">Trumpai</div>
+<p><strong>Izoperimetrinis uždavinys:</strong> <span
+class="math display">J[y]=\int_a^bF(x,y,y&#39;)dx\to\text{extr},\qquad
+K[y]=\int_a^bG(x,y,y&#39;)dx=l,\qquad y(a)=A,\ y(b)=B.</span>
+<strong>Lagranžo daugiklių taisyklė:</strong> sudarome <span
+class="math inline">H=F+\lambda G</span> ir rašome Eulerio lygtį jam:
+<span class="math display">H_y-\frac{d}{dx}H_{y&#39;}=0,\qquad
+H=F+\lambda G .</span> Trys konstantos (<span
+class="math inline">C_1,C_2,\lambda</span>) randamos iš <span
+class="math inline">y(a)=A</span>, <span
+class="math inline">y(b)=B</span> ir <span
+class="math inline">K[y]=l</span>.</p>
+<p><strong>Klasikinis uždavinys (Didonės):</strong> tarp duoto ilgio
+kreivių rasti tą, kuri apriboja didžiausią plotą. <span
+class="math inline">F=y</span>, <span
+class="math inline">G=\sqrt{1+y&#39;^2}</span>. Atsakymas:
+<strong>apskritimo lankas</strong>.</p>
+<p><strong>Sąlyginis ekstremumas su holonominiu ryšiu</strong> <span
+class="math inline">\varphi(x,y,z)=0</span> (pvz. geodezinės
+paviršiuje): <span class="math inline">H=F+\lambda(x)\varphi</span>, kur
+<span class="math inline">\lambda</span> yra <span
+class="math inline">x</span> funkcija.</p>
+<p><strong>Hamiltono funkcija:</strong> pažymime <span
+class="math inline">p=F_{y&#39;}</span> (impulsas) ir <span
+class="math display">\mathcal H(x,y,p)=y&#39;p-F .</span> Eulerio lygtis
+tampa kanoninėmis lygtimis <span
+class="math inline">y&#39;=\dfrac{\partial\mathcal H}{\partial
+p}</span>, <span class="math inline">p&#39;=-\dfrac{\partial\mathcal
+H}{\partial y}</span>. Jei <span class="math inline">F</span>
+nepriklauso nuo <span class="math inline">x</span>, <span
+class="math inline">\mathcal H=\text{const}</span> (energijos
+tvermė).</p>
+</div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Kodėl atsiranda daugiklis</div>
+<p>Variacija turi išlaikyti sąlygą, todėl imame dviejų parametrų šeimą
+<span
+class="math inline">y+\varepsilon_1\eta_1+\varepsilon_2\eta_2</span>.
+Sąlyginio ekstremumo uždavinys funkcijai <span
+class="math inline">\Phi(\varepsilon_1,\varepsilon_2)</span> su ryšiu
+<span class="math inline">\Psi(\varepsilon_1,\varepsilon_2)=l</span>
+sprendžiamas Lagranžo daugikliu, kaip ir įprastoje analizėje: <span
+class="math inline">\nabla(\Phi+\lambda\Psi)=0</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Su viena <span class="math inline">\eta</span> negalėtume pakeisti
+<span class="math inline">y</span>, nepažeidę sąlygos <span
+class="math inline">K[y]=l</span>. Antroji kryptis <span
+class="math inline">\eta_2</span> „kompensuoja“ sąlygos pokytį.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Išimtis</div>
+<p>Taisyklė negalioja, jei <span class="math inline">y</span> yra
+funkcionalo <span class="math inline">K</span> ekstremalė (tada <span
+class="math inline">\delta K\equiv0</span>, ir daugiklis „neveikia“).
+Tokiu atveju imame <span class="math inline">\lambda_0F+\lambda
+G</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Didonės uždavinio sprendimas</div>
+<p><span class="math inline">H=y+\lambda\sqrt{1+y&#39;^2}</span>
+nepriklauso nuo <span class="math inline">x</span>, todėl taikome
+Beltrami: <span class="math inline">H-y&#39;H_{y&#39;}=C</span>: <span
+class="math display">y+\frac{\lambda}{\sqrt{1+y&#39;^2}}=C_1 .</span>
+Pažymėję <span class="math inline">y&#39;=\operatorname{tg}t</span>,
+gauname <span class="math inline">y-C_1=-\lambda\cos t</span>, o <span
+class="math inline">dx=\dfrac{dy}{y&#39;}=\lambda\cos t\,dt</span>,
+todėl <span class="math inline">x-C_2=\lambda\sin t</span>, t. y. <span
+class="math inline">(x-C_2)^2+(y-C_1)^2=\lambda^2</span>. Tai
+apskritimas, <span class="math inline">|\lambda|</span> yra jo
+spindulys.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Kanoninės lygtys</div>
+<p><span class="math inline">d\mathcal
+H=p\,dy&#39;+y&#39;dp-F_xdx-F_ydy-F_{y&#39;}dy&#39;=y&#39;dp-F_ydy-F_xdx</span>,
+nes <span class="math inline">p=F_{y&#39;}</span>. Todėl <span
+class="math inline">\mathcal H_p=y&#39;</span>, <span
+class="math inline">\mathcal H_y=-F_y</span>. Eulerio lygtis <span
+class="math inline">p&#39;=F_y</span> virsta <span
+class="math inline">p&#39;=-\mathcal H_y</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Mechanikoje <span class="math inline">F=L=T-U</span>, <span
+class="math inline">p=\partial L/\partial\dot q</span>, o <span
+class="math inline">\mathcal H=p\dot q-L=T+U</span> yra energija. Antros
+eilės lygtis virsta dviem pirmos eilės lygtimis.</p>
+</div></div>
+<h3 class="k-is-seno">Iš seno 27 klausimo: Stygos variacinis principas</h3><div class="deze teorija"><div class="deze-antraste">Trumpai</div>
+<p><strong>Hamiltono (mažiausio veikimo) principas:</strong> tikrasis
+judėjimas yra veikimo <span
+class="math inline">S=\int_{t_1}^{t_2}L\,dt</span>, <span
+class="math inline">L=T-U</span>, ekstremalė.</p>
+<p><strong>Styga:</strong> kinetinė ir potencinė energija <span
+class="math display">T=\frac12\int_0^l\rho\,u_t^2\,dx,\qquad
+U=\frac12\int_0^lT_0\,u_x^2\,dx-\int_0^lF\,u\,dx,</span> (<span
+class="math inline">T_0</span> yra įtempimas, <span
+class="math inline">F</span> yra išorinė jėga ilgio vienetui). Veikimas
+<span
+class="math display">S[u]=\int_{t_1}^{t_2}\!\!\int_0^l\Big(\frac12\rho
+u_t^2-\frac12T_0u_x^2+Fu\Big)dx\,dt .</span> <strong>Eulerio ir
+Ostrogradskio lygtis</strong> (<span class="math inline">\mathcal
+L=\frac12\rho u_t^2-\frac12T_0u_x^2+Fu</span>): <span
+class="math display">\mathcal L_u-\frac{\partial}{\partial t}\mathcal
+L_{u_t}-\frac{\partial}{\partial x}\mathcal L_{u_x}=0\ \Longrightarrow\
+F-\rho u_{tt}+T_0u_{xx}=0,</span> t. y. <span class="math inline">\rho
+u_{tt}=T_0u_{xx}+F</span>, arba <span
+class="math inline">u_{tt}=a^2u_{xx}+f</span>, <span
+class="math inline">a^2=T_0/\rho</span>.</p>
+</div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Leistinos variacijos</div>
+<p><span class="math inline">u+\varepsilon\eta</span>, kur <span
+class="math inline">\eta=0</span> galuose <span
+class="math inline">x=0</span>, <span class="math inline">x=l</span>
+(įtvirtinti kraštai) ir laiko momentais <span
+class="math inline">t_1</span>, <span class="math inline">t_2</span>
+(padėtys tada laikomos žinomomis).</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Variacijos skaičiavimas</div>
+<p><span class="math display">\delta
+S=\int_{t_1}^{t_2}\!\!\int_0^l\big(\rho
+u_t\eta_t-T_0u_x\eta_x+F\eta\big)dx\,dt .</span> Pirmąjį narį
+integruojame dalimis pagal <span class="math inline">t</span>, antrąjį
+pagal <span class="math inline">x</span>. Ribiniai nariai lygūs nuliui:
+<span class="math display">\delta S=\iint\big(-\rho
+u_{tt}+T_0u_{xx}+F\big)\eta\,dx\,dt=0 .</span> Pagal lemą gauname stygos
+lygtį.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Tai ta pati schema kaip Eulerio lygčiai, tik dviem kintamaisiais
+<span class="math inline">(x,t)</span>. Integravimas dalimis perkelia
+išvestines nuo <span class="math inline">\eta</span> ant <span
+class="math inline">u</span>.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Laisvas galas (natūrali kraštinė sąlyga)</div>
+<p>Jei galas <span class="math inline">x=l</span> laisvas, <span
+class="math inline">\eta(l,t)\neq0</span>. Tada lieka ribinis narys
+<span class="math inline">-\int T_0u_x\eta\big|_{x=l}dt</span>, kuris
+turi būti lygus nuliui su bet kokia <span
+class="math inline">\eta</span>. Gauname <span
+class="math inline">u_x(l,t)=0</span>. Su tamprumu (<span
+class="math inline">U</span> papildomas <span
+class="math inline">\frac12ku^2(l)</span>) gautume III rūšies sąlygą
+<span class="math inline">T_0u_x+ku=0</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Statinis atvejis</div>
+<p>Jei <span class="math inline">u</span> nepriklauso nuo <span
+class="math inline">t</span>, principas virsta potencinės energijos
+minimumu: <span class="math inline">-T_0u&#39;&#39;=F</span> (stygos
+pusiausvyra).</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div><ul>
+<li>Daugiklis <span class="math inline">\lambda</span> izoperimetriniame
+uždavinyje yra <strong>konstanta</strong>, o holonominio ryšio atveju
+<strong>funkcija</strong> <span
+class="math inline">\lambda(x)</span>.</li>
+<li>Konstantų yra trys, todėl reikia trijų sąlygų: dviejų kraštinių ir
+izoperimetrinės.</li>
+<li>Ženklas: <span class="math inline">\mathcal
+H=y&#39;F_{y&#39;}-F</span>, ne <span
+class="math inline">F-y&#39;F_{y&#39;}</span> (antrasis skiriasi ženklu,
+bet irgi pastovus).</li>
+<li>Didonės uždavinyje gautas lankas turi tilpti: ilgis <span
+class="math inline">l</span> negali būti mažesnis už atstumą tarp
+galų.</li>
+</ul>
+<ul>
+<li><span class="math inline">L=T-U</span> (skirtumas), ne <span
+class="math inline">T+U</span> (tai energija).</li>
+<li>Išorinė jėga įeina į <span class="math inline">U</span> su minuso
+ženklu (<span class="math inline">-Fu</span>), todėl į <span
+class="math inline">\mathcal L</span> su pliusu.</li>
+<li>Laisvo galo sąlyga <span class="math inline">u_x=0</span> išplaukia
+pati iš variacinio principo, jos nereikia papildomai reikalauti.</li>
+<li>Dvigubas integralas pagal <span class="math inline">x</span> ir
+<span class="math inline">t</span>: nepamiršti integruoti dalimis abiem
+kintamaisiais.</li>
+</ul></div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti po rašto darbo. Atsakyk garsiai, tada atidenk ir pažymėk. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnas vietas</a>.</p>
+<div class="pok-k" data-pk="26.1"><p class="pok-q"><span class="pok-nr">26.1</span> Kaip sprendžiamas izoperimetrinis uždavinys?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Sudarome <span class="math inline">H=F+\lambda G</span> ir rašome jam
+Eulerio lygtį. Konstantas <span
+class="math inline">C_1,C_2,\lambda</span> randame iš dviejų kraštinių
+sąlygų ir sąlygos <span class="math inline">\int G=l</span>.</p></div></div>
+<div class="pok-k" data-pk="26.2"><p class="pok-q"><span class="pok-nr">26.2</span> Kodėl Didonės uždavinio atsakymas yra apskritimas?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span class="math inline">H=y+\lambda\sqrt{1+y&#39;^2}</span>
+nepriklauso nuo <span class="math inline">x</span>. Pirmasis integralas
+<span class="math inline">y+\lambda/\sqrt{1+y&#39;^2}=C_1</span>
+parametrizuojasi kaip <span
+class="math inline">(x-C_2)^2+(y-C_1)^2=\lambda^2</span>.</p></div></div>
+<div class="pok-k" data-pk="26.3"><p class="pok-q"><span class="pok-nr">26.3</span> Kuo skiriasi izoperimetrinė ir holonominė sąlyga?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Izoperimetrinė yra integralinė (<span class="math inline">\int
+G=l</span>), daugiklis yra konstanta. Holonominė galioja kiekviename
+taške (<span class="math inline">\varphi(x,y,z)=0</span>), daugiklis yra
+funkcija <span class="math inline">\lambda(x)</span>.</p></div></div>
+<div class="pok-k" data-pk="26.4"><p class="pok-q"><span class="pok-nr">26.4</span> Kas yra Hamiltono funkcija ir kanoninės lygtys?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span class="math inline">p=F_{y&#39;}</span>, <span
+class="math inline">\mathcal H=y&#39;p-F</span>. Lygtys: <span
+class="math inline">y&#39;=\mathcal H_p</span>, <span
+class="math inline">p&#39;=-\mathcal H_y</span>. Jos ekvivalenčios
+Eulerio lygčiai.</p></div></div>
+<div class="pok-k" data-pk="26.5"><p class="pok-q"><span class="pok-nr">26.5</span> Kada Hamiltono funkcija pastovi?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Kai <span class="math inline">F</span> išreikštai nepriklauso nuo
+<span class="math inline">x</span> (laiko): <span
+class="math inline">\frac{d\mathcal H}{dx}=-F_x=0</span>. Mechanikoje
+tai energijos tvermė.</p></div></div>
+<div class="pok-k" data-pk="27.1"><p class="pok-q"><span class="pok-nr">27.1</span> Suformuluok Hamiltono principą stygai.</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Tikrasis stygos judėjimas yra veikimo <span
+class="math inline">S=\int\!\!\int(\frac12\rho
+u_t^2-\frac12T_0u_x^2+Fu)dx\,dt</span> ekstremalė tarp fiksuotų padėčių
+momentais <span class="math inline">t_1</span>, <span
+class="math inline">t_2</span>.</p></div></div>
+<div class="pok-k" data-pk="27.2"><p class="pok-q"><span class="pok-nr">27.2</span> Išvesk stygos lygtį iš veikimo.</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span class="math inline">\mathcal L_u=F</span>, <span
+class="math inline">\mathcal L_{u_t}=\rho u_t</span>, <span
+class="math inline">\mathcal L_{u_x}=-T_0u_x</span>. Eulerio ir
+Ostrogradskio lygtis: <span class="math inline">F-\rho
+u_{tt}+T_0u_{xx}=0</span>.</p></div></div>
+<div class="pok-k" data-pk="27.3"><p class="pok-q"><span class="pok-nr">27.3</span> Iš kur gaunama laisvo galo kraštinė sąlyga?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Iš ribinio nario po integravimo dalimis pagal <span
+class="math inline">x</span>: kai <span
+class="math inline">\eta(l,t)</span> laisva, reikia <span
+class="math inline">T_0u_x(l,t)=0</span>. Tai natūrali kraštinė
+sąlyga.</p></div></div>
+<div class="pok-k" data-pk="27.4"><p class="pok-q"><span class="pok-nr">27.4</span> Kodėl potencinė energija yra <span
+class="math inline">\frac12T_0u_x^2</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Tai įtempimo darbas ištempiant elementą: <span
+class="math inline">\sqrt{1+u_x^2}-1\approx\frac12u_x^2</span>.</p></div></div>
+<div class="pok-k" data-pk="27.5"><p class="pok-q"><span class="pok-nr">27.5</span> Kuo skiriasi Lagranžo funkcija ir energija?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span class="math inline">L=T-U</span>, o energija <span
+class="math inline">E=T+U</span>. Veikimo ekstremalė duoda judėjimo
+lygtį, o energija yra pastovi, kai <span class="math inline">L</span>
+nepriklauso nuo laiko.</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-18.html">18. Sąlyginis ekstremumas</a> · <strong>pratybos:</strong> <a href="pratybos.html#p15">15 p.</a> · <strong>senas sąrašas:</strong> <a href="klausimas-26.html">26</a>, <a href="klausimas-27.html">27</a></p>
+</div>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="k-18.html"><span>← K18</span><strong>Judamieji rėžiai, transversalumas</strong></a>
+  <a class="puslapis-kitas" href="silpnos-vietos.html"><span>Toliau →</span><strong>Silpnos vietos</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz-duomenys.js?v=2"></script>
+<script src="egz.js?v=3"></script>
+<script src="egzk.js?v=1"></script>
+</body>
+</html>

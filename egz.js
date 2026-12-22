@@ -63,7 +63,7 @@
     d.innerHTML = '<p class="pok-q"><span class="pok-nr">' + it.k + "</span> " + it.q + "</p>" +
       '<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>' +
       '<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button>' +
-      '<a class="pok-nuoroda" href="klausimas-' + nr2(it.n) + '.html">' + it.n + " klausimas →</a></div>" +
+      (it.K && it.K.length ? '<a class="pok-nuoroda" href="k-' + nr2(it.K[0]) + '.html">K' + it.K[0] + " →</a></div>" : '<a class="pok-nuoroda" href="klausimas-' + nr2(it.n) + '.html">' + it.n + " klausimas →</a></div>") +
       '<div class="pok-a" hidden>' + it.a + "</div>";
     var ats = d.querySelector(".pok-a");
     d.querySelector(".pok-rodyti").onclick = function () { ats.hidden = !ats.hidden; this.textContent = ats.hidden ? "Rodyti atsakymą" : "Slėpti atsakymą"; };
@@ -164,6 +164,7 @@
     function tuscia(el, t) { el.innerHTML = '<p class="sv-tuscia">' + t + "</p>"; }
     function kartoti() {
       var el = document.getElementById("sv-kartoti"), s = kartotini(), K = E().klausimai;
+      if (!el) return;
       kiekis("sv-kartoti-sk", s.length);
       if (!s.length) { tuscia(el, "Šiandien kartoti nieko nereikia. Klausimai čia grįžta praėjus 3, 7 ir 14 dienų po to, kai pažymi „Moku“."); }
       else {
@@ -208,7 +209,7 @@
     }
     function pokalbis() {
       var el = document.getElementById("sv-pok"), p = gauti(P);
-      var s = (E().pokalbis || []).filter(function (it) { return p[it.k] === "n"; });
+      var s = (E().pokalbis || []).filter(function (it) { return p[it.k] === "n" && (!it.K || it.K.length); });
       kiekis("sv-pok-sk", s.length);
       if (!s.length) { tuscia(el, "Čia pateks pokalbio klausimai, prie kurių paspausi „✗ Nežinojau“."); return; }
       el.innerHTML = "";
@@ -216,6 +217,7 @@
     }
     function nemoku() {
       var el = document.getElementById("sv-nemoku"), m = gauti(M), K = E().klausimai;
+      if (!el) return;
       var ks = Object.keys(K).map(Number).filter(function (k) { return !m[k]; }).sort(function (a, b) { return a - b; });
       kiekis("sv-nemoku-sk", ks.length);
       if (!ks.length) { tuscia(el, "Visi 28 klausimai pažymėti „Moku“. Puiku!"); return; }
