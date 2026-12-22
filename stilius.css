@@ -672,3 +672,21 @@ svg.grafikas polygon { stroke: none; }
 .k-testo-deze, .egz-bilietas { --c: var(--uzduotis); }
 .k-testas-valdymas [hidden], .k-testas-valdymas[hidden] { display: none !important; }
 .sv-sarasas a.egzk-testo-mygt, .sv-sarasas a.egzk-testo-mygt:visited { color: #fff; }
+/* Formulių kortelės */
+.egz-filtras-nuoroda { font: 500 .9rem var(--ui-sriftas); padding: .4rem .9rem; border-radius: 999px; border: 1px solid var(--linija); background: var(--pavirsius); color: var(--akcentas); text-decoration: none; }
+.kor-grupes { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font: .9rem var(--ui-sriftas); margin: 1rem 0 .3rem; }
+.kor-grupes label { display: inline-flex; gap: .35rem; align-items: center; cursor: pointer; }
+.kor-grupes .egz-meta { display: inline; margin: 0; }
+.kor-kortele { min-height: 13rem; margin: 1rem 0; padding: 1.2rem 1.5rem; border: 1px solid var(--linija); border-left: 5px solid var(--teorija); border-radius: var(--spindulys); background: var(--pavirsius); box-shadow: var(--seselis); cursor: pointer; overflow-x: auto; }
+.kor-grupe { font: 600 .75rem var(--ui-sriftas); text-transform: uppercase; letter-spacing: .08em; color: var(--pilka); margin-bottom: .8rem; }
+.kor-priekis { font-size: 1.25rem; font-weight: 600; text-align: center; padding: 1rem 0; }
+.kor-nugara { border-top: 1px dashed var(--linija); padding-top: .8rem; text-align: center; font-size: 1.1rem; }
+.kor-valdymas { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.kor-valdymas [hidden] { display: none !important; }
+.kor-sarasas { margin: .5rem 0; border: 1px solid var(--linija); border-radius: 10px; background: var(--pavirsius); padding: .5rem .9rem; }
+.kor-sarasas > summary { cursor: pointer; font: 600 .95rem var(--ui-sriftas); }
+.kor-sarasas .egz-meta { display: inline; margin-left: .3rem; }
+.kor-eilute { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: .8rem; padding: .5rem 0; border-top: 1px solid var(--linija); border-left: 3px solid transparent; padding-left: .5rem; overflow-x: auto; }
+.kor-eilute p { margin: 0; }
+.kor-moku { border-left-color: #2E7D32; } .kor-nemoku { border-left-color: var(--klaidos); }
+@media (max-width: 640px) { .kor-eilute { grid-template-columns: 1fr; gap: .2rem; } }
