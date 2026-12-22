@@ -99,7 +99,80 @@ class="math inline">\delta(x)</span> ir jos savybės.</p>
 <h2 id="skeletas">Skeletas</h2>
 <p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
 <div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys</div>
-<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<ul>
+<li><strong>Hevisaido funkcija</strong>: <span
+class="math inline">\sigma(x)=1</span>, kai <span
+class="math inline">x&gt;0</span>, ir <span
+class="math inline">0</span>, kai <span
+class="math inline">x&lt;0</span>.</li>
+<li><strong>Dirako funkcija</strong>: <span
+class="math inline">\delta(x)=0</span>, kai <span
+class="math inline">x\ne0</span>, ir <span
+class="math inline">\displaystyle\int_{-\infty}^\infty\delta(x)\,dx=1</span>;
+tiksliau, apibrėžiama per veikimą: <span
+class="math inline">\displaystyle\int
+f(x)\,\delta(x-a)\,dx=f(a)</span>.</li>
+<li>Sumų idėja: <span class="math inline">\pi\operatorname{ctg}\pi
+z</span> turi paprastus polius <span class="math inline">z=n</span> su
+reziduumu 1.</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinės formulės</div>
+<div class="remelis">
+<p><span
+class="math display">\sum_{n=-\infty}^{\infty}f(n)=-\sum_k\operatorname*{Res}_{z=z_k}\big[\pi\operatorname{ctg}(\pi
+z)\,f(z)\big]</span></p>
+<p><span
+class="math display">\sum_{n=-\infty}^{\infty}(-1)^nf(n)=-\sum_k\operatorname*{Res}_{z=z_k}\Big[\frac{\pi
+f(z)}{\sin\pi z}\Big]</span></p>
+<p><span class="math display">\sigma(x)=\frac1{2\pi
+i}\int_{-\infty}^{\infty}\frac{e^{ixk}}{k-i\varepsilon}\,dk\quad(\varepsilon\to0^+)</span></p>
+<p><span
+class="math display">\delta(x)=\sigma&#39;(x)=\frac1{2\pi}\int_{-\infty}^{\infty}e^{ixk}\,dk</span></p>
+</div>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li>Sumos: integruojam <span
+class="math inline">\pi\operatorname{ctg}(\pi z)f(z)</span> dideliu
+kontūru; integralas <span class="math inline">\to0</span>, todėl visų
+reziduumų suma (taškuose <span class="math inline">n</span> ir <span
+class="math inline">f</span> poliuose <span
+class="math inline">z_k</span>) lygi nuliui.</li>
+<li><span class="math inline">\sigma</span>: polius <span
+class="math inline">k=i\varepsilon</span> viršuje. Kai <span
+class="math inline">x&gt;0</span>, uždarom viršuje (Žordano lema): <span
+class="math inline">\frac1{2\pi i}\cdot2\pi i\,e^{-\varepsilon
+x}\to1</span>. Kai <span class="math inline">x&lt;0</span>, uždarom
+apačioje, polių nėra: 0.</li>
+<li><span class="math inline">\delta</span>: diferencijuojam <span
+class="math inline">\sigma</span> pagal <span
+class="math inline">x</span> po integralu, <span
+class="math inline">k</span> susiprastina.</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ δ savybės (B prioritetas)</div>
+<ul>
+<li><span class="math inline">\displaystyle\int
+f(x)\delta(x-a)\,dx=f(a)</span> (filtravimas); <span
+class="math inline">\sigma&#39;(x)=\delta(x)</span>.</li>
+<li><span class="math inline">\delta(-x)=\delta(x)</span>, <span
+class="math inline">\delta(ax)=\dfrac{\delta(x)}{|a|}</span>, <span
+class="math inline">x\,\delta(x)=0</span>.</li>
+<li><span
+class="math inline">\delta\big(g(x)\big)=\displaystyle\sum_i\frac{\delta(x-x_i)}{|g&#39;(x_i)|}</span>,
+kur <span class="math inline">g(x_i)=0</span>.</li>
+<li><span class="math inline">\displaystyle\int
+f(x)\,\delta&#39;(x)\,dx=-f&#39;(0)</span>.</li>
+<li>Riba: <span
+class="math inline">\delta(x)=\lim\limits_{t\to0}\dfrac{1}{\sqrt{4\pi
+t}}e^{-x^2/4t}</span> (siaurėjantis Gausas, K13).</li>
+</ul>
+<p>Pavyzdys: <span
+class="math inline">\displaystyle\sum_{n=-\infty}^\infty\frac1{n^2+a^2}=\frac\pi
+a\operatorname{cth}\pi a</span>.</p>
+</div>
 </div>
 <h2 id="pilnas">Pilnas atsakymas</h2>
 <details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>
@@ -179,6 +252,44 @@ class="math inline">\operatorname{cth}x\approx\frac1x+\frac x3</span>,
 todėl <span class="math inline">\frac\pi a\operatorname{cth}\pi
 a\approx\frac1{a^2}+\frac{\pi^2}3</span>, ir suma <span
 class="math inline">\to\frac{\pi^2}6</span>.</p></div>
+<h3 class="k-is-seno">Papildoma medžiaga (naujame sąraše)</h3>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">Integralinis σ vaizdavimas</div>
+<p>Imame <span class="math inline">I(x)=\dfrac1{2\pi
+i}\displaystyle\int_{-\infty}^\infty\frac{e^{ixk}}{k-i\varepsilon}dk</span>.
+Vienintelis polius <span class="math inline">k=i\varepsilon</span> yra
+viršutinėje pusplokštumėje.</p>
+<p>Kai <span class="math inline">x&gt;0</span>, <span
+class="math inline">e^{ixk}\to0</span> viršutinėje pusplokštumėje, todėl
+uždarom viršuje: <span
+class="math inline">I=\operatorname*{Res}_{k=i\varepsilon}e^{ixk}=e^{-\varepsilon
+x}\to1</span>. Kai <span class="math inline">x&lt;0</span>, uždarom
+apačioje, kur polių nėra: <span class="math inline">I=0</span>. Taigi
+<span class="math inline">I=\sigma(x)</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">\varepsilon</span> reikia tam, kad polius
+nebūtų ant integravimo tiesės; jis „nurodo“, iš kurios pusės apeiti
+<span class="math inline">k=0</span>.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">δ kaip σ išvestinė</div>
+<p><span class="math inline">\delta(x)=\sigma&#39;(x)=\dfrac1{2\pi
+i}\displaystyle\int\frac{ik\,e^{ixk}}{k-i\varepsilon}dk\to\frac1{2\pi}\int_{-\infty}^\infty
+e^{ixk}\,dk</span>.</p>
+<p>Tai sutampa su tuo, kad <span class="math inline">\delta</span> Furjė
+vaizdas yra konstanta <span
+class="math inline">\frac1{\sqrt{2\pi}}</span> (K7): visos bangos su
+vienodomis amplitudėmis susideda į smailę taške <span
+class="math inline">0</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">Savybių įrodymai (idėjos)</div>
+<ul>
+<li><span class="math inline">\delta(ax)=\frac{\delta(x)}{|a|}</span>:
+keitinys <span class="math inline">y=ax</span> integrale <span
+class="math inline">\int f(x)\delta(ax)dx</span>.</li>
+<li><span class="math inline">\int f\delta&#39;dx=-f&#39;(0)</span>:
+integruojam dalimis, ribiniai nariai lygūs 0.</li>
+<li><span class="math inline">\delta(g(x))</span>: šalia kiekvienos
+šaknies <span class="math inline">g(x)\approx g&#39;(x_i)(x-x_i)</span>
+ir taikom <span class="math inline">\delta(ax)</span> savybę.</li>
+</ul></div>
 </details>
 <div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div><ul>
 <li>Pamirštamas minusas formulėje.</li>

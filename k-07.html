@@ -100,7 +100,86 @@ vaizdai.</p>
 <h2 id="skeletas">Skeletas</h2>
 <p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
 <div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys</div>
-<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<p>Kurso žymėjimas:</p>
+<p><span class="math display">\tilde
+f(k)=\frac1{\sqrt{2\pi}}\int_{-\infty}^{\infty}f(x)\,e^{ikx}\,dx,\qquad
+f(x)=\frac1{\sqrt{2\pi}}\int_{-\infty}^{\infty}\tilde
+f(k)\,e^{-ikx}\,dk</span></p>
+<p>Pakanka, kad <span class="math inline">\int|f|\,dx&lt;\infty</span>
+ir <span class="math inline">f</span> dalimis glodi. Trūkio taške
+atvirkštinė formulė duoda <span
+class="math inline">\frac{f(x+0)+f(x-0)}2</span>.</p>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinės formulės</div>
+<div class="remelis">
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Originalas</th>
+<th style="text-align: left;">Vaizdas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span
+class="math inline">\delta(x-a)</span></td>
+<td style="text-align: left;"><span
+class="math inline">\dfrac{e^{ika}}{\sqrt{2\pi}}</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span
+class="math inline">\dfrac{df}{dx}</span></td>
+<td style="text-align: left;"><span class="math inline">-ik\,\tilde
+f(k)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">e^{\pm i\alpha
+x}f(x)</span></td>
+<td style="text-align: left;"><span class="math inline">\tilde
+f(k\pm\alpha)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span
+class="math inline">x\,f(x)</span></td>
+<td style="text-align: left;"><span class="math inline">-i\,\tilde
+f&#39;(k)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li><span class="math inline">\delta(x-a)</span>: filtravimo savybė,
+<span class="math inline">\int\delta(x-a)e^{ikx}dx=e^{ika}</span>.</li>
+<li><span class="math inline">f&#39;</span>: integruojam dalimis, <span
+class="math inline">f\to0</span>, kai <span
+class="math inline">x\to\pm\infty</span>; išvestinė nuo <span
+class="math inline">e^{ikx}</span> duoda <span
+class="math inline">-ik</span> (su minusu iš dalių).</li>
+<li><span class="math inline">e^{\pm i\alpha x}f</span>: eksponentės
+susijungia, <span class="math inline">e^{i(k\pm\alpha)x}</span>.</li>
+<li><span class="math inline">xf</span>: diferencijuojam <span
+class="math inline">\tilde f(k)</span> pagal <span
+class="math inline">k</span> po integralu, gaunam <span
+class="math inline">i\,x</span> daugiklį.</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Taikymai ir pavyzdys</div>
+<ul>
+<li>DL su pastoviais koeficientais visoje tiesėje: diferencijavimas
+virsta daugyba iš <span class="math inline">-ik</span>, lygtis tampa
+algebrinė (pvz., difuzijos lygtis, K13).</li>
+<li>Spektras: <span class="math inline">\tilde f</span> rodo, kokie
+dažniai sudaro signalą. Kuo siauresnė <span
+class="math inline">f</span>, tuo platesnė <span
+class="math inline">\tilde f</span>.</li>
+<li>Pavyzdys: <span class="math inline">e^{-a|x|}\ \to\
+\dfrac1{\sqrt{2\pi}}\dfrac{2a}{a^2+k^2}</span>; <span
+class="math inline">e^{-x^2/2}\ \to\ e^{-k^2/2}</span>.</li>
+</ul>
+</div>
 </div>
 <h2 id="pilnas">Pilnas atsakymas</h2>
 <details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>

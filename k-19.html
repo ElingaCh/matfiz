@@ -99,7 +99,75 @@ principas.</p>
 <h2 id="skeletas">Skeletas</h2>
 <p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
 <div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys</div>
-<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<ul>
+<li><strong>Pagrindinė teorema</strong>: jei funkcionalas <span
+class="math inline">J[y]</span>, turintis variaciją, įgyja ekstremumą
+ties <span class="math inline">y_0</span>, tai <span
+class="math inline">\delta J[y_0,\delta y]=0</span> su visomis
+leistinomis <span class="math inline">\delta y</span>.</li>
+<li><strong>Sąlyginis (izoperimetrinis) uždavinys</strong>: <span
+class="math inline">J[y]=\int_a^bF\,dx\to\text{extr}</span>, kai <span
+class="math inline">K[y]=\int_a^bG\,dx=l</span> ir galai fiksuoti.</li>
+<li><strong>Funkcionalas fizikoje</strong>: veikimas <span
+class="math inline">S=\int_{t_1}^{t_2}L\,dt</span>, <strong>Lagranžo
+funkcija</strong> <span class="math inline">L=T-U</span>.</li>
+<li><strong>Hamiltono funkcija</strong>: <span
+class="math inline">H=p\,\dot q-L</span>, kur <span
+class="math inline">p=\dfrac{\partial L}{\partial\dot q}</span>
+(impulsas).</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinės formulės</div>
+<div class="remelis">
+<p>Eulerio teorema (Lagranžo daugiklis <span
+class="math inline">\lambda</span>): <span
+class="math display">H^*=F+\lambda G,\qquad
+H^*_y-\frac{d}{dx}H^*_{y&#39;}=0</span></p>
+<p>Mažiausiojo veikimo principas <span class="math inline">\delta
+S=0</span>: <span class="math display">\frac{d}{dt}\frac{\partial
+L}{\partial\dot q}-\frac{\partial L}{\partial q}=0,\qquad \dot
+q=\frac{\partial H}{\partial p},\ \ \dot p=-\frac{\partial H}{\partial
+q}</span></p>
+</div>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li>Pagrindinė teorema: <span
+class="math inline">J[y_0+\varepsilon\delta y]</span> yra <span
+class="math inline">\varepsilon</span> funkcija su ekstremumu ties <span
+class="math inline">\varepsilon=0</span>, todėl išvestinė ten lygi
+0.</li>
+<li>Izoperimetrinis: ekstremalė turi būti funkcionalo <span
+class="math inline">\int(F+\lambda G)dx</span> ekstremalė; 3 konstantos
+(<span class="math inline">C_1</span>, <span
+class="math inline">C_2</span>, <span
+class="math inline">\lambda</span>) iš 2 galų sąlygų ir <span
+class="math inline">K=l</span>.</li>
+<li>Mechanika: <span class="math inline">L=\frac{m\dot
+q^2}2-U(q)</span>, Eulerio lygtis duoda <span class="math inline">m\ddot
+q=-U&#39;(q)</span> (Niutono dėsnis).</li>
+<li>Kai <span class="math inline">L</span> nepriklauso nuo <span
+class="math inline">t</span>: pirmasis integralas <span
+class="math inline">\dot qL_{\dot q}-L=H=\text{const}</span> (energijos
+tvermė).</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Pavyzdys</div>
+<ul>
+<li>Osciliatorius: <span class="math inline">L=\frac{m\dot
+x^2}2-\frac{kx^2}2</span> ⇒ <span class="math inline">m\ddot
+x=-kx</span>; <span class="math inline">p=m\dot x</span>, <span
+class="math inline">H=\frac{p^2}{2m}+\frac{kx^2}2=E</span>.</li>
+<li>Didonės uždavinys: duoto ilgio kreivė, ribojanti didžiausią plotą
+(<span class="math inline">F=y</span>, <span
+class="math inline">G=\sqrt{1+y&#39;^2}</span>), yra apskritimo
+lankas.</li>
+<li>Styga: <span class="math inline">S=\iint\big(\frac12\rho
+u_t^2-\frac12Tu_x^2\big)dx\,dt</span>, Eulerio ir Ostrogradskio lygtis
+duoda <span class="math inline">\rho u_{tt}=Tu_{xx}</span> (K12).</li>
+</ul>
+</div>
 </div>
 <h2 id="pilnas">Pilnas atsakymas</h2>
 <details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>

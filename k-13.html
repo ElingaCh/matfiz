@@ -98,7 +98,61 @@ class="math inline">n(x,t)|_{t=0}=\delta(x)</span>).</p>
 <h2 id="skeletas">Skeletas</h2>
 <p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
 <div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys</div>
-<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<ul>
+<li><span class="math inline">n(x,t)</span> yra dalelių koncentracija,
+<span class="math inline">j</span> dalelių srautas.</li>
+<li><strong>Fiko dėsnis</strong>: <span
+class="math inline">j=-D\,\dfrac{\partial n}{\partial x}</span> (<span
+class="math inline">D</span> difuzijos koeficientas, m²/s).</li>
+<li><strong>Tvermės (tolydumo) lygtis</strong>: <span
+class="math inline">\dfrac{\partial n}{\partial t}+\dfrac{\partial
+j}{\partial x}=0</span>.</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinė formulė</div>
+<div class="remelis">
+<p><span class="math display">\frac{\partial n}{\partial
+t}=D\frac{\partial^2n}{\partial x^2},\qquad
+n(x,0)=\delta(x)\quad\Longrightarrow\quad n(x,t)=\frac1{\sqrt{4\pi
+Dt}}\,e^{-\frac{x^2}{4Dt}}</span></p>
+</div>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li>Lygtis: įstatom Fiko dėsnį į tvermės lygtį.</li>
+<li>Furjė transformacija pagal <span class="math inline">x</span>: <span
+class="math inline">\partial_x^2\to-k^2</span>, todėl <span
+class="math inline">\dfrac{\partial\tilde n}{\partial t}=-Dk^2\tilde
+n</span>.</li>
+<li>Pradinė sąlyga: <span class="math inline">\tilde
+n(k,0)=\tilde\delta=\dfrac1{\sqrt{2\pi}}</span>, todėl <span
+class="math inline">\tilde
+n(k,t)=\dfrac1{\sqrt{2\pi}}e^{-Dk^2t}</span>.</li>
+<li>Atgal: Gauso integralas <span
+class="math inline">\displaystyle\int_{-\infty}^\infty
+e^{-Dtk^2-ikx}dk=\sqrt{\frac\pi{Dt}}\,e^{-\frac{x^2}{4Dt}}</span>,
+padauginam iš <span class="math inline">\frac1{2\pi}</span>.</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Fizikinė prasmė</div>
+<ul>
+<li>Visos dalelės pradžioje taške <span class="math inline">x=0</span>;
+laikui bėgant Gauso „kupolas“ platėja ir žemėja.</li>
+<li>Dalelių skaičius tvermus: <span class="math inline">\int
+n\,dx=1</span>. Vidutinis poslinkio kvadratas <span
+class="math inline">\langle x^2\rangle=2Dt</span>, t. y. atstumas auga
+kaip <span class="math inline">\sqrt t</span> (atsitiktinis
+klaidžiojimas).</li>
+<li>Bet kuriam <span class="math inline">t&gt;0</span> <span
+class="math inline">n&gt;0</span> visur: begalinis sklidimo greitis
+(skirtingai nei styga, K14). Procesas negrįžtamas.</li>
+<li>Bendrai pradinei sąlygai <span
+class="math inline">\varphi(x)</span>: <span class="math inline">n=\int
+G(x-\xi,t)\varphi(\xi)d\xi</span>, <span class="math inline">G</span>
+yra šis sprendinys (Gryno funkcija).</li>
+</ul>
+</div>
 </div>
 <h2 id="pilnas">Pilnas atsakymas</h2>
 <details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>
@@ -184,6 +238,42 @@ class="math inline">U(0,p)=\frac{u_0}p</span> ⇒ <span
 class="math inline">U=\frac{u_0}pe^{-\sqrt p\,x/a}</span>, originalas
 <span class="math inline">u=u_0\operatorname{erfc}\frac{x}{2a\sqrt
 t}</span>.</p></div>
+<h3 class="k-is-seno">Papildoma medžiaga (naujame sąraše)</h3>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">Sprendinys su <span class="math inline">n(x,0)=\delta(x)</span>
+žingsniais</div>
+<p>Transformuojam lygtį pagal <span class="math inline">x</span> (kurso
+žymėjimas <span class="math inline">\tilde n=\frac1{\sqrt{2\pi}}\int
+n\,e^{ikx}dx</span>). Kadangi <span
+class="math inline">\widetilde{n_{xx}}=(-ik)^2\tilde n=-k^2\tilde
+n</span>, gaunam paprastąją DL pagal <span
+class="math inline">t</span>:</p>
+<p><span class="math display">\frac{d\tilde n}{dt}=-Dk^2\tilde n,\qquad
+\tilde n(k,0)=\frac1{\sqrt{2\pi}}</span></p>
+<p>Jos sprendinys <span class="math inline">\tilde
+n(k,t)=\frac1{\sqrt{2\pi}}e^{-Dk^2t}</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">\delta</span> Furjė vaizdas yra konstanta:
+taškinis šaltinis turi visus bangos skaičius vienodai. Kiekviena
+harmonika <span class="math inline">e^{-ikx}</span> slopsta greičiu
+<span class="math inline">Dk^2</span>: trumpos bangos (dideli <span
+class="math inline">k</span>) išnyksta greičiausiai, todėl profilis
+glotnėja.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">Atvirkštinė transformacija</div>
+<p><span
+class="math display">n(x,t)=\frac1{\sqrt{2\pi}}\int_{-\infty}^{\infty}\frac{e^{-Dk^2t}}{\sqrt{2\pi}}e^{-ikx}dk=\frac1{2\pi}\sqrt{\frac{\pi}{Dt}}\,e^{-\frac{x^2}{4Dt}}=\frac{1}{\sqrt{4\pi
+Dt}}e^{-\frac{x^2}{4Dt}}</span></p>
+<p>Naudojam <span class="math inline">\int
+e^{-ak^2-ikx}dk=\sqrt{\pi/a}\;e^{-x^2/4a}</span> (pilnas kvadratas),
+<span class="math inline">a=Dt</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">Patikrinimas</div>
+<ul>
+<li>Kai <span class="math inline">t\to0^+</span>, funkcija siaurėja, o
+plotas lieka 1: <span class="math inline">n\to\delta(x)</span> ✓.</li>
+<li><span class="math inline">\langle x^2\rangle=\int
+x^2n\,dx=2Dt</span> (Gauso funkcijos dispersija <span
+class="math inline">\sigma^2=2Dt</span>).</li>
+</ul></div>
 </details>
 <div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div><ul>
 <li>Branduolyje <span class="math inline">4Dt</span>, ne <span

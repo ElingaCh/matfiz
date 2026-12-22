@@ -99,7 +99,86 @@ linija.</p>
 <h2 id="skeletas">Skeletas</h2>
 <p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
 <div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys</div>
-<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<p><strong>Šturmo ir Liuvilio uždavinys</strong> (<span
+class="math inline">p&gt;0</span>, <span
+class="math inline">r&gt;0</span>, <span
+class="math inline">q\ge0</span>), su homogeninėmis kraštinėmis
+sąlygomis:</p>
+<p><span
+class="math display">\big(p(x)\,y&#39;\big)&#39;-q(x)\,y+\lambda\,r(x)\,y=0,\qquad
+a&lt;x&lt;b</span></p>
+<p>Reikia rasti <span class="math inline">\lambda</span>
+(<strong>tikrines vertes</strong>), su kuriomis yra nenulinis sprendinys
+<span class="math inline">y</span> (<strong>tikrinė
+funkcija</strong>).</p>
+<ul>
+<li><strong>Ortogonalumas su svoriu</strong> <span
+class="math inline">r</span>: <span
+class="math inline">\int_a^by_ny_m\,r\,dx=0</span>, kai <span
+class="math inline">n\ne m</span>.</li>
+<li><strong>Normavimas</strong>: <span
+class="math inline">\|y_n\|^2=\int_a^by_n^2r\,dx</span>, <span
+class="math inline">\hat y_n=y_n/\|y_n\|</span>.</li>
+<li><strong>Mazgų linija</strong>: membranos taškai, kurie svyruojant
+nejuda (<span class="math inline">\varphi(x,y)=0</span> srities
+viduje).</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinės formulės</div>
+<div class="remelis">
+<p>Membrana <span
+class="math inline">\nabla^2\psi-\frac1{c^2}\psi_{tt}=0</span>, <span
+class="math inline">\psi|_C=0</span>, <span
+class="math inline">\psi=e^{i\omega t}\varphi(x,y)</span> ⇒ Helmholco
+lygtis: <span class="math display">\nabla^2\varphi+k^2\varphi=0,\qquad
+k=\frac\omega c</span></p>
+<p>Stačiakampė membrana <span class="math inline">a\times b</span>:
+<span class="math display">\varphi_{nm}=\sin\frac{n\pi
+x}a\,\sin\frac{m\pi y}b,\qquad
+k_{nm}^2=\Big(\frac{n\pi}a\Big)^2+\Big(\frac{m\pi}b\Big)^2</span></p>
+</div>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li>Ortogonalumas: lygtį <span class="math inline">y_n</span> dauginam
+iš <span class="math inline">y_m</span>, lygtį <span
+class="math inline">y_m</span> iš <span class="math inline">y_n</span>,
+atimam ir integruojam. Kraštinis narys <span
+class="math inline">\big[p(y_my_n&#39;-y_ny_m&#39;)\big]_a^b=0</span>,
+todėl <span class="math inline">(\lambda_n-\lambda_m)\int
+ry_ny_m\,dx=0</span>.</li>
+<li>Membrana: įstatę <span class="math inline">e^{i\omega t}</span>,
+laiką atskiriam ir gaunam Helmholco lygtį.</li>
+<li><span class="math inline">\varphi=X(x)Y(y)</span> ⇒ <span
+class="math inline">-\dfrac{X&#39;&#39;}X-\dfrac{Y&#39;&#39;}Y=k^2</span>,
+todėl <span class="math inline">X&#39;&#39;=-k_x^2X</span>, <span
+class="math inline">Y&#39;&#39;=-k_y^2Y</span>, <span
+class="math inline">k_x^2+k_y^2=k^2</span> (du Šturmo ir Liuvilio
+uždaviniai).</li>
+<li>Kraštinės sąlygos <span class="math inline">X(0)=X(a)=0</span>,
+<span class="math inline">Y(0)=Y(b)=0</span> ⇒ <span
+class="math inline">k_x=\frac{n\pi}a</span>, <span
+class="math inline">k_y=\frac{m\pi}b</span>.</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Fizikinė prasmė ir pavyzdys</div>
+<ul>
+<li>Dažniai <span class="math inline">\omega_{nm}=c\,k_{nm}</span>
+diskretūs, bet nėra pagrindinio dažnio kartotiniai (skirtingai nei
+styga), todėl būgnas skamba „nemuzikaliai“.</li>
+<li><span class="math inline">(1,1)</span> moda: visi taškai svyruoja ta
+pačia faze, mazgų linijų viduje nėra.</li>
+<li><span class="math inline">(2,1)</span> moda: mazgų linija <span
+class="math inline">x=\frac a2</span>, abiejose pusėse priešingos fazės.
+<span class="math inline">(2,2)</span>: dvi linijos <span
+class="math inline">x=\frac a2</span> ir <span
+class="math inline">y=\frac b2</span>, keturios sritys.</li>
+<li>Kvadratinėje membranoje (<span class="math inline">a=b</span>) modos
+<span class="math inline">(1,2)</span> ir <span
+class="math inline">(2,1)</span> turi tą patį dažnį (išsigimimas).</li>
+</ul>
+</div>
 </div>
 <h2 id="pilnas">Pilnas atsakymas</h2>
 <details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>
@@ -214,6 +293,56 @@ class="math inline">k_{nm}=\frac{\mu_{nm}}{R}</span>, kur <span
 class="math inline">\mu_{nm}</span> yra <span
 class="math inline">m</span>-tasis <span class="math inline">J_n</span>
 nulis.</p></div>
+<h3 class="k-is-seno">Papildoma medžiaga (naujame sąraše)</h3>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">Membranos svyravimų lygtis ir Helmholco lygtis</div>
+<p>Stačiakampis rėmelis <span class="math inline">0\le x\le a</span>,
+<span class="math inline">0\le y\le b</span>, nuokrypis <span
+class="math inline">\psi(x,y,t)</span> tenkina bangos lygtį ir kraštinę
+sąlygą:</p>
+<p><span
+class="math display">\nabla^2\psi-\frac1{c^2}\frac{\partial^2\psi}{\partial
+t^2}=0,\qquad \psi\big|_C=0</span></p>
+<p>Ieškom vienos modos, kurioje visi taškai svyruoja tuo pačiu dažniu:
+<span class="math inline">\psi=e^{i\omega t}\varphi(x,y)</span>. Įstatę
+ir suprastinę <span class="math inline">e^{i\omega t}</span>:</p>
+<p><span class="math display">-\frac{\partial^2\varphi}{\partial
+x^2}-\frac{\partial^2\varphi}{\partial y^2}=k^2\varphi,\qquad
+k=\frac\omega c</span></p>
+<p>Tai <strong>amplitudinė (Helmholco) lygtis</strong>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Bendras judėjimas yra modų suma <span class="math inline">\sum
+A_ne^{i\omega_nt}\varphi_n</span>. Kiekviena moda atskirai turi tenkinti
+Helmholco lygtį su savo <span class="math inline">k_n</span>, todėl
+pakanka išspręsti uždavinį vienai modai.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">Kintamųjų atskyrimas</div>
+<p><span class="math inline">\varphi=X(x)Y(y)</span>, dalinam iš <span
+class="math inline">XY</span>: <span
+class="math inline">-\dfrac{X&#39;&#39;}X-\dfrac{Y&#39;&#39;}Y=k^2</span>.
+Pirmas narys priklauso tik nuo <span class="math inline">x</span>,
+antras tik nuo <span class="math inline">y</span>, todėl abu pastovūs:
+<span class="math inline">-X&#39;&#39;=k_x^2X</span>, <span
+class="math inline">-Y&#39;&#39;=k_y^2Y</span>, <span
+class="math inline">k_x^2+k_y^2=k^2</span>.</p>
+<p>Sprendiniai: <span class="math inline">X=A\sin k_xx+B\cos
+k_xx</span>. Iš <span class="math inline">X(0)=0</span> gaunam <span
+class="math inline">B=0</span>, iš <span
+class="math inline">X(a)=0</span> ir <span
+class="math inline">A\ne0</span> gaunam <span class="math inline">\sin
+k_xa=0</span>, t. y. <span class="math inline">k_x=\frac{n\pi}a</span>.
+Analogiškai <span class="math inline">k_y=\frac{m\pi}b</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">Modos ir mazgų linijos</div>
+<p><span class="math display">\varphi_{nm}=A\sin\frac{n\pi
+x}a\sin\frac{m\pi y}b,\qquad
+\omega_{nm}=c\pi\sqrt{\frac{n^2}{a^2}+\frac{m^2}{b^2}}</span></p>
+<p>Mazgų linijos yra tiesės <span
+class="math inline">x=\frac{ja}n</span> (<span
+class="math inline">j=1,\ldots,n-1</span>) ir <span
+class="math inline">y=\frac{jb}m</span> (<span
+class="math inline">j=1,\ldots,m-1</span>). Gretimos sritys svyruoja
+priešingomis fazėmis. Modos su <span class="math inline">n=0</span> arba
+<span class="math inline">m=0</span> lygios nuliui, todėl pirma moda yra
+<span class="math inline">(1,1)</span>.</p></div>
 </details>
 <div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div><ul>
 <li>Ortogonalumas yra <strong>su svoriu</strong> <span

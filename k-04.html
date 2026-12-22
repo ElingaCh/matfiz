@@ -97,7 +97,67 @@ ir Koši integralinė formulė.</p>
 <h2 id="skeletas">Skeletas</h2>
 <p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
 <div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys</div>
-<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<ul>
+<li>Kompleksinis integralas išilgai kreivės <span
+class="math inline">C</span>, <span class="math inline">z=z(t)</span>,
+<span class="math inline">\alpha\le t\le\beta</span>:</li>
+</ul>
+<p><span class="math display">\int_Cf(z)\,dz=\int_\alpha^\beta
+f\big(z(t)\big)\,z&#39;(t)\,dt</span></p>
+<ul>
+<li>Įvertis: <span
+class="math inline">\Big|\int_Cf\,dz\Big|\le\max_C|f|\cdot L</span>
+(<span class="math inline">L</span> kreivės ilgis).</li>
+<li><strong>Koši integralas</strong>: <span
+class="math inline">F(z)=\dfrac1{2\pi
+i}\displaystyle\int_C\frac{\varphi(\zeta)}{\zeta-z}d\zeta</span>; kai
+<span class="math inline">z\notin C</span>, tai analizinė funkcija.</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinės formulės</div>
+<div class="remelis">
+<p>Koši teorema: <span class="math inline">f</span> analizinė
+vienjungėje srityje ⇒ <span
+class="math inline">\displaystyle\oint_Cf(z)\,dz=0</span>.</p>
+<p>Koši integralinė formulė (<span class="math inline">z</span> kontūro
+viduje): <span class="math display">f(z)=\frac1{2\pi
+i}\oint_C\frac{f(\zeta)}{\zeta-z}\,d\zeta,\qquad
+f^{(n)}(z)=\frac{n!}{2\pi
+i}\oint_C\frac{f(\zeta)}{(\zeta-z)^{n+1}}\,d\zeta</span></p>
+</div>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li>Koši teorema: <span class="math inline">\oint
+f\,dz=\oint(u\,dx-v\,dy)+i\oint(v\,dx+u\,dy)</span>. Pagal Gryno formulę
+tai dvilypiai integralai iš <span class="math inline">-(v_x+u_y)</span>
+ir <span class="math inline">(u_x-v_y)</span>, kurie lygūs 0 pagal Koši
+ir Rymano sąlygas.</li>
+<li>Pagrindinis integralas: <span
+class="math inline">\oint_{|z-a|=r}(z-a)^ndz=2\pi i</span>, kai <span
+class="math inline">n=-1</span>, kitaip 0 (parametrizuojam <span
+class="math inline">z=a+re^{i\theta}</span>).</li>
+<li>Integralinė formulė: kontūrą sutraukiam į mažą apskritimą apie <span
+class="math inline">z</span> (Koši teorema leidžia). Ten <span
+class="math inline">f(\zeta)\approx f(z)</span>, o <span
+class="math inline">\oint\frac{d\zeta}{\zeta-z}=2\pi i</span>. Paklaida
+<span class="math inline">\to0</span>, kai <span
+class="math inline">r\to0</span>.</li>
+<li>Išvestinės: diferencijuojam formulę pagal <span
+class="math inline">z</span> po integralu.</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Prasmė ir pavyzdys</div>
+<ul>
+<li>Analizinės funkcijos reikšmes viduje visiškai nulemia reikšmės ant
+kontūro; ji be galo kartų diferencijuojama.</li>
+<li>Pavyzdys:</li>
+</ul>
+<p><span class="math display">\oint_{|z|=2}\frac{e^z}{z-1}dz=2\pi
+i\,e,\qquad \oint_{|z|=2}\frac{e^z}{(z-1)^2}dz=2\pi
+i\,(e^z)&#39;\big|_{z=1}=2\pi i\,e</span></p>
+</div>
 </div>
 <h2 id="pilnas">Pilnas atsakymas</h2>
 <details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>

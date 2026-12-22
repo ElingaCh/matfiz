@@ -97,16 +97,168 @@ prasmė.</p>
 <h2 id="skeletas">Skeletas</h2>
 <p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
 <div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys</div>
-<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<p>Masė <span class="math inline">m</span> ant spyruoklės (standumas
+<span class="math inline">k</span>), trinties jėga <span
+class="math inline">-\gamma\dot x</span>, išorinė jėga <span
+class="math inline">F(t)</span>. Niutono dėsnis:</p>
+<p><span class="math display">m\ddot x+\gamma\dot
+x+kx=F(t)\quad\Longleftrightarrow\quad \ddot x+2\beta\dot
+x+\omega_0^2x=f(t)</span></p>
+<p>čia <span class="math inline">\omega_0^2=\dfrac km</span> (savasis
+dažnis), <span class="math inline">2\beta=\dfrac\gamma m</span>, <span
+class="math inline">f=\dfrac Fm</span>.</p>
+<p><strong>Koši uždavinys:</strong> lygtis + pradinė padėtis ir greitis
+<span class="math inline">x(0)=x_0</span>, <span
+class="math inline">\dot x(0)=v_0</span>.</p>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinės formulės</div>
+<div class="remelis">
+<p>Laisvas, be trinties: <span
+class="math display">x(t)=x_0\cos\omega_0t+\frac{v_0}{\omega_0}\sin\omega_0t=A\cos(\omega_0t-\varphi)</span></p>
+<p>Priverstinis (nulinės pradinės sąlygos): <span
+class="math display">x(t)=\int_0^tG(t-\tau)\,f(\tau)\,d\tau</span></p>
+<p><span class="math display">G(t)=\frac{e^{-\beta
+t}\sin\omega_1t}{\omega_1},\qquad
+\omega_1=\sqrt{\omega_0^2-\beta^2}</span></p>
+</div>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Sprendimo idėja</div>
+<ol type="1">
+<li>Tiesinė DL su pastoviais koeficientais (K1): <span
+class="math inline">x=e^{\lambda t}</span> ⇒ <span
+class="math inline">\lambda^2+2\beta\lambda+\omega_0^2=0</span>, <span
+class="math inline">\lambda=-\beta\pm\sqrt{\beta^2-\omega_0^2}</span>.</li>
+<li>Trys atvejai: <span class="math inline">\beta&lt;\omega_0</span>
+slopstantys svyravimai <span class="math inline">e^{-\beta
+t}(C_1\cos\omega_1t+C_2\sin\omega_1t)</span>; <span
+class="math inline">\beta=\omega_0</span> kritinis <span
+class="math inline">(C_1+C_2t)e^{-\beta t}</span>; <span
+class="math inline">\beta&gt;\omega_0</span> aperiodinis (dvi
+eksponentės).</li>
+<li>Konstantas <span class="math inline">C_1,C_2</span> randam iš <span
+class="math inline">x_0</span>, <span class="math inline">v_0</span>:
+Koši uždavinys turi vienintelį sprendinį.</li>
+<li>Priverstinė dalis: konstantų varijavimas arba Laplaso transformacija
+(K10–K11) duoda sąsūką su <span class="math inline">G</span>.</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Fizikinė prasmė</div>
+<ul>
+<li><strong>Koši uždavinio sprendinys vienintelis</strong>: pradinė
+padėtis ir greitis visiškai nulemia judėjimą (mechanikos determinizmas).
+Dvi sąlygos, nes lygtis antros eilės (Niutono dėsnis duoda
+pagreitį).</li>
+<li><span class="math inline">G(t)</span> yra Koši uždavinio sprendinys
+su <span class="math inline">x_0=0</span>, <span
+class="math inline">v_0=1</span>: atsakas į trumpą smūgį (jėga <span
+class="math inline">\delta(t)</span> suteikia vienetinį greitį). Bet
+kokia jėga yra smūgių suma, todėl atsakas yra <span
+class="math inline">G</span> ir <span class="math inline">f</span>
+sąsūka (Diuamelio principas).</li>
+<li>Energija <span class="math inline">E=\frac{m\dot
+x^2}2+\frac{kx^2}2</span> tvermi, kai <span
+class="math inline">\gamma=0</span>; su trintimi <span
+class="math inline">\dot E=-\gamma\dot x^2&lt;0</span>.</li>
+<li><strong>Rezonansas</strong>: <span
+class="math inline">f=f_0\cos\omega_0t</span>, <span
+class="math inline">\beta=0</span> ⇒ <span
+class="math inline">x_p=\dfrac{f_0}{2\omega_0}\,t\sin\omega_0t</span>,
+amplitudė auga tiesiškai.</li>
+</ul>
+</div>
 </div>
 <h2 id="pilnas">Pilnas atsakymas</h2>
 <details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>
-<p class="egz-pastaba">Pilnas atsakymas dar rašomas. Kol kas žr. sąsiuvinio temą žemiau.</p>
+<h3 class="k-is-seno">Papildoma medžiaga (naujame sąraše)</h3>
+<blockquote>
+<p>Pastaba: konspekte ir G. Glemžos santraukoje mechaninio
+osciliatoriaus skyriaus nėra. Ši medžiaga parašyta pagal standartinę
+mechaniką ir K1 metodus. Jei paskaitoje buvo kitaip (pvz., kitas
+žymėjimas), pasakyk ir pataisysiu.</p>
+</blockquote>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">Laisvieji svyravimai be trinties</div>
+<p><span class="math inline">\ddot x+\omega_0^2x=0</span>,
+charakteristinė lygtis <span
+class="math inline">\lambda^2+\omega_0^2=0</span>, <span
+class="math inline">\lambda=\pm i\omega_0</span>. Bendrasis sprendinys
+<span class="math inline">x=C_1\cos\omega_0t+C_2\sin\omega_0t</span>. Iš
+<span class="math inline">x(0)=x_0</span> gaunam <span
+class="math inline">C_1=x_0</span>, iš <span class="math inline">\dot
+x(0)=v_0</span> gaunam <span
+class="math inline">C_2=\dfrac{v_0}{\omega_0}</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Periodas <span
+class="math inline">T=\dfrac{2\pi}{\omega_0}=2\pi\sqrt{\dfrac mk}</span>
+nepriklauso nuo amplitudės (izochronizmas): tai tiesinės lygties
+savybė.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">Slopinamieji svyravimai</div>
+<p><span class="math inline">\lambda=-\beta\pm i\omega_1</span>, <span
+class="math inline">\omega_1=\sqrt{\omega_0^2-\beta^2}</span>:</p>
+<p><span class="math display">x=e^{-\beta
+t}\Big(x_0\cos\omega_1t+\frac{v_0+\beta
+x_0}{\omega_1}\sin\omega_1t\Big)</span></p>
+<p>Amplitudė mažėja kaip <span class="math inline">e^{-\beta t}</span>,
+dažnis šiek tiek mažesnis už <span
+class="math inline">\omega_0</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">Priverstiniai svyravimai ir Gryno funkcija</div>
+<p>Laplaso transformacija su <span class="math inline">x_0=v_0=0</span>:
+<span class="math inline">(p^2+2\beta p+\omega_0^2)\bar x=\bar f</span>,
+todėl <span class="math inline">\bar x=\bar G\,\bar f</span>, kur</p>
+<p><span class="math display">\bar G(p)=\frac1{(p+\beta)^2+\omega_1^2}\
+\dot=\ G(t)=\frac{e^{-\beta t}\sin\omega_1t}{\omega_1}</span></p>
+<p>Pagal sąsūkos teoremą <span
+class="math inline">x=\int_0^tG(t-\tau)f(\tau)\,d\tau</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">G</span> tenkina <span
+class="math inline">\ddot G+2\beta\dot G+\omega_0^2G=0</span>, <span
+class="math inline">G(0)=0</span>, <span class="math inline">\dot
+G(0)=1</span>: tai sistemos „atmintis“, kaip ji reaguoja į smūgį momentu
+<span class="math inline">\tau</span> po laiko <span
+class="math inline">t-\tau</span>.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">Rezonansas</div>
+<p>Be trinties ir <span class="math inline">f=f_0\cos\omega t</span>,
+<span class="math inline">\omega\ne\omega_0</span>: <span
+class="math inline">x_p=\dfrac{f_0}{\omega_0^2-\omega^2}\cos\omega
+t</span>. Kai <span class="math inline">\omega\to\omega_0</span>,
+amplitudė neaprėžtai auga. Kai <span
+class="math inline">\omega=\omega_0</span>, atskirojo sprendinio ieškome
+pavidalu <span class="math inline">x_p=At\sin\omega_0t</span> (nes <span
+class="math inline">i\omega_0</span> yra charakteristinės lygties
+šaknis): <span class="math inline">2A\omega_0=f_0</span>.</p></div>
 </details>
 
 <h2 id="pokalbis">Pokalbio treniruoklis</h2>
 <p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti po rašto darbo. Atsakyk garsiai, tada atidenk ir pažymėk. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnas vietas</a>.</p>
-<p class="egz-pastaba">Pokalbio klausimai dar rašomi.</p>
+<div class="pok-k" data-pk="K2.1"><p class="pok-q"><span class="pok-nr">K2.1</span> Kodėl osciliatoriaus Koši uždaviniui reikia dviejų pradinių
+sąlygų?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Lygtis antros eilės: Niutono dėsnis nusako pagreitį, todėl judėjimui
+nustatyti reikia ir padėties, ir greičio. Bendrasis sprendinys turi dvi
+laisvas konstantas.</p></div></div>
+<div class="pok-k" data-pk="K2.2"><p class="pok-q"><span class="pok-nr">K2.2</span> Ką fiziškai reiškia, kad Koši uždavinio sprendinys vienintelis?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Mechanika deterministinė: žinodami pradinę padėtį ir greitį, judėjimą
+žinome visiems laikams. Matematiškai tai užtikrina egzistavimo ir
+vienaties teorema tiesinei DL su tolydžiais koeficientais.</p></div></div>
+<div class="pok-k" data-pk="K2.3"><p class="pok-q"><span class="pok-nr">K2.3</span> Kas yra Gryno (impulsinio atsako) funkcija osciliatoriui?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Koši uždavinio sprendinys su <span class="math inline">x(0)=0</span>,
+<span class="math inline">\dot x(0)=1</span>, t. y. atsakas į trumpą
+vienetinį smūgį. Bet kokios jėgos atsakas yra <span
+class="math inline">G</span> ir jėgos sąsūka.</p></div></div>
+<div class="pok-k" data-pk="K2.4"><p class="pok-q"><span class="pok-nr">K2.4</span> Kas vyksta rezonanse?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Kai išorinės jėgos dažnis lygus savajam dažniui, jėga visada stumia
+„į taktą“, todėl be trinties amplitudė auga tiesiškai su laiku: <span
+class="math inline">x_p=\frac{f_0}{2\omega_0}t\sin\omega_0t</span>. Su
+trintimi amplitudė didelė, bet baigtinė.</p></div></div>
 <p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-03.html">3. Antros eilės DL</a> · <strong>pratybos:</strong> <a href="pratybos.html#p6">6 p.</a> · <strong>senas sąrašas:</strong> naujas klausimas</p>
 </div>
 </main>

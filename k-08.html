@@ -96,7 +96,46 @@
 <h2 id="skeletas">Skeletas</h2>
 <p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
 <div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys</div>
-<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<p><span
+class="math display">(f*g)(x)=\int_{-\infty}^{\infty}f(x&#39;)\,g(x-x&#39;)\,dx&#39;</span></p>
+<p>Savybės: <span class="math inline">f*g=g*f</span>, asociatyvi,
+distributyvi, <span class="math inline">f*\delta=f</span>.</p>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinė formulė</div>
+<div class="remelis">
+<p><span class="math display">\widetilde{(f*g)}(k)=\sqrt{2\pi}\;\tilde
+f(k)\,\tilde g(k)</span></p>
+</div>
+<p>(Daugiklis <span class="math inline">\sqrt{2\pi}</span> atsiranda dėl
+kurso žymėjimo su <span
+class="math inline">\frac1{\sqrt{2\pi}}</span>.)</p>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li><span
+class="math inline">\widetilde{(f*g)}=\dfrac1{\sqrt{2\pi}}\displaystyle\iint
+f(x&#39;)g(x-x&#39;)e^{ikx}\,dx&#39;\,dx</span>.</li>
+<li>Keičiam integravimo tvarką, vidiniame keitinys <span
+class="math inline">s=x-x&#39;</span>: <span
+class="math inline">e^{ikx}=e^{ikx&#39;}e^{iks}</span>.</li>
+<li>Integralas išsiskiria į <span class="math inline">\int
+f(x&#39;)e^{ikx&#39;}dx&#39;\cdot\int g(s)e^{iks}ds=\sqrt{2\pi}\tilde
+f\cdot\sqrt{2\pi}\tilde g</span>, padalinam iš <span
+class="math inline">\sqrt{2\pi}</span>.</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Taikymas ir pavyzdys</div>
+<p>Jei lygtis vaizdų erdvėje duoda <span class="math inline">\tilde
+y=\tilde G\,\tilde f</span>, tai <span
+class="math inline">y=\frac1{\sqrt{2\pi}}(G*f)</span>: sprendinys yra
+šaltinio ir atsako į taškinį šaltinį sąsūka.</p>
+<p>Pavyzdys: <span class="math inline">y&#39;&#39;-a^2y=-f(x)</span>
+visoje tiesėje: <span class="math inline">\tilde y=\dfrac{\tilde
+f}{k^2+a^2}</span>, todėl</p>
+<p><span
+class="math display">y(x)=\frac1{2a}\int_{-\infty}^{\infty}e^{-a|x-x&#39;|}f(x&#39;)\,dx&#39;</span></p>
+</div>
 </div>
 <h2 id="pilnas">Pilnas atsakymas</h2>
 <details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>

@@ -99,7 +99,64 @@ ypatingieji taškai.</p>
 <h2 id="skeletas">Skeletas</h2>
 <p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
 <div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys</div>
-<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<ul>
+<li><span class="math inline">f(z)=u(x,y)+iv(x,y)</span>, <span
+class="math inline">z=x+iy</span>. <strong>Diferencijuojama</strong>
+taške, jei riba <span class="math inline">\lim\limits_{\Delta
+z\to0}\dfrac{f(z+\Delta z)-f(z)}{\Delta z}</span> nepriklauso nuo
+krypties.</li>
+<li><strong>Analizinė</strong> srityje: diferencijuojama kiekviename
+srities taške.</li>
+<li><strong>Analizinis tęsinys</strong>: <span
+class="math inline">f_2</span> analizinė didesnėje srityje ir sutampa su
+<span class="math inline">f_1</span> ten, kur <span
+class="math inline">f_1</span> apibrėžta. Jis vienintelis.</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinė formulė</div>
+<div class="remelis">
+<p><span class="math display">\frac{\partial u}{\partial
+x}=\frac{\partial v}{\partial y},\qquad \frac{\partial u}{\partial
+y}=-\frac{\partial v}{\partial x},\qquad f&#39;(z)=u_x+iv_x</span></p>
+<p><span class="math display">\Gamma(z)=\int_0^\infty t^{z-1}e^{-t}\,dt\
+\ (\operatorname{Re}z&gt;0),\qquad \Gamma(z+1)=z\,\Gamma(z)</span></p>
+</div>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li>Koši ir Rymano sąlygos: <span class="math inline">\Delta z=\Delta
+x</span> duoda <span class="math inline">f&#39;=u_x+iv_x</span>, o <span
+class="math inline">\Delta z=i\Delta y</span> duoda <span
+class="math inline">f&#39;=v_y-iu_y</span>. Ribos turi sutapti:
+sulyginam realiąsias ir menamąsias dalis.</li>
+<li>Pasekmė: <span class="math inline">\Delta u=\Delta v=0</span>
+(diferencijuojam sąlygas ir sudedam).</li>
+<li><span class="math inline">\Gamma(z+1)=z\Gamma(z)</span>: integruojam
+dalimis. Iš čia <span class="math inline">\Gamma(n+1)=n!</span>.</li>
+<li>Tęsinys: <span
+class="math inline">\Gamma(z)=\dfrac{\Gamma(z+n+1)}{z(z+1)\cdots(z+n)}</span>
+apibrėžta jau ir <span
+class="math inline">\operatorname{Re}z&gt;-n-1</span>, todėl Γ
+pratęsiama į visą plokštumą.</li>
+<li>Ypatingieji taškai: vardiklis lygus nuliui ties <span
+class="math inline">z=0,-1,-2,\ldots</span>: pirmos eilės poliai, <span
+class="math inline">\operatorname*{Res}_{z=-n}\Gamma=\dfrac{(-1)^n}{n!}</span>.</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Pavyzdys</div>
+<p><span class="math inline">f=z^2</span>: <span
+class="math inline">u=x^2-y^2</span>, <span
+class="math inline">v=2xy</span>; <span
+class="math inline">u_x=2x=v_y</span>, <span
+class="math inline">u_y=-2y=-v_x</span> ✓, analizinė.</p>
+<p><span class="math inline">f=\bar z</span>: <span
+class="math inline">u=x</span>, <span class="math inline">v=-y</span>;
+<span class="math inline">u_x=1\ne v_y=-1</span>, niekur
+neanalizinė.</p>
+<p><span class="math inline">\Gamma(\tfrac12)=\sqrt\pi</span>, todėl
+<span class="math inline">\Gamma(\tfrac32)=\tfrac12\sqrt\pi</span>.</p>
+</div>
 </div>
 <h2 id="pilnas">Pilnas atsakymas</h2>
 <details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>
