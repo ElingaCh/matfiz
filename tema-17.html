@@ -25,7 +25,7 @@ lygtis · Matfizo pratybos</title>
 </script>
 <link rel="stylesheet" href="katex/katex.min.css" />
 </head>
-<body class="temos-puslapis su-sonine" data-tema="17" data-uzduociu="13">
+<body class="temos-puslapis su-sonine" data-tema="17" data-uzduociu="18">
 <aside class="sonine" id="sonine" aria-label="Temos">
 <div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
 <a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
@@ -59,8 +59,8 @@ lygtis · Matfizo pratybos</title>
 <li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
 </ol>
 <div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
-<li><a href="tema-17.html" data-tema="17" data-uzduociu="13" class="aktyvi" aria-current="page"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
-<li><a href="tema-18.html" data-tema="18" data-uzduociu="12"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="18" class="aktyvi" aria-current="page"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="14"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
 <li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
 </ol>
 </aside>
@@ -87,7 +87,7 @@ lygtis · Matfizo pratybos</title>
   <div class="hero-vidus">
     <p class="antzenklis">17 tema · Variacinis skaičiavimas</p>
     <h1>Funkcionalas, variacija ir Eulerio lygtis</h1>
-    <p class="hero-info">3 išspręsti pavyzdžiai · 13 užduotys · sprendimai atidengiami po žingsnį</p>
+    <p class="hero-info">3 išspręsti pavyzdžiai · 18 užduotys · sprendimai atidengiami po žingsnį</p>
     <div class="juosta"><div class="juosta-uzpildas"></div></div>
   </div>
 </header>
@@ -783,6 +783,241 @@ class="math inline">x</span> ašies.</p>
 </div>
 </div>
 <p><strong>Atsakymas:</strong> Eulerio lygtis virsta tapatybe <span class="math inline">0\equiv0</span>: kiekviena kreivė su duotais galais yra ekstremalė (<span class="math inline">J=xy^2\big|_a^b</span> pastovus)</p>
+</div>
+</div>
+<h2 id="pratybos-15">15 pratybų uždaviniai</h2>
+<div class="deze uzduotis" id="uzd-17-14" data-nr="17.14"><div class="deze-antraste">17.14 užduotis <span class="lygis lygis-1">★☆☆ Lengva</span></div>
+<p>Ar funkcionalas <span class="math inline">J=\displaystyle\int_0^1\big(xy+y^2-2y^2y'\big)\,dx</span>, <span class="math inline">y(0)=1</span>, <span class="math inline">y(1)=2</span>, turi ekstremumą?</p>
+<div class="sprendimas">
+<div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
+<p><strong>Būtina ekstremumo sąlyga.</strong> <span class="math inline">\delta J=0</span>, t. y. ekstremumas gali būti tik ant kreivės, tenkinančios Eulerio lygtį <span class="math display">F_y-\frac{d}{dx}F_{y'}=0,\qquad F=xy+y^2-2y^2y'.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">2 žingsnis</div>
+<p><strong><span class="math inline">F_y</span> po vieną narį.</strong> <span class="math display">\frac{\partial(xy)}{\partial y}=x,\qquad\frac{\partial(y^2)}{\partial y}=2y,\qquad\frac{\partial(-2y^2y')}{\partial y}=-4y\,y'.</span> Taigi <span class="math inline">F_y=x+2y-4y\,y'</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Diferencijuojant pagal <span class="math inline">y</span>, <span class="math inline">x</span> yra konstanta, todėl <span class="math inline">xy</span> išvestinė yra tiesiog <span class="math inline">x</span>. Nare <span class="math inline">-2y^2y'</span> dydis <span class="math inline">y'</span> laikomas konstanta: <span class="math inline">(-2y^2)'_y\cdot y'=-4y\,y'</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">3 žingsnis</div>
+<p><strong><span class="math inline">F_{y'}</span>.</strong> <span class="math display">F_{y'}=-2y^2.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Nariai <span class="math inline">xy</span> ir <span class="math inline">y^2</span> neturi <span class="math inline">y'</span>, todėl duoda <span class="math inline">0</span>; nare <span class="math inline">-2y^2y'</span> prie <span class="math inline">y'</span> stovi <span class="math inline">-2y^2</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">4 žingsnis</div>
+<p><strong>Pilnoji išvestinė.</strong> <span class="math display">\frac{d}{dx}\big(-2y^2\big)=-4y\,y'.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Grandinės taisyklė: <span class="math inline">y</span> yra <span class="math inline">x</span> funkcija, todėl <span class="math inline">(y^2)'_x=2y\cdot y'</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">5 žingsnis</div>
+<p><strong>Eulerio lygtis.</strong> <span class="math display">x+2y-4yy'-(-4yy')=0\quad\Longrightarrow\quad x+2y=0.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Nariai <span class="math inline">-4yy'</span> ir <span class="math inline">+4yy'</span> susiprastina. Taip nutinka visada, kai <span class="math inline">F</span> yra <strong>tiesinė</strong> pagal <span class="math inline">y'</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">6 žingsnis</div>
+<p><strong>Ką gavome.</strong> Tai ne diferencialinė, o paprasta algebrinė lygtis: <span class="math display">y=-\frac{x}{2}.</span> Joje nėra laisvų konstantų, todėl negalime jos „pritaikyti“ prie kraštinių sąlygų.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">7 žingsnis</div>
+<p><strong>Tikriname kraštines sąlygas.</strong> <span class="math display">y(0)=0\neq1,\qquad y(1)=-\tfrac12\neq2.</span></p>
+</div>
+<p><strong>Atsakymas:</strong> Ekstremumo nėra: vienintelė ekstremalė <span class="math inline">y=-\dfrac{x}{2}</span> netenkina sąlygų <span class="math inline">y(0)=1</span>, <span class="math inline">y(1)=2</span>.</p>
+</div>
+</div>
+<div class="deze uzduotis" id="uzd-17-15" data-nr="17.15"><div class="deze-antraste">17.15 užduotis <span class="lygis lygis-2">★★☆ Vidutinė</span></div>
+<p>Raskite funkcionalo <span class="math inline">J=\displaystyle\int_{x_0}^{x_1}y'\big(1+x^2y'\big)\,dx</span> ekstremales.</p>
+<div class="sprendimas">
+<div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
+<p><strong>Atskliaudžiame.</strong> <span class="math display">F=y'+x^2(y')^2.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">2 žingsnis</div>
+<p><strong><span class="math inline">F_y</span>.</strong> <span class="math display">F_y=0.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">F</span> visai neturi <span class="math inline">y</span> (tik <span class="math inline">x</span> ir <span class="math inline">y'</span>).</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">3 žingsnis</div>
+<p><strong><span class="math inline">F_{y'}</span>.</strong> <span class="math display">F_{y'}=1+2x^2y'.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">(y')'_{y'}=1</span>, o <span class="math inline">\big(x^2(y')^2\big)'_{y'}=2x^2y'</span> (<span class="math inline">x</span> laikomas konstanta). Tą patį gauname ir nuo sandaugos: <span class="math inline">1\cdot(1+x^2y')+y'\cdot x^2=1+2x^2y'</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">4 žingsnis</div>
+<p><strong>Pilnoji išvestinė.</strong> <span class="math display">\frac{d}{dx}\big(1+2x^2y'\big)=4x\,y'+2x^2y''.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">(2x^2)'=4x</span> daugina <span class="math inline">y'</span>, o <span class="math inline">2x^2</span> daugina <span class="math inline">(y')'=y''</span> (sandaugos išvestinė). Konstantos <span class="math inline">1</span> išvestinė yra <span class="math inline">0</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">5 žingsnis</div>
+<p><strong>Eulerio lygtis.</strong> <span class="math display">0-\big(4xy'+2x^2y''\big)=0\quad\Longrightarrow\quad 2x^2y''+4xy'=0\quad\Big|:2x\quad\Longrightarrow\quad x\,y''+2y'=0.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">6 žingsnis</div>
+<p><strong>Mažiname eilę.</strong> Lygtyje nėra paties <span class="math inline">y</span>, todėl keičiame <span class="math inline">y'=p(x)</span>, <span class="math inline">y''=p'</span>: <span class="math display">x\,p'+2p=0.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">7 žingsnis</div>
+<p><strong>Atskiriame kintamuosius.</strong> <span class="math display">x\frac{dp}{dx}=-2p\quad\Longrightarrow\quad\frac{dp}{p}=-2\,\frac{dx}{x}.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">8 žingsnis</div>
+<p><strong>Integruojame.</strong> <span class="math display">\int\frac{dp}{p}=-2\int\frac{dx}{x}\quad\Longrightarrow\quad\ln|p|=-2\ln|x|+\ln|C|=\ln\frac{|C|}{x^2}\quad\Longrightarrow\quad p=\frac{C}{x^2}.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">-2\ln|x|=\ln x^{-2}</span>, o konstantą patogu rašyti kaip <span class="math inline">\ln|C|</span>, kad logaritmus galėtume sujungti.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">9 žingsnis</div>
+<p><strong>Grįžtame prie <span class="math inline">y</span>.</strong> <span class="math display">y'=\frac{C}{x^2}\quad\Longrightarrow\quad y=\int\frac{C}{x^2}\,dx=-\frac{C}{x}+C_2.</span> Pažymėję <span class="math inline">C_1=-C</span>: <span class="math inline">\;y=\dfrac{C_1}{x}+C_2.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">\int x^{-2}dx=\dfrac{x^{-1}}{-1}=-\dfrac1x</span>.</p>
+</div>
+</div>
+<p><strong>Atsakymas:</strong> <span class="math inline">y=\dfrac{C_1}{x}+C_2</span> (hiperbolių šeima).</p>
+<blockquote>
+<p><strong>Patikrinimas.</strong> Trumpesnis kelias: kai <span class="math inline">F_y=0</span>, Eulerio lygtis yra <span class="math inline">\frac{d}{dx}F_{y'}=0</span>, t. y. <span class="math inline">1+2x^2y'=\text{const}</span>, iš kur iškart <span class="math inline">y'=\frac{C}{x^2}</span>. Įstačius <span class="math inline">y=\frac{C_1}{x}+C_2</span>: <span class="math inline">y'=-\frac{C_1}{x^2}</span>, <span class="math inline">y''=\frac{2C_1}{x^3}</span>, <span class="math inline">xy''+2y'=\frac{2C_1}{x^2}-\frac{2C_1}{x^2}=0</span> ✓.</p>
+</blockquote>
+</div>
+</div>
+<div class="deze uzduotis" id="uzd-17-16" data-nr="17.16"><div class="deze-antraste">17.16 užduotis <span class="lygis lygis-2">★★☆ Vidutinė</span></div>
+<p>Raskite funkcionalo <span class="math inline">J=\displaystyle\int_{x_0}^{x_1}\big(y^2+(y')^2-2y\sin x\big)\,dx</span> ekstremales.</p>
+<div class="sprendimas">
+<div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
+<p><strong><span class="math inline">F_y</span>.</strong> <span class="math display">F_y=2y+0-2\sin x=2y-2\sin x.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">(y')^2</span> neturi <span class="math inline">y</span>, todėl duoda <span class="math inline">0</span>; nare <span class="math inline">-2y\sin x</span> prie <span class="math inline">y</span> stovi <span class="math inline">-2\sin x</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">2 žingsnis</div>
+<p><strong><span class="math inline">F_{y'}</span> ir jos pilnoji išvestinė.</strong> <span class="math display">F_{y'}=2y',\qquad\frac{d}{dx}(2y')=2y''.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">3 žingsnis</div>
+<p><strong>Eulerio lygtis.</strong> <span class="math display">2y-2\sin x-2y''=0.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">4 žingsnis</div>
+<p><strong>Sutvarkome.</strong> Daliname iš <span class="math inline">-2</span>: <span class="math display">y''-y+\sin x=0\quad\Longrightarrow\quad y''-y=-\sin x.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Dalijant iš <span class="math inline">-2</span> keičiasi visų narių ženklai: <span class="math inline">2y\to-y</span>, <span class="math inline">-2\sin x\to+\sin x</span>, <span class="math inline">-2y''\to y''</span>. Perkėlus <span class="math inline">\sin x</span> į dešinę, jis tampa <span class="math inline">-\sin x</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">5 žingsnis</div>
+<p><strong>Homogeninė lygtis.</strong> <span class="math inline">y''-y=0</span>, charakteristinė lygtis <span class="math inline">k^2-1=0</span>, <span class="math inline">k_{1,2}=\pm1</span>: <span class="math display">\bar y=C_1e^{x}+C_2e^{-x}.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">6 žingsnis</div>
+<p><strong>Atskirojo sprendinio pavidalas.</strong> Dešinė pusė <span class="math inline">-\sin x=e^{0\cdot x}(-\sin x)</span>, todėl <span class="math inline">\sigma=0+i</span>. Kadangi <span class="math inline">\sigma\neq k_{1,2}</span> (nėra rezonanso), ieškome <span class="math display">\tilde y=A\sin x+B\cos x.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">7 žingsnis</div>
+<p><strong>Įstatome.</strong> <span class="math inline">\tilde y''=-A\sin x-B\cos x</span>, todėl <span class="math display">\tilde y''-\tilde y=-2A\sin x-2B\cos x=-\sin x.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">8 žingsnis</div>
+<p><strong>Lyginame koeficientus.</strong> Prie <span class="math inline">\sin x</span>: <span class="math inline">-2A=-1\Rightarrow A=\tfrac12</span>. Prie <span class="math inline">\cos x</span>: <span class="math inline">-2B=0\Rightarrow B=0</span>. Taigi <span class="math inline">\tilde y=\tfrac12\sin x</span>.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">9 žingsnis</div>
+<p><strong>Bendrasis sprendinys.</strong> <span class="math display">y=\bar y+\tilde y=C_1e^{x}+C_2e^{-x}+\tfrac12\sin x.</span></p>
+</div>
+<p><strong>Atsakymas:</strong> <span class="math inline">y=C_1e^{x}+C_2e^{-x}+\dfrac12\sin x</span>.</p>
+<blockquote>
+<p><strong>Patikrinimas.</strong> <span class="math inline">y''-y</span> eksponentėms duoda <span class="math inline">0</span>, o <span class="math inline">\big(\tfrac12\sin x\big)''-\tfrac12\sin x=-\tfrac12\sin x-\tfrac12\sin x=-\sin x</span> ✓.</p>
+</blockquote>
+</div>
+</div>
+<div class="deze uzduotis" id="uzd-17-17" data-nr="17.17"><div class="deze-antraste">17.17 užduotis <span class="lygis lygis-2">★★☆ Vidutinė</span></div>
+<p>Raskite funkcionalo <span class="math inline">J=\displaystyle\int_{x_0}^{x_1}\big(16y^2-(y'')^2+x^2\big)\,dx</span> ekstremales.</p>
+<div class="sprendimas">
+<div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
+<p><strong>Kuri lygtis.</strong> <span class="math inline">F</span> turi <span class="math inline">y''</span>, todėl rašome <strong>Eulerio–Puasono</strong> lygtį: <span class="math display">F_y-\frac{d}{dx}F_{y'}+\frac{d^2}{dx^2}F_{y''}=0.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Kiekviena aukštesnė išvestinė prideda dar vieną narį su keičiamu ženklu: <span class="math inline">+,\,-,\,+</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">2 žingsnis</div>
+<p><strong><span class="math inline">F_y</span>.</strong> <span class="math display">F_y=32y.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">(16y^2)'_y=32y</span>; nariai <span class="math inline">(y'')^2</span> ir <span class="math inline">x^2</span> neturi <span class="math inline">y</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">3 žingsnis</div>
+<p><strong><span class="math inline">F_{y'}</span>.</strong> <span class="math display">F_{y'}=0,\qquad\frac{d}{dx}(0)=0.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">F</span> neturi <span class="math inline">y'</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">4 žingsnis</div>
+<p><strong><span class="math inline">F_{y''}</span> ir antroji pilnoji išvestinė.</strong> <span class="math display">F_{y''}=-2y'',\qquad\frac{d^2}{dx^2}\big(-2y''\big)=-2y^{(4)}.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">y''</span> du kartus diferencijuojant gaunama <span class="math inline">y'''</span>, po to <span class="math inline">y^{(4)}</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">5 žingsnis</div>
+<p><strong>Eulerio–Puasono lygtis.</strong> <span class="math display">32y-0-2y^{(4)}=0\quad\Big|:(-2)\quad\Longrightarrow\quad y^{(4)}-16y=0.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">6 žingsnis</div>
+<p><strong>Charakteristinė lygtis.</strong> <span class="math display">k^4-16=0\quad\Longrightarrow\quad(k^2-4)(k^2+4)=0.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Skirtumas kvadratų: <span class="math inline">k^4-16=(k^2)^2-4^2</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">7 žingsnis</div>
+<p><strong>Šaknys.</strong> <span class="math inline">k^2=4\Rightarrow k_{1,2}=\pm2</span>; <span class="math inline">\;k^2=-4\Rightarrow k_{3,4}=\pm2i</span>.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">8 žingsnis</div>
+<p><strong>Sprendinys.</strong> Realios šaknys <span class="math inline">\pm2</span> duoda <span class="math inline">e^{2x}</span>, <span class="math inline">e^{-2x}</span>; menamos <span class="math inline">\pm2i</span> duoda <span class="math inline">\cos2x</span>, <span class="math inline">\sin2x</span>: <span class="math display">y=C_1e^{2x}+C_2e^{-2x}+C_3\cos2x+C_4\sin2x.</span></p>
+</div>
+<p><strong>Atsakymas:</strong> <span class="math inline">y=C_1e^{2x}+C_2e^{-2x}+C_3\cos2x+C_4\sin2x</span>.</p>
+</div>
+</div>
+<div class="deze uzduotis" id="uzd-17-18" data-nr="17.18"><div class="deze-antraste">17.18 užduotis <span class="lygis lygis-2">★★☆ Vidutinė</span></div>
+<p>Raskite funkcionalo <span class="math inline">J=\displaystyle\int_{x_0}^{x_1}\big(2xy+(y''')^2\big)\,dx</span> ekstremales.</p>
+<div class="sprendimas">
+<div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
+<p><strong>Kuri lygtis.</strong> Aukščiausia išvestinė yra <span class="math inline">y'''</span>, todėl Eulerio–Puasono lygtis turi keturis narius: <span class="math display">F_y-\frac{d}{dx}F_{y'}+\frac{d^2}{dx^2}F_{y''}-\frac{d^3}{dx^3}F_{y'''}=0.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Prie <span class="math inline">k</span>-osios išvestinės narys turi ženklą <span class="math inline">(-1)^k</span> ir <span class="math inline">k</span>-ąją pilnąją išvestinę: <span class="math inline">k=3</span> duoda <span class="math inline">-\frac{d^3}{dx^3}</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">2 žingsnis</div>
+<p><strong><span class="math inline">F_y</span>.</strong> <span class="math display">F_y=\frac{\partial(2xy)}{\partial y}=2x.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">x</span> laikomas konstanta, o <span class="math inline">(y''')^2</span> neturi <span class="math inline">y</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">3 žingsnis</div>
+<p><strong><span class="math inline">F_{y'}</span> ir <span class="math inline">F_{y''}</span>.</strong> <span class="math display">F_{y'}=0,\qquad F_{y''}=0.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">F</span> neturi nei <span class="math inline">y'</span>, nei <span class="math inline">y''</span>, todėl abu nariai iškrenta.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">4 žingsnis</div>
+<p><strong><span class="math inline">F_{y'''}</span>.</strong> <span class="math display">F_{y'''}=2y'''.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">\big((y''')^2\big)'_{y'''}=2y'''</span>, kaip <span class="math inline">(t^2)'=2t</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">5 žingsnis</div>
+<p><strong>Trečioji pilnoji išvestinė.</strong> <span class="math display">\frac{d^3}{dx^3}\big(2y'''\big)=2y^{(6)}.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Kiekvienas diferencijavimas pakelia eilę vienetu: <span class="math inline">y'''\to y^{(4)}\to y^{(5)}\to y^{(6)}</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">6 žingsnis</div>
+<p><strong>Eulerio–Puasono lygtis.</strong> <span class="math display">2x-0+0-2y^{(6)}=0\quad\Longrightarrow\quad y^{(6)}=x.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">7 žingsnis</div>
+<p><strong>Integruojame 1–3 kartą.</strong> <span class="math display">y^{(5)}=\frac{x^2}{2}+C_1,\qquad y^{(4)}=\frac{x^3}{6}+C_1x+C_2,\qquad y'''=\frac{x^4}{24}+\frac{C_1x^2}{2}+C_2x+C_3.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Kiekvieną kartą <span class="math inline">x^n\to\frac{x^{n+1}}{n+1}</span> ir pridedama nauja konstanta.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">8 žingsnis</div>
+<p><strong>Integruojame 4–6 kartą.</strong> <span class="math display">y''=\frac{x^5}{120}+\frac{C_1x^3}{6}+\frac{C_2x^2}{2}+C_3x+C_4,</span> <span class="math display">y'=\frac{x^6}{720}+\frac{C_1x^4}{24}+\frac{C_2x^3}{6}+\frac{C_3x^2}{2}+C_4x+C_5,</span> <span class="math display">y=\frac{x^7}{5040}+\frac{C_1x^5}{120}+\frac{C_2x^4}{24}+\frac{C_3x^3}{6}+\frac{C_4x^2}{2}+C_5x+C_6.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Vardikliai yra faktorialai: <span class="math inline">x</span> suintegravus 6 kartus gaunama <span class="math inline">\frac{x^7}{7!}</span>, <span class="math inline">7!=5040</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">9 žingsnis</div>
+<p><strong>Pervadiname konstantas.</strong> <span class="math inline">\frac{C_1}{120}</span>, <span class="math inline">\frac{C_2}{24}</span>, … yra tiesiog bet kokios konstantos, todėl <span class="math display">y=\frac{x^7}{5040}+C_1x^5+C_2x^4+C_3x^3+C_4x^2+C_5x+C_6.</span></p>
+</div>
+<p><strong>Atsakymas:</strong> <span class="math inline">y=\dfrac{x^7}{5040}+C_1x^5+C_2x^4+C_3x^3+C_4x^2+C_5x+C_6</span>.</p>
+<blockquote>
+<p><strong>Patikrinimas.</strong> <span class="math inline">\big(x^7\big)^{(6)}=7!\,x=5040\,x</span>, todėl <span class="math inline">y^{(6)}=x</span>; laipsniai iki <span class="math inline">x^5</span> po 6 diferencijavimų išnyksta ✓.</p>
+</blockquote>
 </div>
 </div>
 </main>

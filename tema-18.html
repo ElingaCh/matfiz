@@ -25,7 +25,7 @@ principas · Matfizo pratybos</title>
 </script>
 <link rel="stylesheet" href="katex/katex.min.css" />
 </head>
-<body class="temos-puslapis su-sonine" data-tema="18" data-uzduociu="12">
+<body class="temos-puslapis su-sonine" data-tema="18" data-uzduociu="14">
 <aside class="sonine" id="sonine" aria-label="Temos">
 <div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
 <a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
@@ -59,8 +59,8 @@ principas · Matfizo pratybos</title>
 <li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
 </ol>
 <div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
-<li><a href="tema-17.html" data-tema="17" data-uzduociu="13"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
-<li><a href="tema-18.html" data-tema="18" data-uzduociu="12" class="aktyvi" aria-current="page"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="18"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="14" class="aktyvi" aria-current="page"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
 <li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
 </ol>
 </aside>
@@ -87,7 +87,7 @@ principas · Matfizo pratybos</title>
   <div class="hero-vidus">
     <p class="antzenklis">18 tema · Variacinis skaičiavimas</p>
     <h1>Sąlyginis ekstremumas ir stygos variacinis principas</h1>
-    <p class="hero-info">2 išspręsti pavyzdžiai · 12 užduotys · sprendimai atidengiami po žingsnį</p>
+    <p class="hero-info">2 išspręsti pavyzdžiai · 14 užduotys · sprendimai atidengiami po žingsnį</p>
     <div class="juosta"><div class="juosta-uzpildas"></div></div>
   </div>
 </header>
@@ -733,6 +733,109 @@ abiejuose galuose, <span class="math inline">\omega_n=\dfrac{n\pi
 c}{l}</span>, <span class="math inline">n=1,2,\dots</span> (ir <span
 class="math inline">\omega_0=0</span>, kai styga pasislenka kaip
 visuma).</p>
+</div>
+</div>
+<h2 id="pratybos-15">15 pratybų uždaviniai</h2>
+<div class="deze uzduotis" id="uzd-18-13" data-nr="18.13"><div class="deze-antraste">18.13 užduotis <span class="lygis lygis-3">★★★ Sunki</span></div>
+<p>Raskite funkcionalo <span class="math inline">J=\displaystyle\int_0^{\pi/2}\big(y_1^2+y_2^2-(y_1')^2-(y_2')^2\big)\,dx</span> sąlyginį ekstremumą, kai <span class="math inline">y_1(0)=1</span>, <span class="math inline">y_1\!\left(\tfrac{\pi}{2}\right)=1</span>, <span class="math inline">y_2(0)=-1</span>, <span class="math inline">y_2\!\left(\tfrac{\pi}{2}\right)=1</span>, o papildoma sąlyga <span class="math inline">y_1-y_2-2\cos x=0</span>.</p>
+<div class="sprendimas">
+<div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
+<p><strong>Pagalbinis funkcionalas.</strong> <span class="math display">J^*=\int_0^{\pi/2}\Big(y_1^2+y_2^2-(y_1')^2-(y_2')^2+\lambda(x)\big(y_1-y_2-2\cos x\big)\Big)dx.</span> Pažymime pointegralinę funkciją <span class="math inline">L</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Sąlygos taisyklė: <span class="math inline">J^*=\int\{F+\lambda g\}\,dx</span>, kur <span class="math inline">g=y_1-y_2-2\cos x</span>. Kai sąlyga sieja funkcijas kiekviename taške <span class="math inline">x</span>, daugiklis yra funkcija <span class="math inline">\lambda(x)</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">2 žingsnis</div>
+<p><strong>Eulerio lygtis <span class="math inline">y_1</span>.</strong> <span class="math display">L_{y_1}=2y_1+\lambda,\qquad L_{y_1'}=-2y_1',\qquad\frac{d}{dx}L_{y_1'}=-2y_1''.</span> <span class="math display">2y_1+\lambda-(-2y_1'')=0\quad\Longrightarrow\quad 2y_1+2y_1''+\lambda=0.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">\lambda(y_1-y_2-2\cos x)</span> išvestinė pagal <span class="math inline">y_1</span> yra <span class="math inline">\lambda</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">3 žingsnis</div>
+<p><strong>Eulerio lygtis <span class="math inline">y_2</span>.</strong> <span class="math display">L_{y_2}=2y_2-\lambda,\qquad L_{y_2'}=-2y_2',\qquad\frac{d}{dx}L_{y_2'}=-2y_2''.</span> <span class="math display">2y_2+2y_2''-\lambda=0.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Prie <span class="math inline">y_2</span> sąlygoje stovi minusas, todėl <span class="math inline">L_{y_2}</span> gauna <span class="math inline">-\lambda</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">4 žingsnis</div>
+<p><strong>Eliminuojame <span class="math inline">\lambda</span>.</strong> <span class="math inline">\lambda</span> nežinomas, todėl lygtis <strong>sudedame</strong>: <span class="math inline">+\lambda</span> ir <span class="math inline">-\lambda</span> išnyksta: <span class="math display">2y_1+2y_1''+2y_2+2y_2''=0\quad\Big|:2\quad\Longrightarrow\quad(y_1+y_2)''+(y_1+y_2)=0.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">5 žingsnis</div>
+<p><strong>Nauja funkcija.</strong> Pažymime <span class="math inline">u=y_1+y_2</span>: <span class="math display">u''+u=0,\qquad k^2+1=0,\qquad k=\pm i.</span> <span class="math display">u=C_1\sin x+C_2\cos x.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Charakteristinė lygtis lygčiai <span class="math inline">u''+u=0</span> yra <span class="math inline">k^2+1=0</span> (ne <span class="math inline">k^2-1</span>), jos šaknys menamos, todėl sprendinys per <span class="math inline">\sin</span> ir <span class="math inline">\cos</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">6 žingsnis</div>
+<p><strong>Sąlygos funkcijai <span class="math inline">u</span>.</strong> <span class="math display">u(0)=y_1(0)+y_2(0)=1+(-1)=0,\qquad u\!\left(\tfrac{\pi}{2}\right)=1+1=2.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">7 žingsnis</div>
+<p><strong>Konstantos.</strong> <span class="math inline">x=0</span>: <span class="math inline">\;0=C_1\sin0+C_2\cos0=C_2\Rightarrow C_2=0</span>. <span class="math inline">\;x=\tfrac{\pi}{2}</span>: <span class="math inline">\;2=C_1\sin\tfrac{\pi}{2}+C_2\cos\tfrac{\pi}{2}=C_1\Rightarrow C_1=2</span>. <span class="math display">y_1+y_2=2\sin x.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">8 žingsnis</div>
+<p><strong>Antra lygtis iš papildomos sąlygos.</strong> <span class="math display">y_1-y_2=2\cos x.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">9 žingsnis</div>
+<p><strong>Sprendžiame sistemą.</strong> Sudedame: <span class="math inline">2y_1=2\sin x+2\cos x\Rightarrow y_1=\sin x+\cos x</span>. Atimame: <span class="math inline">2y_2=2\sin x-2\cos x\Rightarrow y_2=\sin x-\cos x</span>.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">10 žingsnis</div>
+<p><strong>Tikriname kraštines sąlygas.</strong> <span class="math inline">y_1(0)=0+1=1</span> ✓, <span class="math inline">y_1(\tfrac{\pi}{2})=1+0=1</span> ✓, <span class="math inline">y_2(0)=0-1=-1</span> ✓, <span class="math inline">y_2(\tfrac{\pi}{2})=1-0=1</span> ✓.</p>
+</div>
+<p><strong>Atsakymas:</strong> <span class="math inline">y_1=\sin x+\cos x,\quad y_2=\sin x-\cos x</span>.</p>
+<blockquote>
+<p><strong>Patikrinimas.</strong> Iš 2 žingsnio <span class="math inline">\lambda=-2(y_1+y_1'')</span>; kadangi <span class="math inline">y_1''=-y_1</span>, gauname <span class="math inline">\lambda=0</span>, ir 3 žingsnio lygtis <span class="math inline">2(y_2+y_2'')=0</span> taip pat tenkinama ✓.</p>
+</blockquote>
+</div>
+</div>
+<div class="deze uzduotis" id="uzd-18-14" data-nr="18.14"><div class="deze-antraste">18.14 užduotis <span class="lygis lygis-3">★★★ Sunki</span></div>
+<p>Raskite funkcionalo <span class="math inline">J=\displaystyle\int_0^{\pi/2}\big(2y_1y_2+(y_1')^2+(y_2')^2\big)\,dx</span> sąlyginį ekstremumą, kai <span class="math inline">y_1(0)=-1</span>, <span class="math inline">y_1\!\left(\tfrac{\pi}{2}\right)=\tfrac{\pi^2}{4}-1</span>, <span class="math inline">y_2(0)=1</span>, <span class="math inline">y_2\!\left(\tfrac{\pi}{2}\right)=\tfrac{\pi^2}{4}+1</span>, o papildoma sąlyga <span class="math inline">y_1'+y_2'=4x</span>.</p>
+<div class="sprendimas">
+<div class="zingsnis"><div class="zingsnis-nr">1 žingsnis</div>
+<p><strong>Pagalbinis funkcionalas.</strong> Sąlyga turi išvestines, todėl daugiklis yra funkcija <span class="math inline">\lambda(x)</span>: <span class="math display">J^*=\int_0^{\pi/2}\Big(2y_1y_2+(y_1')^2+(y_2')^2+\lambda(x)\big(y_1'+y_2'-4x\big)\Big)dx.</span> Pointegralinę funkciją žymime <span class="math inline">L</span>.</p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">2 žingsnis</div>
+<p><strong>Eulerio lygtis <span class="math inline">y_1</span>.</strong> <span class="math display">L_{y_1}=2y_2,\qquad L_{y_1'}=2y_1'+\lambda,\qquad\frac{d}{dx}L_{y_1'}=2y_1''+\lambda'.</span> <span class="math display">2y_2-2y_1''-\lambda'=0.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">2y_1y_2</span> išvestinė pagal <span class="math inline">y_1</span> yra <span class="math inline">2y_2</span>. Kadangi <span class="math inline">\lambda</span> dabar stovi prie <span class="math inline">y_1'</span>, jis patenka į <span class="math inline">L_{y_1'}</span>, o pilnoji išvestinė duoda <span class="math inline">\lambda'</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">3 žingsnis</div>
+<p><strong>Eulerio lygtis <span class="math inline">y_2</span>.</strong> <span class="math display">L_{y_2}=2y_1,\qquad L_{y_2'}=2y_2'+\lambda,\qquad\frac{d}{dx}L_{y_2'}=2y_2''+\lambda'.</span> <span class="math display">2y_1-2y_2''-\lambda'=0.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">4 žingsnis</div>
+<p><strong>Eliminuojame <span class="math inline">\lambda'</span>.</strong> Abiejose lygtyse yra tas pats <span class="math inline">-\lambda'</span>, todėl jas <strong>atimame</strong> (pirmoji minus antroji): <span class="math display">2y_2-2y_1-2y_1''+2y_2''=0.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">5 žingsnis</div>
+<p><strong>Nauja funkcija.</strong> Pažymime <span class="math inline">v=y_1-y_2</span>. Tada <span class="math inline">2y_2-2y_1=-2v</span> ir <span class="math inline">-2y_1''+2y_2''=-2v''</span>: <span class="math display">-2v-2v''=0\quad\Longrightarrow\quad v''+v=0.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">6 žingsnis</div>
+<p><strong>Sprendžiame.</strong> <span class="math inline">k^2+1=0</span>, <span class="math inline">k=\pm i</span>: <span class="math display">v=A\cos x+B\sin x.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">7 žingsnis</div>
+<p><strong>Sąlygos funkcijai <span class="math inline">v</span>.</strong> <span class="math display">v(0)=y_1(0)-y_2(0)=-1-1=-2,\qquad v\!\left(\tfrac{\pi}{2}\right)=\Big(\tfrac{\pi^2}{4}-1\Big)-\Big(\tfrac{\pi^2}{4}+1\Big)=-2.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">8 žingsnis</div>
+<p><strong>Konstantos.</strong> <span class="math inline">x=0</span>: <span class="math inline">A=-2</span>. <span class="math inline">\;x=\tfrac{\pi}{2}</span>: <span class="math inline">B=-2</span>. <span class="math display">y_1-y_2=-2\cos x-2\sin x.</span></p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p><span class="math inline">\cos0=1</span>, <span class="math inline">\sin0=0</span>; <span class="math inline">\cos\tfrac{\pi}{2}=0</span>, <span class="math inline">\sin\tfrac{\pi}{2}=1</span>.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">9 žingsnis</div>
+<p><strong>Antra lygtis iš papildomos sąlygos.</strong> <span class="math inline">(y_1+y_2)'=4x</span>, integruojame: <span class="math display">y_1+y_2=2x^2+C.</span> Kai <span class="math inline">x=0</span>: <span class="math inline">-1+1=0=C</span>, todėl <span class="math inline">y_1+y_2=2x^2</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Tinka ir kitame gale: <span class="math inline">y_1(\tfrac{\pi}{2})+y_2(\tfrac{\pi}{2})=\tfrac{\pi^2}{2}=2\big(\tfrac{\pi}{2}\big)^2</span> ✓. Todėl sąlygą galima iš karto suintegruoti ir spręsti kaip 15.7 uždavinį su <span class="math inline">y_1+y_2-2x^2=0</span>; rezultatas tas pats.</p>
+</div>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">10 žingsnis</div>
+<p><strong>Sprendžiame sistemą.</strong> <span class="math display">y_1=\frac{(y_1+y_2)+(y_1-y_2)}{2}=x^2-\cos x-\sin x,</span> <span class="math display">y_2=\frac{(y_1+y_2)-(y_1-y_2)}{2}=x^2+\cos x+\sin x.</span></p>
+</div>
+<div class="zingsnis"><div class="zingsnis-nr">11 žingsnis</div>
+<p><strong>Tikriname kraštines sąlygas.</strong> <span class="math inline">y_1(0)=0-1-0=-1</span> ✓, <span class="math inline">y_1(\tfrac{\pi}{2})=\tfrac{\pi^2}{4}-0-1</span> ✓, <span class="math inline">y_2(0)=0+1+0=1</span> ✓, <span class="math inline">y_2(\tfrac{\pi}{2})=\tfrac{\pi^2}{4}+0+1</span> ✓.</p>
+</div>
+<p><strong>Atsakymas:</strong> <span class="math inline">y_1=x^2-\cos x-\sin x,\quad y_2=x^2+\cos x+\sin x</span>.</p>
+<blockquote>
+<p><strong>Patikrinimas.</strong> Daugiklis: iš 2 žingsnio <span class="math inline">\lambda'=2y_2-2y_1''=2x^2-4</span>, todėl <span class="math inline">\lambda=\tfrac23x^3-4x+C</span>; su juo ir 3 žingsnio lygtis tenkinama ✓.</p>
+</blockquote>
 </div>
 </div>
 </main>
