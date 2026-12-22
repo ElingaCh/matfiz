@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K17. Nejudami rėžiai: variacija, Eulerio lygtis · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=14">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="27"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="17"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="18"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="14"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← K1–K19</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">K17 iš 19 · <span class="k-pr k-pr-A">A · išmokti iki galo + uždaviniai</span></p>
+    <h1>Nejudami rėžiai: variacija, Eulerio lygtis</h1>
+    <p class="hero-info">Variacinis skaičiavimas. Variaciniai uždaviniai su nejudamaisiais
+rėžiais. Pirmosios funkcionalo variacijos skaičiavimas. Eulerio lygtis.
+Ekstremalė.</p>
+    <div class="k-spalva-juosta" id="k-spalva-juosta"></div>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis k-puslapis" data-k="K17" data-kn="17">
+<div class="deze k-testo-deze k-testas" id="testas"><div class="deze-antraste">Tuščio lapo testas</div>
+<p class="k-testas-info">Užverk viską, paimk lapą ir per 10 min parašyk šio klausimo skeletą iš atminties. Tada atidenk ir įvertink save spalva.</p>
+<div class="k-testas-valdymas"><button type="button" class="egz-kitas" id="k-testas-pradeti">▶ Pradėti testą (10 min)</button>
+<span class="k-laikmatis" id="k-laikmatis" hidden>10:00</span>
+<button type="button" class="k-testas-atidengti" id="k-testas-atidengti" hidden>Atidengti skeletą</button></div>
+<div class="k-vertinimas" id="k-vertinimas"><span>Kaip sekėsi?</span>
+<button type="button" data-s="z" class="k-sp k-sp-z">🟢 Žalia: viską parašiau</button>
+<button type="button" data-s="g" class="k-sp k-sp-g">🟡 Geltona: dalį pamiršau</button>
+<button type="button" data-s="r" class="k-sp k-sp-r">🔴 Raudona: nemoku</button></div>
+<p class="egz-meta k-kitas-kartas" id="k-kitas-kartas"></p>
+</div>
+<div class="k-slepiama">
+<h2 id="skeletas">Skeletas</h2>
+<p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
+<div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys → ⑤ uždavinys</div>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<ul>
+<li><strong>Funkcionalas:</strong> taisyklė, kuri funkcijai <span
+class="math inline">y(x)</span> priskiria skaičių, pvz.:</li>
+</ul>
+<p><span class="math display">J[y]=\int_a^bF(x,y,y&#39;)\,dx,\qquad
+y(a)=A,\ y(b)=B\ \ (\text{nejudami rėžiai})</span></p>
+<ul>
+<li><strong>Variacija:</strong> <span class="math inline">y\to
+y+\varepsilon\eta</span>, <span
+class="math inline">\eta(a)=\eta(b)=0</span>; pirmoji variacija <span
+class="math inline">\delta
+J=\dfrac{d}{d\varepsilon}J[y+\varepsilon\eta]\Big|_{\varepsilon=0}</span>.
+Būtina ekstremumo sąlyga: <span class="math inline">\delta J=0</span> su
+visomis <span class="math inline">\eta</span>.</li>
+<li><strong>Ekstremalė:</strong> Eulerio lygties sprendinys.</li>
+<li><strong>Pagrindinė lema:</strong> jei <span
+class="math inline">\int_a^bM\eta\,dx=0</span> su visomis <span
+class="math inline">\eta</span>, <span
+class="math inline">\eta(a)=\eta(b)=0</span>, tai <span
+class="math inline">M\equiv0</span>.</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinė formulė</div>
+<div class="remelis">
+<p><span class="math display">\delta
+J=\int_a^b\Big(F_y-\frac{d}{dx}F_{y&#39;}\Big)\eta\,dx+\Big[F_{y&#39;}\eta\Big]_a^b,\qquad
+F_y-\frac{d}{dx}F_{y&#39;}=0</span></p>
+</div>
+<p>Pirmieji integralai: nėra <span class="math inline">y</span> ⇒ <span
+class="math inline">F_{y&#39;}=C</span>; nėra <span
+class="math inline">x</span> ⇒ <span
+class="math inline">F-y&#39;F_{y&#39;}=C</span>.</p>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li>Diferencijuojam po integralu pagal <span
+class="math inline">\varepsilon</span>: <span class="math inline">\delta
+J=\int_a^b(F_y\eta+F_{y&#39;}\eta&#39;)\,dx</span>.</li>
+<li>Antrą narį integruojam dalimis: <span class="math inline">\int
+F_{y&#39;}\eta&#39;dx=\big[F_{y&#39;}\eta\big]_a^b-\int\frac{d}{dx}F_{y&#39;}\,\eta\,dx</span>.</li>
+<li>Ribinis narys lygus 0, nes <span
+class="math inline">\eta(a)=\eta(b)=0</span> (nejudami rėžiai).</li>
+<li><span class="math inline">\delta J=0</span> su visomis <span
+class="math inline">\eta</span> ⇒ pagal pagrindinę lemą skliaustas <span
+class="math inline">\equiv0</span>: Eulerio lygtis (antros eilės DL, 2
+konstantos iš <span class="math inline">y(a)</span>, <span
+class="math inline">y(b)</span>).</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Fizikinė prasmė ir pavyzdys</div>
+<ul>
+<li>Trumpiausia kreivė: <span
+class="math inline">F=\sqrt{1+y&#39;^2}</span>, nėra <span
+class="math inline">y</span> ⇒ <span
+class="math inline">\dfrac{y&#39;}{\sqrt{1+y&#39;^2}}=C</span> ⇒ <span
+class="math inline">y&#39;=\text{const}</span>: tiesė.</li>
+<li>Veikimas <span class="math inline">S=\int L\,dt</span>, <span
+class="math inline">L=\frac{m\dot x^2}2-U(x)</span>: Eulerio lygtis yra
+Niutono dėsnis <span class="math inline">m\ddot x=-U&#39;(x)</span>
+(plačiau K19).</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">⑤ Tipinis uždavinys</div>
+<p><span
+class="math inline">J=\displaystyle\int_0^1(y&#39;^2+12xy)\,dx</span>,
+<span class="math inline">y(0)=0</span>, <span
+class="math inline">y(1)=1</span>.</p>
+<ul>
+<li><span class="math inline">F_y=12x</span>, <span
+class="math inline">F_{y&#39;}=2y&#39;</span> ⇒ <span
+class="math inline">12x-2y&#39;&#39;=0</span> ⇒ <span
+class="math inline">y&#39;&#39;=6x</span>.</li>
+<li><span class="math inline">y=x^3+C_1x+C_2</span>; <span
+class="math inline">y(0)=0</span> ⇒ <span
+class="math inline">C_2=0</span>; <span
+class="math inline">y(1)=1</span> ⇒ <span
+class="math inline">C_1=0</span>.</li>
+</ul>
+<p><span class="math display">y=x^3</span></p>
+<p>Daugiau: <a href="tema-17.html#uzd-17-1">17.1</a>, <a
+href="tema-17.html#uzd-17-2">17.2</a>, <a
+href="tema-17.html#uzd-17-3">17.3</a>, <a
+href="tema-17.html#uzd-17-4">17.4</a>, <a
+href="tema-17.html#uzd-17-5">17.5</a>, <a
+href="tema-17.html#uzd-17-11">17.11</a>.</p>
+</div>
+</div>
+<h2 id="pilnas">Pilnas atsakymas</h2>
+<details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>
+<h3 class="k-is-seno">Iš seno 24 klausimo: Funkcionalas ir variacija</h3><div class="deze teorija"><div class="deze-antraste">Trumpai</div>
+<p><strong>Funkcionalas</strong> yra taisyklė, kuri kiekvienai funkcijai
+<span class="math inline">y(x)</span> iš tam tikros klasės priskiria
+skaičių. Pavyzdžiui, <span
+class="math display">J[y]=\int_a^bF(x,y,y&#39;)\,dx .</span> Pavyzdžiai:
+kreivės ilgis <span
+class="math inline">\int_a^b\sqrt{1+y&#39;^2}\,dx</span>,
+brachistochronos nusileidimo laikas, veikimas <span
+class="math inline">\int L\,dt</span>.</p>
+<p><strong>Variacinis uždavinys:</strong> tarp leistinų funkcijų <span
+class="math inline">y\in C^1[a,b]</span> su <span
+class="math inline">y(a)=A</span>, <span
+class="math inline">y(b)=B</span> rasti tą, kuriai <span
+class="math inline">J[y]</span> įgyja ekstremumą.</p>
+<p><strong>Variacija.</strong> Imame <span
+class="math inline">y+\varepsilon\eta</span>, kur <span
+class="math inline">\eta(a)=\eta(b)=0</span>. Tada <span
+class="math display">\delta
+J=\frac{d}{d\varepsilon}J[y+\varepsilon\eta]\Big|_{\varepsilon=0}.</span>
+<strong>Būtina ekstremumo sąlyga:</strong> <span
+class="math inline">\delta J=0</span> su visomis leistinomis <span
+class="math inline">\eta</span>.</p>
+<p><strong>Pagrindinė variacinio skaičiavimo lema.</strong> Jei <span
+class="math inline">M(x)</span> tolydi <span
+class="math inline">[a,b]</span> ir <span
+class="math display">\int_a^bM(x)\,\eta(x)\,dx=0</span> su kiekviena
+tolydžia (arba <span class="math inline">C^1</span>) funkcija <span
+class="math inline">\eta</span>, kuriai <span
+class="math inline">\eta(a)=\eta(b)=0</span>, tai <span
+class="math inline">M(x)\equiv0</span> intervale <span
+class="math inline">[a,b]</span>.</p>
+</div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Stiprus ir silpnas ekstremumas</div>
+<p>Artumas matuojamas norma. Pagal <span
+class="math inline">\max|y-y_0|</span> (nulinės eilės artumas) gauname
+<strong>stiprų</strong> ekstremumą. Pagal <span
+class="math inline">\max|y-y_0|+\max|y&#39;-y_0&#39;|</span> (pirmos
+eilės artumas) gauname <strong>silpną</strong> ekstremumą. Kiekvienas
+stiprus ekstremumas yra ir silpnas, bet atvirkščiai nebūtinai.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Stipraus ekstremumo atveju lyginame su daugiau kreivių, ir tarp jų
+yra tos, kurios arti pagal reikšmes, bet stipriai „dantytos“ (didelė
+<span class="math inline">y&#39;</span>). Todėl stiprus ekstremumas yra
+griežtesnis reikalavimas.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Variacija kaip išvestinė</div>
+<p><span
+class="math inline">\Phi(\varepsilon)=J[y+\varepsilon\eta]</span> yra
+paprasta vieno kintamojo funkcija. Jei <span
+class="math inline">y</span> yra ekstremalė, tai <span
+class="math inline">\varepsilon=0</span> yra <span
+class="math inline">\Phi</span> ekstremumo taškas, todėl <span
+class="math inline">\Phi&#39;(0)=0</span>. Tai ir yra <span
+class="math inline">\delta J=0</span>. Tai analogas sąlygos <span
+class="math inline">f&#39;(x_0)=0</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Lemos įrodymas (prieštaros būdu)</div>
+<p>Tarkime, <span class="math inline">M(x_0)&gt;0</span> kokiame nors
+vidiniame taške. Dėl tolydumo <span class="math inline">M&gt;0</span> ir
+intervale <span class="math inline">(x_1,x_2)\ni x_0</span>. Imame <span
+class="math display">\eta(x)=\begin{cases}(x-x_1)^2(x_2-x)^2, &amp;
+x\in[x_1,x_2],\\ 0, &amp; \text{kitur}.\end{cases}</span> Ši <span
+class="math inline">\eta</span> yra <span class="math inline">C^1</span>
+ir lygi nuliui galuose. Tada <span class="math inline">\int
+M\eta\,dx=\int_{x_1}^{x_2}M\eta\,dx&gt;0</span>, o tai prieštarauja
+sąlygai. Todėl <span class="math inline">M\equiv0</span>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Funkciją <span class="math inline">\eta</span> parenkame kaip
+„kepurėlę“, kuri nelygi nuliui tik ten, kur <span
+class="math inline">M</span> turi pastovų ženklą. Tada integralas negali
+būti nulis.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Kam reikalinga lema</div>
+<p>Variacija visada suvedama į pavidalą <span
+class="math inline">\int_a^b M(x)\eta(x)dx=0</span>, kur <span
+class="math inline">M</span> priklauso nuo <span
+class="math inline">y</span>. Lema leidžia „nubraukti“ <span
+class="math inline">\eta</span> ir gauti diferencialinę lygtį <span
+class="math inline">M=0</span> (Eulerio lygtį).</p></div>
+<h3 class="k-is-seno">Iš seno 25 klausimo: Eulerio lygtis</h3><div class="deze teorija"><div class="deze-antraste">Trumpai</div>
+<p><strong>Paprasčiausias uždavinys su nejudamais rėžiais:</strong>
+<span
+class="math display">J[y]=\int_a^bF(x,y,y&#39;)\,dx\to\text{extr},\qquad
+y(a)=A,\ y(b)=B.</span> <strong>Pirmoji variacija:</strong> <span
+class="math display">\delta
+J=\int_a^b\Big(F_y-\frac{d}{dx}F_{y&#39;}\Big)\eta\,dx+\Big[F_{y&#39;}\eta\Big]_a^b,</span>
+ir ribinis narys lygus nuliui, nes <span
+class="math inline">\eta(a)=\eta(b)=0</span>.</p>
+<p><strong>Eulerio lygtis</strong> (pagal pagrindinę lemą): <span
+class="math display">F_y-\frac{d}{dx}F_{y&#39;}=0 .</span> Jos
+sprendiniai yra <strong>ekstremalės</strong>. Tai antros eilės lygtis:
+<span
+class="math inline">F_{y&#39;y&#39;}y&#39;&#39;+F_{y&#39;y}y&#39;+F_{y&#39;x}-F_y=0</span>.
+Dvi konstantos randamos iš <span class="math inline">y(a)=A</span>,
+<span class="math inline">y(b)=B</span>.</p>
+<p><strong>Daug kintamųjų (Eulerio ir Ostrogradskio lygtis).</strong>
+<span class="math inline">J[u]=\iint_DF(x,y,u,u_x,u_y)\,dx\,dy</span>,
+<span class="math inline">u|_{\partial D}</span> duota: <span
+class="math display">F_u-\frac{\partial}{\partial
+x}F_{u_x}-\frac{\partial}{\partial y}F_{u_y}=0 .</span> Pavyzdys: <span
+class="math inline">F=u_x^2+u_y^2</span> duoda <span
+class="math inline">\Delta u=0</span> (Dirichlė principas).</p>
+</div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Variacijos skaičiavimas</div>
+<p><span
+class="math inline">\Phi(\varepsilon)=\int_a^bF(x,y+\varepsilon\eta,y&#39;+\varepsilon\eta&#39;)dx</span>.
+Išdiferencijavę pagal <span class="math inline">\varepsilon</span> ties
+<span class="math inline">0</span>: <span class="math display">\delta
+J=\int_a^b\big(F_y\eta+F_{y&#39;}\eta&#39;\big)dx .</span></p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Integravimas dalimis</div>
+<p><span
+class="math inline">\int_a^bF_{y&#39;}\eta&#39;dx=\big[F_{y&#39;}\eta\big]_a^b-\int_a^b\frac{d}{dx}F_{y&#39;}\,\eta\,dx</span>.
+Ribinis narys lygus nuliui. Gauname <span class="math inline">\delta
+J=\int_a^b\big(F_y-\frac{d}{dx}F_{y&#39;}\big)\eta\,dx=0</span> su
+visomis <span class="math inline">\eta</span>, ir lema duoda Eulerio
+lygtį.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Integruojame dalimis, kad po integralu liktų <span
+class="math inline">\eta</span>, o ne <span
+class="math inline">\eta&#39;</span>. Tik tada galime taikyti lemą:
+<span class="math inline">\eta</span> yra laisva, o <span
+class="math inline">\eta&#39;</span> susieta su <span
+class="math inline">\eta</span>.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Pirmieji integralai (atskiri atvejai)</div>
+<ul>
+<li><span class="math inline">F=F(x,y&#39;)</span> (nėra <span
+class="math inline">y</span>): <span
+class="math inline">F_{y&#39;}=C</span>.</li>
+<li><span class="math inline">F=F(y,y&#39;)</span> (nėra <span
+class="math inline">x</span>): <span
+class="math inline">F-y&#39;F_{y&#39;}=C</span> (Beltrami
+tapatybė).</li>
+<li><span class="math inline">F=F(x,y)</span> (nėra <span
+class="math inline">y&#39;</span>): <span
+class="math inline">F_y=0</span> yra algebrinė lygtis, kraštinės sąlygos
+paprastai neišpildomos.</li>
+</ul>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Beltrami: <span
+class="math inline">\frac{d}{dx}(F-y&#39;F_{y&#39;})=F_x+y&#39;\big(F_y-\frac{d}{dx}F_{y&#39;}\big)</span>.
+Jei <span class="math inline">F_x=0</span> ir galioja Eulerio lygtis,
+išvestinė lygi nuliui.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Pavyzdys: trumpiausia kreivė</div>
+<p><span class="math inline">F=\sqrt{1+y&#39;^2}</span> nepriklauso nuo
+<span class="math inline">y</span>, todėl <span
+class="math inline">F_{y&#39;}=\frac{y&#39;}{\sqrt{1+y&#39;^2}}=C</span>.
+Iš čia <span class="math inline">y&#39;=\text{const}</span>, ir <span
+class="math inline">y=C_1x+C_2</span> yra tiesė.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Pavyzdys su skaičiais</div>
+<p><span class="math inline">J=\int_0^1(y&#39;^2+y^2)dx</span>, <span
+class="math inline">y(0)=0</span>, <span
+class="math inline">y(1)=1</span>. <span
+class="math inline">F_y=2y</span>, <span
+class="math inline">F_{y&#39;}=2y&#39;</span>, Eulerio lygtis <span
+class="math inline">y&#39;&#39;-y=0</span>, <span
+class="math inline">y=C_1\operatorname{sh}x+C_2\operatorname{ch}x</span>.
+Iš sąlygų <span
+class="math inline">y=\dfrac{\operatorname{sh}x}{\operatorname{sh}1}</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">6. Eulerio ir Ostrogradskio lygties išvedimas</div>
+<p><span class="math inline">\delta
+J=\iint_D\big(F_u\eta+F_{u_x}\eta_x+F_{u_y}\eta_y\big)dxdy</span>. Pagal
+Gryno formulę <span
+class="math inline">\iint(F_{u_x}\eta_x+F_{u_y}\eta_y)=\oint_{\partial
+D}\eta(\dots)-\iint\big(\partial_xF_{u_x}+\partial_yF_{u_y}\big)\eta</span>.
+Kontūrinis integralas lygus nuliui, nes <span
+class="math inline">\eta|_{\partial D}=0</span>. Lema dviem
+kintamiesiems duoda lygtį.</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div><ul>
+<li><span class="math inline">\delta J=0</span> yra tik
+<strong>būtina</strong> sąlyga. Ji nesako, ar tai minimumas, ar
+maksimumas, ar iš viso ekstremumas.</li>
+<li>Lemoje <span class="math inline">\eta</span> turi būti laisva (bet
+kokia su nuliais galuose). Jei <span class="math inline">\eta</span>
+suvaržyta papildomomis sąlygomis, išvada gali būti kita (pvz. su <span
+class="math inline">\int\eta=0</span> gauname tik <span
+class="math inline">M=\text{const}</span>).</li>
+<li>Nesupainioti funkcionalo su funkcija: argumentas yra visa funkcija
+<span class="math inline">y(\cdot)</span>, ne skaičius.</li>
+<li>Variacijos <span class="math inline">\eta</span> galuose lygios
+nuliui tik su <strong>nejudamais</strong> rėžiais.</li>
+</ul>
+<ul>
+<li><span class="math inline">\frac{d}{dx}F_{y&#39;}</span> yra
+<strong>pilnoji</strong> išvestinė (per <span
+class="math inline">x</span>, <span class="math inline">y(x)</span> ir
+<span class="math inline">y&#39;(x)</span>), ne dalinė.</li>
+<li>Eulerio lygtis yra būtina, ne pakankama sąlyga.</li>
+<li>Beltrami tapatybę galima naudoti tik kai <span
+class="math inline">F</span> nepriklauso nuo <span
+class="math inline">x</span> <strong>išreikštai</strong>.</li>
+<li>Daugiamatėje lygtyje kiekvienas narys su savo kintamuoju: <span
+class="math inline">\partial_xF_{u_x}</span>, <span
+class="math inline">\partial_yF_{u_y}</span> (ir <span
+class="math inline">\partial_tF_{u_t}</span>, jei yra laikas).</li>
+</ul></div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti po rašto darbo. Atsakyk garsiai, tada atidenk ir pažymėk. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnas vietas</a>.</p>
+<div class="pok-k" data-pk="24.1"><p class="pok-q"><span class="pok-nr">24.1</span> Kas yra funkcionalas? Pateik pavyzdį.</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Atvaizdis iš funkcijų aibės į skaičius. Pavyzdys: kreivės ilgis <span
+class="math inline">J[y]=\int_a^b\sqrt{1+y&#39;^2}\,dx</span>.</p></div></div>
+<div class="pok-k" data-pk="24.2"><p class="pok-q"><span class="pok-nr">24.2</span> Kuo skiriasi stiprus ir silpnas ekstremumas?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Stiprus: lyginama su visomis kreivėmis, artimomis pagal <span
+class="math inline">|y-y_0|</span>. Silpnas: tik su artimomis ir pagal
+<span class="math inline">|y-y_0|</span>, ir pagal <span
+class="math inline">|y&#39;-y_0&#39;|</span>. Stiprus yra ir
+silpnas.</p></div></div>
+<div class="pok-k" data-pk="24.3"><p class="pok-q"><span class="pok-nr">24.3</span> Suformuluok ir įrodyk pagrindinę lemą.</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Jei <span class="math inline">M</span> tolydi ir <span
+class="math inline">\int_a^bM\eta\,dx=0</span> su visomis <span
+class="math inline">\eta</span>, <span
+class="math inline">\eta(a)=\eta(b)=0</span>, tai <span
+class="math inline">M\equiv0</span>. Įrodymas: jei <span
+class="math inline">M(x_0)&gt;0</span>, imame <span
+class="math inline">\eta=(x-x_1)^2(x_2-x)^2</span> intervale, kur <span
+class="math inline">M&gt;0</span>, ir gauname teigiamą integralą.</p></div></div>
+<div class="pok-k" data-pk="24.4"><p class="pok-q"><span class="pok-nr">24.4</span> Kodėl <span class="math inline">\eta</span> galuose lygi nuliui?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Nes rėžiai nejudami: lyginamos kreivės turi eiti per tuos pačius
+taškus <span class="math inline">(a,A)</span> ir <span
+class="math inline">(b,B)</span>, todėl <span
+class="math inline">y+\varepsilon\eta</span> galuose turi sutapti su
+<span class="math inline">y</span>.</p></div></div>
+<div class="pok-k" data-pk="24.5"><p class="pok-q"><span class="pok-nr">24.5</span> Ar iš <span class="math inline">\delta J=0</span> išplaukia, kad tai
+minimumas?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Ne. Tai tik būtina sąlyga (kaip <span
+class="math inline">f&#39;=0</span>). Pakankamoms sąlygoms reikia
+antrosios variacijos (Ležandro, Jakobio sąlygos).</p></div></div>
+<div class="pok-k" data-pk="25.1"><p class="pok-q"><span class="pok-nr">25.1</span> Išvesk Eulerio lygtį.</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span class="math inline">\delta
+J=\int(F_y\eta+F_{y&#39;}\eta&#39;)dx</span>. Antrąjį narį integruojame
+dalimis, ribinis narys lygus nuliui dėl <span
+class="math inline">\eta(a)=\eta(b)=0</span>. Gauname <span
+class="math inline">\int(F_y-\frac{d}{dx}F_{y&#39;})\eta\,dx=0</span>,
+ir pagal lemą <span
+class="math inline">F_y-\frac{d}{dx}F_{y&#39;}=0</span>.</p></div></div>
+<div class="pok-k" data-pk="25.2"><p class="pok-q"><span class="pok-nr">25.2</span> Kas yra ekstremalė?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Eulerio lygties sprendinys. Tai kreivė, „kandidatė“ į ekstremumą, bet
+ne būtinai pats ekstremumas.</p></div></div>
+<div class="pok-k" data-pk="25.3"><p class="pok-q"><span class="pok-nr">25.3</span> Kokie pirmieji integralai, kai <span class="math inline">F</span>
+nepriklauso nuo <span class="math inline">x</span> ar nuo <span
+class="math inline">y</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Nėra <span class="math inline">y</span>: <span
+class="math inline">F_{y&#39;}=C</span>. Nėra <span
+class="math inline">x</span>: <span
+class="math inline">F-y&#39;F_{y&#39;}=C</span>.</p></div></div>
+<div class="pok-k" data-pk="25.4"><p class="pok-q"><span class="pok-nr">25.4</span> Kokia funkcionalo <span class="math inline">\iint(u_x^2+u_y^2)</span>
+Eulerio ir Ostrogradskio lygtis?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span class="math inline">F_u=0</span>, <span
+class="math inline">F_{u_x}=2u_x</span>, <span
+class="math inline">F_{u_y}=2u_y</span>, todėl <span
+class="math inline">-2(u_{xx}+u_{yy})=0</span>, t. y. Laplaso lygtis
+<span class="math inline">\Delta u=0</span>.</p></div></div>
+<div class="pok-k" data-pk="25.5"><p class="pok-q"><span class="pok-nr">25.5</span> Kodėl Eulerio lygtis yra antros eilės?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Nes <span
+class="math inline">\frac{d}{dx}F_{y&#39;}(x,y,y&#39;)</span> duoda
+<span class="math inline">y&#39;&#39;</span> narį <span
+class="math inline">F_{y&#39;y&#39;}y&#39;&#39;</span>. Dvi konstantos
+atitinka dvi kraštines sąlygas <span class="math inline">y(a)=A</span>,
+<span class="math inline">y(b)=B</span>.</p></div></div>
+<div class="pok-k" data-pk="25.6"><p class="pok-q"><span class="pok-nr">25.6</span> Kokia ekstremalė funkcionalui <span
+class="math inline">\int_0^1(y&#39;^2+y^2)dx</span>, <span
+class="math inline">y(0)=0</span>, <span
+class="math inline">y(1)=1</span>?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Eulerio lygtis <span class="math inline">y&#39;&#39;=y</span>,
+sprendinys <span
+class="math inline">y=\operatorname{sh}x/\operatorname{sh}1</span>.</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-17.html">17. Eulerio lygtis</a> · <strong>pratybos:</strong> <a href="pratybos.html#p14">14 p.</a> <a href="pratybos.html#p15">15 p.</a> · <strong>senas sąrašas:</strong> <a href="klausimas-24.html">24</a>, <a href="klausimas-25.html">25</a> · <a href="korteles.html#K17">🃏 šio klausimo formulių kortelės</a></p>
+</div>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="k-16.html"><span>← K16</span><strong>Šturmas–Liuvilis, membrana, Helmholcas</strong></a>
+  <a class="puslapis-kitas" href="k-18.html"><span>K18 →</span><strong>Judamieji rėžiai, transversalumas</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz-duomenys.js?v=2"></script>
+<script src="egz.js?v=3"></script>
+<script src="egzk.js?v=2"></script>
+</body>
+</html>

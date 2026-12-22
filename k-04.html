@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K4. Koši teorema ir integralinė formulė · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=14">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="27"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="17"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="18"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="14"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← K1–K19</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">K4 iš 19 · <span class="k-pr k-pr-B">B · apibrėžimai, formulė, idėja, pavyzdys</span></p>
+    <h1>Koši teorema ir integralinė formulė</h1>
+    <p class="hero-info">Integravimas kompleksinėje plokštumoje. Koši teorema, Koši integralas
+ir Koši integralinė formulė.</p>
+    <div class="k-spalva-juosta" id="k-spalva-juosta"></div>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis k-puslapis" data-k="K4" data-kn="4">
+<div class="deze k-testo-deze k-testas" id="testas"><div class="deze-antraste">Tuščio lapo testas</div>
+<p class="k-testas-info">Užverk viską, paimk lapą ir per 10 min parašyk šio klausimo skeletą iš atminties. Tada atidenk ir įvertink save spalva.</p>
+<div class="k-testas-valdymas"><button type="button" class="egz-kitas" id="k-testas-pradeti">▶ Pradėti testą (10 min)</button>
+<span class="k-laikmatis" id="k-laikmatis" hidden>10:00</span>
+<button type="button" class="k-testas-atidengti" id="k-testas-atidengti" hidden>Atidengti skeletą</button></div>
+<div class="k-vertinimas" id="k-vertinimas"><span>Kaip sekėsi?</span>
+<button type="button" data-s="z" class="k-sp k-sp-z">🟢 Žalia: viską parašiau</button>
+<button type="button" data-s="g" class="k-sp k-sp-g">🟡 Geltona: dalį pamiršau</button>
+<button type="button" data-s="r" class="k-sp k-sp-r">🔴 Raudona: nemoku</button></div>
+<p class="egz-meta k-kitas-kartas" id="k-kitas-kartas"></p>
+</div>
+<div class="k-slepiama">
+<h2 id="skeletas">Skeletas</h2>
+<p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
+<div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys</div>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<ul>
+<li>Kompleksinis integralas išilgai kreivės <span
+class="math inline">C</span>, <span class="math inline">z=z(t)</span>,
+<span class="math inline">\alpha\le t\le\beta</span>:</li>
+</ul>
+<p><span class="math display">\int_Cf(z)\,dz=\int_\alpha^\beta
+f\big(z(t)\big)\,z&#39;(t)\,dt</span></p>
+<ul>
+<li>Įvertis: <span
+class="math inline">\Big|\int_Cf\,dz\Big|\le\max_C|f|\cdot L</span>
+(<span class="math inline">L</span> kreivės ilgis).</li>
+<li><strong>Koši integralas</strong>: <span
+class="math inline">F(z)=\dfrac1{2\pi
+i}\displaystyle\int_C\frac{\varphi(\zeta)}{\zeta-z}d\zeta</span>; kai
+<span class="math inline">z\notin C</span>, tai analizinė funkcija.</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinės formulės</div>
+<div class="remelis">
+<p>Koši teorema: <span class="math inline">f</span> analizinė
+vienjungėje srityje ⇒ <span
+class="math inline">\displaystyle\oint_Cf(z)\,dz=0</span>.</p>
+<p>Koši integralinė formulė (<span class="math inline">z</span> kontūro
+viduje): <span class="math display">f(z)=\frac1{2\pi
+i}\oint_C\frac{f(\zeta)}{\zeta-z}\,d\zeta,\qquad
+f^{(n)}(z)=\frac{n!}{2\pi
+i}\oint_C\frac{f(\zeta)}{(\zeta-z)^{n+1}}\,d\zeta</span></p>
+</div>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li>Koši teorema: <span class="math inline">\oint
+f\,dz=\oint(u\,dx-v\,dy)+i\oint(v\,dx+u\,dy)</span>. Pagal Gryno formulę
+tai dvilypiai integralai iš <span class="math inline">-(v_x+u_y)</span>
+ir <span class="math inline">(u_x-v_y)</span>, kurie lygūs 0 pagal Koši
+ir Rymano sąlygas.</li>
+<li>Pagrindinis integralas: <span
+class="math inline">\oint_{|z-a|=r}(z-a)^ndz=2\pi i</span>, kai <span
+class="math inline">n=-1</span>, kitaip 0 (parametrizuojam <span
+class="math inline">z=a+re^{i\theta}</span>).</li>
+<li>Integralinė formulė: kontūrą sutraukiam į mažą apskritimą apie <span
+class="math inline">z</span> (Koši teorema leidžia). Ten <span
+class="math inline">f(\zeta)\approx f(z)</span>, o <span
+class="math inline">\oint\frac{d\zeta}{\zeta-z}=2\pi i</span>. Paklaida
+<span class="math inline">\to0</span>, kai <span
+class="math inline">r\to0</span>.</li>
+<li>Išvestinės: diferencijuojam formulę pagal <span
+class="math inline">z</span> po integralu.</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Prasmė ir pavyzdys</div>
+<ul>
+<li>Analizinės funkcijos reikšmes viduje visiškai nulemia reikšmės ant
+kontūro; ji be galo kartų diferencijuojama.</li>
+<li>Pavyzdys:</li>
+</ul>
+<p><span class="math display">\oint_{|z|=2}\frac{e^z}{z-1}dz=2\pi
+i\,e,\qquad \oint_{|z|=2}\frac{e^z}{(z-1)^2}dz=2\pi
+i\,(e^z)&#39;\big|_{z=1}=2\pi i\,e</span></p>
+</div>
+</div>
+<h2 id="pilnas">Pilnas atsakymas</h2>
+<details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>
+<h3 class="k-is-seno">Iš seno 9 klausimo: Koši teorema ir integralinė formulė</h3><div class="deze teorija"><div class="deze-antraste">Trumpai</div>
+<p><strong>Kompleksinis integralas</strong> išilgai kreivės <span
+class="math inline">C</span>: <span
+class="math inline">\displaystyle\int_Cf(z)dz=\int_C(u\,dx-v\,dy)+i\int_C(v\,dx+u\,dy)</span>,
+arba parametrizavus <span class="math inline">z=z(t)</span>: <span
+class="math inline">\int_\alpha^\beta f(z(t))z&#39;(t)dt</span>.
+Įvertis: <span
+class="math inline">\left|\int_Cf\,dz\right|\le\max_C|f|\cdot
+L</span>.</p>
+<p><strong>Koši teorema:</strong> jei <span class="math inline">f</span>
+analizinė vienjungėje srityje <span class="math inline">D</span> ir
+uždarame kontūre <span class="math inline">C\subset D</span>, tai <span
+class="math display">\oint_Cf(z)\,dz=0 .</span> Pasekmė: integralas
+nepriklauso nuo kelio; daugiajungei sričiai integralas per išorinį
+kontūrą lygus integralų per vidinius sumai (tos pačios krypties).</p>
+<p><strong>Koši integralinė formulė:</strong> jei <span
+class="math inline">f</span> analizinė <span
+class="math inline">C</span> viduje ir ant jo, <span
+class="math inline">z</span> viduje: <span
+class="math display">f(z)=\frac1{2\pi
+i}\oint_C\frac{f(\zeta)}{\zeta-z}\,d\zeta,\qquad
+f^{(n)}(z)=\frac{n!}{2\pi
+i}\oint_C\frac{f(\zeta)}{(\zeta-z)^{n+1}}\,d\zeta .</span> <strong>Koši
+integralas:</strong> <span class="math inline">F(z)=\frac1{2\pi
+i}\int_C\frac{\varphi(\zeta)}{\zeta-z}d\zeta</span> apibrėžia analizinę
+funkciją bet kuriam tolydžiam <span class="math inline">\varphi</span>,
+kai <span class="math inline">z\notin C</span>.</p>
+<p>Svarbus integralas: <span
+class="math inline">\displaystyle\oint_{|z-a|=r}(z-a)^n\,dz=\begin{cases}2\pi
+i,&amp;n=-1\\0,&amp;n\ne-1\end{cases}</span>.</p>
+</div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Koši teoremos įrodymas (per Gryno formulę)</div>
+<p><span class="math inline">\oint
+f\,dz=\oint(u\,dx-v\,dy)+i\oint(v\,dx+u\,dy)</span>. Gryno formulė:
+<span class="math inline">\oint
+P\,dx+Q\,dy=\iint(Q_x-P_y)\,dx\,dy</span>. Pirmajam: <span
+class="math inline">\iint(-v_x-u_y)=0</span>, antrajam: <span
+class="math inline">\iint(u_x-v_y)=0</span>, nes galioja Koši ir Rymano
+sąlygos.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Gryno formulei reikia tolydžių išvestinių; Gursa įrodė teoremą ir be
+šios prielaidos. Egzamine užtenka versijos su Gryno formule.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Svarbiausias integralas</div>
+<p><span class="math inline">z=a+re^{it}</span>, <span
+class="math inline">dz=ire^{it}dt</span>: <span
+class="math inline">\oint(z-a)^ndz=ir^{n+1}\int_0^{2\pi}e^{i(n+1)t}dt</span>.
+Kai <span class="math inline">n=-1</span>, integrandas <span
+class="math inline">1</span>, gauname <span class="math inline">2\pi
+i</span>; kitaip integralas iš periodinės eksponentės lygus nuliui.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Koši integralinės formulės išvedimas</div>
+<p>Funkcija <span class="math inline">\frac{f(\zeta)}{\zeta-z}</span>
+analizinė visur, išskyrus <span class="math inline">\zeta=z</span>.
+Pagal Koši teoremą daugiajungei sričiai kontūrą <span
+class="math inline">C</span> galima sutraukti į mažą apskritimą <span
+class="math inline">|\zeta-z|=\varepsilon</span>: <span
+class="math display">\oint_C\frac{f(\zeta)}{\zeta-z}d\zeta=\oint_{|\zeta-z|=\varepsilon}\frac{f(z)}{\zeta-z}d\zeta+\oint_{|\zeta-z|=\varepsilon}\frac{f(\zeta)-f(z)}{\zeta-z}d\zeta
+.</span> Pirmasis lygus <span class="math inline">2\pi if(z)</span>, o
+antrasis <span
+class="math inline">\le\max|f(\zeta)-f(z)|\cdot2\pi\to0</span>, kai
+<span class="math inline">\varepsilon\to0</span> (tolydumas).</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Išvestinių formulė</div>
+<p>Diferencijuojame po integralu pagal <span
+class="math inline">z</span>: <span
+class="math inline">\frac{\partial^n}{\partial
+z^n}\frac1{\zeta-z}=\frac{n!}{(\zeta-z)^{n+1}}</span>. Taigi analizinės
+funkcijos išvestinės egzistuoja ir išreiškiamos integralu.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Pasekmės</div>
+<ul>
+<li><strong>Vidutinės reikšmės teorema:</strong> <span
+class="math inline">f(a)=\frac1{2\pi}\int_0^{2\pi}f(a+re^{it})dt</span>.</li>
+<li><strong>Maksimumo principas:</strong> <span
+class="math inline">|f|</span> maksimumą įgyja ant srities krašto.</li>
+<li><strong>Liuvilio teorema:</strong> aprėžta sveika funkcija pastovi
+(iš įverčio <span class="math inline">|f&#39;(z)|\le
+M/R\to0</span>).</li>
+</ul></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div><ul>
+<li>Koši teoremai reikia, kad sritis būtų <strong>vienjungė</strong>
+(arba kontūro viduje nebūtų ypatingųjų taškų). <span
+class="math inline">\oint\frac{dz}z=2\pi i\ne0</span>, nors <span
+class="math inline">\frac1z</span> analizinė visur išskyrus <span
+class="math inline">0</span>.</li>
+<li>Kontūro kryptis: teigiama prieš laikrodžio rodyklę (sritis lieka
+kairėje).</li>
+<li>Formulėje <span class="math inline">f^{(n)}</span> vardiklyje
+laipsnis <span class="math inline">n+1</span> ir daugiklis <span
+class="math inline">n!</span>.</li>
+</ul></div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti po rašto darbo. Atsakyk garsiai, tada atidenk ir pažymėk. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnas vietas</a>.</p>
+<div class="pok-k" data-pk="9.1"><p class="pok-q"><span class="pok-nr">9.1</span> Kodėl <span class="math inline">\oint\frac{dz}{z}=2\pi i</span>
+neprieštarauja Koši teoremai?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span class="math inline">\frac1z</span> neanalizinė taške <span
+class="math inline">z=0</span>, kuris yra kontūro viduje, todėl teoremos
+sąlyga netenkinama. Sritis be nulio yra daugiajungė.</p></div></div>
+<div class="pok-k" data-pk="9.2"><p class="pok-q"><span class="pok-nr">9.2</span> Iš kur žinome, kad integralas nepriklauso nuo kelio?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Du keliai tarp tų pačių taškų kartu sudaro uždarą kontūrą. Pagal Koši
+teoremą integralas per jį lygus nuliui, todėl integralai išilgai abiejų
+kelių lygūs (jei tarp kelių nėra ypatingųjų taškų).</p></div></div>
+<div class="pok-k" data-pk="9.3"><p class="pok-q"><span class="pok-nr">9.3</span> Ką reiškia Koši integralinė formulė intuityviai?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Analizinės funkcijos reikšmės srities viduje visiškai nusakomos jos
+reikšmėmis ant krašto. Tai labai stiprus apribojimas, kurio realiosios
+funkcijos neturi.</p></div></div>
+<div class="pok-k" data-pk="9.4"><p class="pok-q"><span class="pok-nr">9.4</span> Įrodyk Liuvilio teoremą.</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Iš išvestinės formulės su apskritimu <span
+class="math inline">|\zeta-z|=R</span>: <span
+class="math inline">|f&#39;(z)|\le\frac{1}{2\pi}\cdot\frac{M}{R^2}\cdot2\pi
+R=\frac MR</span>. Kai <span class="math inline">R\to\infty</span>,
+<span class="math inline">f&#39;(z)=0</span> visur, todėl <span
+class="math inline">f</span> pastovi.</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-07.html">7. Kompleksinis integravimas</a> · <strong>pratybos:</strong> <a href="pratybos.html#p8">8 p.</a> · <strong>senas sąrašas:</strong> <a href="klausimas-09.html">9</a> · <a href="korteles.html#K4">🃏 šio klausimo formulių kortelės</a></p>
+</div>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="k-03.html"><span>← K3</span><strong>Analizinės funkcijos ir Γ(z)</strong></a>
+  <a class="puslapis-kitas" href="k-05.html"><span>K5 →</span><strong>Reziduumai ir integralai</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz-duomenys.js?v=2"></script>
+<script src="egz.js?v=3"></script>
+<script src="egzk.js?v=2"></script>
+</body>
+</html>

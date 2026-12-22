@@ -6,7 +6,7 @@
 <title>Silpnos vietos · Egzaminas · Matfizo pratybos</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
-<link rel="stylesheet" href="stilius.css?v=13">
+<link rel="stylesheet" href="stilius.css?v=14">
 <script defer="" src="katex/katex.min.js"></script>
 <script>document.addEventListener("DOMContentLoaded", function () {
  var mathElements = document.getElementsByClassName("math");
@@ -79,25 +79,23 @@
   </div>
 </header>
 <main class="turinys" id="silpnos-vietos">
-<h2 id="kartoti">Laikas pasikartoti <span class="sv-skaicius" id="sv-kartoti-sk">0</span></h2>
-<p class="egz-pastaba">Kai pažymi klausimą „Moku“, jis čia grįžta po 3 dienų, tada po 7 ir po 14 dienų. „Mokėjau“ nukelia jį į kitą intervalą, „Nebemoku“ nuima „Moku“ žymę.</p>
-<div id="sv-kartoti"></div>
-<p class="sv-planas" id="sv-planas"></p>
+<h2 id="kartoti">Šiandien kartoti (K1–K19) <span class="sv-skaicius" id="egzk-siandien-sk">0</span></h2>
+<p class="egz-pastaba">Pagal tuščio lapo testo spalvas: 🔴 grįžta po 2 dienų, 🟡 po 4, 🟢 po 7. Dar neišbandyti klausimai rodomi atskirai, A prioriteto pirmi.</p>
+<div id="egzk-siandien"></div>
 <h2 id="uzdaviniai">Nepavykę uždaviniai <span class="sv-skaicius" id="sv-uzd-sk">0</span></h2>
 <p class="egz-pastaba">Uždaviniai, prie kurių pažymėjai „Nepavyko“ (temose, pratybų ir 1 atsiskaitymo puslapiuose). Kai išspręsi ir pažymėsi „Išspręsta“, uždavinys dings iš sąrašo.</p>
 <div id="sv-uzd"></div>
 <h2 id="pokalbis">Pokalbio klausimai, kurių nežinojau <span class="sv-skaicius" id="sv-pok-sk">0</span></h2>
 <p class="egz-pastaba">Pabandyk atsakyti dar kartą. Paspaudus „✓ Atsakiau“, klausimas iš sąrašo dings.</p>
 <div id="sv-pok"></div>
-<h2 id="nemoku">Teorijos klausimai, dar nepažymėti „Moku“ <span class="sv-skaicius" id="sv-nemoku-sk">0</span></h2>
-<div id="sv-nemoku"></div>
 </main>
 <nav class="puslapiai" aria-label="Kiti puslapiai">
   <a class="puslapis-ankstesnis" href="egzaminas.html"><span>← Atgal</span><strong>Pasiruošimas egzaminui</strong></a>
-  <a class="puslapis-kitas" href="klausimas-01.html"><span>Toliau →</span><strong>1 klausimas</strong></a>
+  <a class="puslapis-kitas" href="k-01.html"><span>Toliau →</span><strong>K1</strong></a>
 </nav>
 <script src="svetaine.js?v=5"></script>
-<script src="egz-duomenys.js?v=1"></script>
-<script src="egz.js?v=2"></script>
+<script src="egz-duomenys.js?v=2"></script>
+<script src="egz.js?v=3"></script>
+<script src="egzk.js?v=2"></script>
 </body>
 </html>

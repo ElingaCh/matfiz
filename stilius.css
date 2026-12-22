@@ -621,3 +621,72 @@ svg.grafikas polygon { stroke: none; }
 
 /* virsutinė juosta: mygtukai nesusispaudžia, kai daug nuorodų */
 .virsus .meniu, .virsus .atgal { flex-shrink: 0; white-space: nowrap; }
+
+/* ---- Oficialus sąrašas K1–K19 ---- */
+.k-pr { display: inline-block; font: 700 .72rem/1.5 var(--ui-sriftas); padding: 0 .5rem; border-radius: 999px; letter-spacing: .03em; text-transform: none; vertical-align: middle; border: 1px solid currentColor; }
+.k-pr-A { color: var(--klaidos); }
+.k-pr-B { color: var(--uzduotis); }
+.k-pr-C { color: var(--pilka); }
+.hero .k-pr { background: var(--pavirsius); }
+.egzk-sarasas { list-style: none; padding: 0; margin: 0; }
+.egzk { display: flex; gap: .7rem; margin: .55rem 0; padding: .6rem .9rem; border: 1px solid var(--linija); border-left: 5px solid var(--linija); border-radius: 10px; background: var(--pavirsius); }
+.egzk-z { border-left-color: #2E7D32; } .egzk-g { border-left-color: #E0A800; } .egzk-r { border-left-color: var(--klaidos); }
+.egzk-kartoti { box-shadow: 0 0 0 2px color-mix(in srgb, var(--uzduotis) 45%, transparent); }
+.egzk-taskas { flex: none; width: .8rem; height: .8rem; margin-top: .45rem; border-radius: 50%; border: 2px solid var(--linija); }
+.egzk-z .egzk-taskas { background: #2E7D32; border-color: #2E7D32; } .egzk-g .egzk-taskas { background: #E0A800; border-color: #E0A800; } .egzk-r .egzk-taskas { background: var(--klaidos); border-color: var(--klaidos); }
+.egzk-turinys { flex: 1; min-width: 0; }
+.egzk-pav { font-weight: 700; color: var(--tekstas); text-decoration: none; }
+.egzk-pav:hover { color: var(--akcentas); }
+.egzk-nr { font: 700 .85rem var(--ui-sriftas); color: var(--akcentas); margin-right: .2rem; }
+.egzk-tekstas { display: block; margin-top: .25rem; font-size: .93rem; color: var(--pilka); }
+.egzk .egz-meta { margin-left: 0; }
+.egzk-suvestine { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .8rem; }
+.k-busena { display: inline-block; font: 600 .85rem var(--ui-sriftas); padding: .2rem .7rem; border-radius: 999px; border: 1px solid var(--linija); background: var(--pavirsius); }
+.k-busena-z { border-color: #2E7D32; } .k-busena-g { border-color: #E0A800; } .k-busena-r { border-color: var(--klaidos); }
+.k-spalva-juosta { margin-top: .8rem; font: .88rem var(--ui-sriftas); color: var(--pilka); }
+.egzk-nauji { margin: .6rem 0; } .egzk-nauji > summary { cursor: pointer; font: 600 .9rem var(--ui-sriftas); color: var(--akcentas); }
+.egzk-testo-mygt { display: inline-block; margin-top: .4rem; text-decoration: none; font-size: .82rem; padding: .3rem .8rem; }
+.egz-kitas-antras { background: transparent; color: var(--akcentas); }
+.egz-nebus a { color: var(--pilka); }
+/* Tuščio lapo testas */
+.k-testas-valdymas { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: .6rem 0; }
+.k-testas-atidengti { font: 600 .9rem var(--ui-sriftas); padding: .45rem 1rem; border-radius: 999px; border: 1px solid var(--uzduotis); background: transparent; color: var(--uzduotis); cursor: pointer; }
+.k-laikmatis { font: 700 1.6rem/1 var(--ui-sriftas); font-variant-numeric: tabular-nums; padding: .3rem .8rem; border-radius: 10px; background: var(--fonas); }
+.k-laikmatis-baigiasi { color: var(--klaidos); }
+.k-laikmatis-baigta { color: var(--klaidos); font-size: 1.1rem; }
+.k-vertinimas { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin-top: .6rem; font: .9rem var(--ui-sriftas); }
+.k-sp { font: 500 .85rem var(--ui-sriftas); padding: .35rem .8rem; border-radius: 999px; border: 1px solid var(--linija); background: transparent; color: var(--tekstas); cursor: pointer; }
+.k-sp-z[aria-pressed="true"] { background: #2E7D32; border-color: #2E7D32; color: #fff; }
+.k-sp-g[aria-pressed="true"] { background: #E0A800; border-color: #E0A800; color: #222; }
+.k-sp-r[aria-pressed="true"] { background: var(--klaidos); border-color: var(--klaidos); color: #fff; }
+.k-testo-rezimas .k-slepiama, .k-testo-rezimas .k-vertinimas, .k-testo-rezimas .k-kitas-kartas, .k-testo-rezimas .puslapiai, .k-testo-rezimas .sonine { visibility: hidden; }
+.k-testo-rezimas .k-slepiama { display: none; }
+/* Skeletas */
+.k-skeletas .skel-dalis { margin: 1rem 0; padding-top: .7rem; border-top: 1px dashed var(--linija); }
+.k-skeletas .skel-dalis:first-of-type { border-top: 0; padding-top: 0; }
+.skel-antraste { font: 700 .95rem var(--ui-sriftas); color: var(--teorija); margin-bottom: .3rem; }
+.remelis { border: 2px solid var(--teorija); border-radius: 10px; padding: .3rem 1rem; margin: .6rem 0; overflow-x: auto; }
+.k-is-seno { margin-top: 2rem; font-size: 1.05rem; color: var(--pilka); }
+.senas-juosta { margin-top: 0; }
+.bil-klausimai { padding-left: 1.4rem; } .bil-klausimai li { margin: .5rem 0; }
+.k-testo-deze, .egz-bilietas { --c: var(--uzduotis); }
+.k-testas-valdymas [hidden], .k-testas-valdymas[hidden] { display: none !important; }
+.sv-sarasas a.egzk-testo-mygt, .sv-sarasas a.egzk-testo-mygt:visited { color: #fff; }
+/* Formulių kortelės */
+.egz-filtras-nuoroda { font: 500 .9rem var(--ui-sriftas); padding: .4rem .9rem; border-radius: 999px; border: 1px solid var(--linija); background: var(--pavirsius); color: var(--akcentas); text-decoration: none; }
+.kor-grupes { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font: .9rem var(--ui-sriftas); margin: 1rem 0 .3rem; }
+.kor-grupes label { display: inline-flex; gap: .35rem; align-items: center; cursor: pointer; }
+.kor-grupes .egz-meta { display: inline; margin: 0; }
+.kor-kortele { min-height: 13rem; margin: 1rem 0; padding: 1.2rem 1.5rem; border: 1px solid var(--linija); border-left: 5px solid var(--teorija); border-radius: var(--spindulys); background: var(--pavirsius); box-shadow: var(--seselis); cursor: pointer; overflow-x: auto; }
+.kor-grupe { font: 600 .75rem var(--ui-sriftas); text-transform: uppercase; letter-spacing: .08em; color: var(--pilka); margin-bottom: .8rem; }
+.kor-priekis { font-size: 1.25rem; font-weight: 600; text-align: center; padding: 1rem 0; }
+.kor-nugara { border-top: 1px dashed var(--linija); padding-top: .8rem; text-align: center; font-size: 1.1rem; }
+.kor-valdymas { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.kor-valdymas [hidden] { display: none !important; }
+.kor-sarasas { margin: .5rem 0; border: 1px solid var(--linija); border-radius: 10px; background: var(--pavirsius); padding: .5rem .9rem; }
+.kor-sarasas > summary { cursor: pointer; font: 600 .95rem var(--ui-sriftas); }
+.kor-sarasas .egz-meta { display: inline; margin-left: .3rem; }
+.kor-eilute { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: .8rem; padding: .5rem 0; border-top: 1px solid var(--linija); border-left: 3px solid transparent; padding-left: .5rem; overflow-x: auto; }
+.kor-eilute p { margin: 0; }
+.kor-moku { border-left-color: #2E7D32; } .kor-nemoku { border-left-color: var(--klaidos); }
+@media (max-width: 640px) { .kor-eilute { grid-template-columns: 1fr; gap: .2rem; } }

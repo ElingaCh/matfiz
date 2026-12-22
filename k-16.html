@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K16. Šturmas–Liuvilis, membrana, Helmholcas · Egzaminas · Matfizo pratybos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="stilius.css?v=14">
+<script defer="" src="katex/katex.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+</script>
+<link rel="stylesheet" href="katex/katex.min.css" />
+</head>
+<body class="priedo-puslapis su-sonine pasiruosimas egzamino-puslapis">
+<aside class="sonine" id="sonine" aria-label="Temos">
+<div class="sonine-virsus"><a class="sonine-namai" href="index.html">Matfizo pratybos</a><button class="sonine-uzdaryti" type="button" aria-label="Uždaryti">×</button></div>
+<a class="sonine-atmintine" href="pratybos.html">✎ Visi pratybų uždaviniai</a>
+<a class="sonine-atmintine" href="atmintine.html">∑ Formulių atmintinė</a>
+<a class="sonine-atmintine sonine-svarbu aktyvi" href="egzaminas.html">🎓 Pasiruošimas egzaminui</a>
+<a class="sonine-atmintine" href="silpnos-vietos.html">⚑ Silpnos vietos</a>
+<a class="sonine-atmintine sonine-svarbu" href="pasiruosimas-1.html">🎯 Pasiruošimas 1 atsiskaitymui</a>
+<a class="sonine-atmintine" href="kotletas.html">🍽 Kotleto receptas</a>
+<div class="sonine-dalis">I dalis · Koordinatės ir paprastosios diferencialinės lygtys</div><ol class="sonine-temos">
+<li><a href="tema-01.html" data-tema="1" data-uzduociu="13"><span class="st-nr">1</span><span class="st-pav">Kreivinės koordinatės ir vektorinės operacijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-02.html" data-tema="2" data-uzduociu="12"><span class="st-nr">2</span><span class="st-pav">Pirmos eilės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-03.html" data-tema="3" data-uzduociu="12"><span class="st-nr">3</span><span class="st-pav">Antros ir aukštesnės eilės tiesinės diferencialinės lygtys</span><span class="st-prog"></span></a></li>
+<li><a href="tema-04.html" data-tema="4" data-uzduociu="12"><span class="st-nr">4</span><span class="st-pav">Kraštinis uždavinys ir Gryno funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-05.html" data-tema="5" data-uzduociu="12"><span class="st-nr">5</span><span class="st-pav">Paprastųjų diferencialinių lygčių sistemos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">II dalis · Kompleksinė analizė, sumos ir asimptotika</div><ol class="sonine-temos">
+<li><a href="tema-06.html" data-tema="6" data-uzduociu="13"><span class="st-nr">6</span><span class="st-pav">Analizinės funkcijos ir Gama funkcija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-07.html" data-tema="7" data-uzduociu="12"><span class="st-nr">7</span><span class="st-pav">Integravimas kompleksinėje plokštumoje ir Lorano eilutė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-08.html" data-tema="8" data-uzduociu="19"><span class="st-nr">8</span><span class="st-pav">Reziduumai ir jų taikymas integralams</span><span class="st-prog"></span></a></li>
+<li><a href="tema-09.html" data-tema="9" data-uzduociu="14"><span class="st-nr">9</span><span class="st-pav">Begalinės sumos, Hevisaido ir Dirako funkcijos</span><span class="st-prog"></span></a></li>
+<li><a href="tema-10.html" data-tema="10" data-uzduociu="12"><span class="st-nr">10</span><span class="st-pav">Integralo asimptotika: balno metodas ir Stirlingo formulė</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">III dalis · Integralinės transformacijos</div><ol class="sonine-temos">
+<li><a href="tema-11.html" data-tema="11" data-uzduociu="12"><span class="st-nr">11</span><span class="st-pav">Furjė transformacija ir sąsūka</span><span class="st-prog"></span></a></li>
+<li><a href="tema-12.html" data-tema="12" data-uzduociu="27"><span class="st-nr">12</span><span class="st-pav">Laplaso transformacija</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">IV dalis · Dalinių išvestinių lygtys</div><ol class="sonine-temos">
+<li><a href="tema-13.html" data-tema="13" data-uzduociu="12"><span class="st-nr">13</span><span class="st-pav">Fizikinių vyksmų lygtys: styga ir difuzija</span><span class="st-prog"></span></a></li>
+<li><a href="tema-14.html" data-tema="14" data-uzduociu="17"><span class="st-nr">14</span><span class="st-pav">Dalinių išvestinių lygčių klasifikacija ir D&#x27;Alambero formulė</span><span class="st-prog"></span></a></li>
+<li><a href="tema-15.html" data-tema="15" data-uzduociu="12"><span class="st-nr">15</span><span class="st-pav">Kintamųjų atskyrimo (Furjė) metodas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-16.html" data-tema="16" data-uzduociu="11"><span class="st-nr">16</span><span class="st-pav">Šturmo–Liuvilio uždavinys ir tikrinės funkcijos</span><span class="st-prog"></span></a></li>
+</ol>
+<div class="sonine-dalis">V dalis · Variacinis skaičiavimas</div><ol class="sonine-temos">
+<li><a href="tema-17.html" data-tema="17" data-uzduociu="18"><span class="st-nr">17</span><span class="st-pav">Funkcionalas, variacija ir Eulerio lygtis</span><span class="st-prog"></span></a></li>
+<li><a href="tema-18.html" data-tema="18" data-uzduociu="14"><span class="st-nr">18</span><span class="st-pav">Sąlyginis ekstremumas ir stygos variacinis principas</span><span class="st-prog"></span></a></li>
+<li><a href="tema-19.html" data-tema="19" data-uzduociu="12"><span class="st-nr">19</span><span class="st-pav">Judamieji rėžiai ir ekstremalės su lūžio taškais</span><span class="st-prog"></span></a></li>
+</ol>
+</aside>
+<div class="sonine-uzdanga" hidden></div>
+
+<header class="virsus">
+  <div class="virsus-vidus">
+    <button class="meniu" type="button" aria-controls="sonine" aria-expanded="false">☰ Temos</button>
+    <a class="atgal" href="egzaminas.html">← K1–K19</a>
+    <span class="temos-progresas" id="pok-progresas" aria-live="polite"></span>
+  </div>
+</header>
+<header class="hero">
+  <div class="hero-vidus">
+    <p class="antzenklis">K16 iš 19 · <span class="k-pr k-pr-B">B · apibrėžimai, formulė, idėja, pavyzdys</span></p>
+    <h1>Šturmas–Liuvilis, membrana, Helmholcas</h1>
+    <p class="hero-info">Šturmo ir Liuvilio, arba tikrinių verčių ir tikrinių funkcijų,
+uždavinys. Funkcijų ortogonalumas ir normavimas. Membranos svyravimų
+lygties tikrinės funkcijos. Helmholco diferencialinė lygtis. Mazgų
+linija.</p>
+    <div class="k-spalva-juosta" id="k-spalva-juosta"></div>
+  </div>
+</header>
+<main class="turinys egz-klausimo-puslapis k-puslapis" data-k="K16" data-kn="16">
+<div class="deze k-testo-deze k-testas" id="testas"><div class="deze-antraste">Tuščio lapo testas</div>
+<p class="k-testas-info">Užverk viską, paimk lapą ir per 10 min parašyk šio klausimo skeletą iš atminties. Tada atidenk ir įvertink save spalva.</p>
+<div class="k-testas-valdymas"><button type="button" class="egz-kitas" id="k-testas-pradeti">▶ Pradėti testą (10 min)</button>
+<span class="k-laikmatis" id="k-laikmatis" hidden>10:00</span>
+<button type="button" class="k-testas-atidengti" id="k-testas-atidengti" hidden>Atidengti skeletą</button></div>
+<div class="k-vertinimas" id="k-vertinimas"><span>Kaip sekėsi?</span>
+<button type="button" data-s="z" class="k-sp k-sp-z">🟢 Žalia: viską parašiau</button>
+<button type="button" data-s="g" class="k-sp k-sp-g">🟡 Geltona: dalį pamiršau</button>
+<button type="button" data-s="r" class="k-sp k-sp-r">🔴 Raudona: nemoku</button></div>
+<p class="egz-meta k-kitas-kartas" id="k-kitas-kartas"></p>
+</div>
+<div class="k-slepiama">
+<h2 id="skeletas">Skeletas</h2>
+<p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
+<div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys</div>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<p><strong>Šturmo ir Liuvilio uždavinys</strong> (<span
+class="math inline">p&gt;0</span>, <span
+class="math inline">r&gt;0</span>, <span
+class="math inline">q\ge0</span>), su homogeninėmis kraštinėmis
+sąlygomis:</p>
+<p><span
+class="math display">\big(p(x)\,y&#39;\big)&#39;-q(x)\,y+\lambda\,r(x)\,y=0,\qquad
+a&lt;x&lt;b</span></p>
+<p>Reikia rasti <span class="math inline">\lambda</span>
+(<strong>tikrines vertes</strong>), su kuriomis yra nenulinis sprendinys
+<span class="math inline">y</span> (<strong>tikrinė
+funkcija</strong>).</p>
+<ul>
+<li><strong>Ortogonalumas su svoriu</strong> <span
+class="math inline">r</span>: <span
+class="math inline">\int_a^by_ny_m\,r\,dx=0</span>, kai <span
+class="math inline">n\ne m</span>.</li>
+<li><strong>Normavimas</strong>: <span
+class="math inline">\|y_n\|^2=\int_a^by_n^2r\,dx</span>, <span
+class="math inline">\hat y_n=y_n/\|y_n\|</span>.</li>
+<li><strong>Mazgų linija</strong>: membranos taškai, kurie svyruojant
+nejuda (<span class="math inline">\varphi(x,y)=0</span> srities
+viduje).</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinės formulės</div>
+<div class="remelis">
+<p>Membrana <span
+class="math inline">\nabla^2\psi-\frac1{c^2}\psi_{tt}=0</span>, <span
+class="math inline">\psi|_C=0</span>, <span
+class="math inline">\psi=e^{i\omega t}\varphi(x,y)</span> ⇒ Helmholco
+lygtis: <span class="math display">\nabla^2\varphi+k^2\varphi=0,\qquad
+k=\frac\omega c</span></p>
+<p>Stačiakampė membrana <span class="math inline">a\times b</span>:
+<span class="math display">\varphi_{nm}=\sin\frac{n\pi
+x}a\,\sin\frac{m\pi y}b,\qquad
+k_{nm}^2=\Big(\frac{n\pi}a\Big)^2+\Big(\frac{m\pi}b\Big)^2</span></p>
+</div>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li>Ortogonalumas: lygtį <span class="math inline">y_n</span> dauginam
+iš <span class="math inline">y_m</span>, lygtį <span
+class="math inline">y_m</span> iš <span class="math inline">y_n</span>,
+atimam ir integruojam. Kraštinis narys <span
+class="math inline">\big[p(y_my_n&#39;-y_ny_m&#39;)\big]_a^b=0</span>,
+todėl <span class="math inline">(\lambda_n-\lambda_m)\int
+ry_ny_m\,dx=0</span>.</li>
+<li>Membrana: įstatę <span class="math inline">e^{i\omega t}</span>,
+laiką atskiriam ir gaunam Helmholco lygtį.</li>
+<li><span class="math inline">\varphi=X(x)Y(y)</span> ⇒ <span
+class="math inline">-\dfrac{X&#39;&#39;}X-\dfrac{Y&#39;&#39;}Y=k^2</span>,
+todėl <span class="math inline">X&#39;&#39;=-k_x^2X</span>, <span
+class="math inline">Y&#39;&#39;=-k_y^2Y</span>, <span
+class="math inline">k_x^2+k_y^2=k^2</span> (du Šturmo ir Liuvilio
+uždaviniai).</li>
+<li>Kraštinės sąlygos <span class="math inline">X(0)=X(a)=0</span>,
+<span class="math inline">Y(0)=Y(b)=0</span> ⇒ <span
+class="math inline">k_x=\frac{n\pi}a</span>, <span
+class="math inline">k_y=\frac{m\pi}b</span>.</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Fizikinė prasmė ir pavyzdys</div>
+<ul>
+<li>Dažniai <span class="math inline">\omega_{nm}=c\,k_{nm}</span>
+diskretūs, bet nėra pagrindinio dažnio kartotiniai (skirtingai nei
+styga), todėl būgnas skamba „nemuzikaliai“.</li>
+<li><span class="math inline">(1,1)</span> moda: visi taškai svyruoja ta
+pačia faze, mazgų linijų viduje nėra.</li>
+<li><span class="math inline">(2,1)</span> moda: mazgų linija <span
+class="math inline">x=\frac a2</span>, abiejose pusėse priešingos fazės.
+<span class="math inline">(2,2)</span>: dvi linijos <span
+class="math inline">x=\frac a2</span> ir <span
+class="math inline">y=\frac b2</span>, keturios sritys.</li>
+<li>Kvadratinėje membranoje (<span class="math inline">a=b</span>) modos
+<span class="math inline">(1,2)</span> ir <span
+class="math inline">(2,1)</span> turi tą patį dažnį (išsigimimas).</li>
+</ul>
+</div>
+</div>
+<h2 id="pilnas">Pilnas atsakymas</h2>
+<details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>
+<h3 class="k-is-seno">Iš seno 23 klausimo: Šturmo–Liuvilio uždavinys</h3><div class="deze teorija"><div class="deze-antraste">Trumpai</div>
+<p><strong>Šturmo ir Liuvilio uždavinys:</strong> <span
+class="math display">\big(p(z)y&#39;\big)&#39;-q(z)y+\lambda\,r(z)\,y=0,\qquad
+a&lt;z&lt;b,</span> su homogeninėmis kraštinėmis sąlygomis (<span
+class="math inline">\alpha_1y(a)+\beta_1y&#39;(a)=0</span>, <span
+class="math inline">\alpha_2y(b)+\beta_2y&#39;(b)=0</span>), kai <span
+class="math inline">p&gt;0</span>, <span
+class="math inline">r&gt;0</span>, <span
+class="math inline">q\ge0</span> duotos. Reikia rasti <span
+class="math inline">\lambda</span> (<strong>tikrines reikšmes</strong>),
+su kuriomis yra nenulinis sprendinys (<strong>tikrinė
+funkcija</strong>).</p>
+<p><strong>Savybės:</strong></p>
+<ol type="1">
+<li>Tikrinių reikšmių begalybė, jos realios: <span
+class="math inline">\lambda_1&lt;\lambda_2&lt;\dots\to\infty</span>;
+kiekvienai viena tikrinė funkcija (iki daugiklio); <span
+class="math inline">y_n</span> turi <span class="math inline">n-1</span>
+nulį intervale.</li>
+<li><strong>Ortogonalumas su svoriu</strong> <span
+class="math inline">r</span>: <span
+class="math inline">\displaystyle\int_a^by_n\,y_m\,r\,dz=0</span>, kai
+<span class="math inline">n\ne m</span>.</li>
+<li><strong>Normavimas:</strong> <span
+class="math inline">\|y_n\|^2=\int_a^by_n^2r\,dz</span>; normuotos <span
+class="math inline">\hat y_n=y_n/\|y_n\|</span>.</li>
+<li><strong>Pilnumas:</strong> bet kuri tinkama <span
+class="math inline">f=\sum c_ny_n</span>, <span
+class="math inline">c_n=\dfrac{\int fy_nr\,dz}{\|y_n\|^2}</span>.</li>
+<li>Kai <span class="math inline">q\ge0</span> ir sąlygos „tinkamos“
+(pvz., Dirichlė), <span class="math inline">\lambda_n\ge0</span>.</li>
+</ol>
+<p><strong>Pavyzdys:</strong> <span
+class="math inline">y&#39;&#39;+\lambda y=0</span>, <span
+class="math inline">y(0)=y(l)=0</span>: <span
+class="math inline">\lambda_n=(\frac{\pi n}l)^2</span>, <span
+class="math inline">y_n=\sin\frac{\pi nx}l</span>, <span
+class="math inline">\|y_n\|^2=\frac l2</span>.</p>
+<p><strong>Membrana ir Helmholco lygtis:</strong> <span
+class="math inline">u_{tt}=a^2\Delta u</span>, <span
+class="math inline">u=v(x,y)e^{i\omega t}</span> ⇒ <strong>Helmholco
+lygtis</strong> <span class="math inline">\Delta v+k^2v=0</span>, <span
+class="math inline">k=\omega/a</span>, <span
+class="math inline">v|_\Gamma=0</span>. Stačiakampei membranai <span
+class="math inline">v_{nm}=\sin\frac{\pi nx}{l_1}\sin\frac{\pi
+my}{l_2}</span>, <span
+class="math inline">k^2_{nm}=\pi^2\big(\frac{n^2}{l_1^2}+\frac{m^2}{l_2^2}\big)</span>;
+apskritai membranai <span
+class="math inline">v=J_n(kr)\begin{smallmatrix}\cos\\
+\sin\end{smallmatrix}n\varphi</span>, o <span
+class="math inline">kR</span> yra Beselio funkcijos nuliai.</p>
+</div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">1. Ortogonalumo įrodymas</div>
+<p>Dvi tikrinės funkcijos: <span
+class="math inline">(py_n&#39;)&#39;-qy_n=-\lambda_nry_n</span> ir <span
+class="math inline">(py_m&#39;)&#39;-qy_m=-\lambda_mry_m</span>. Pirmą
+dauginame iš <span class="math inline">y_m</span>, antrą iš <span
+class="math inline">y_n</span>, atimame ir integruojame: <span
+class="math display">\int_a^b\big[y_m(py_n&#39;)&#39;-y_n(py_m&#39;)&#39;\big]dz=(\lambda_m-\lambda_n)\int_a^by_ny_mr\,dz
+.</span> Kairė lygi <span
+class="math inline">\big[p(y_my_n&#39;-y_ny_m&#39;)\big]_a^b</span>, o
+tai lygu nuliui dėl kraštinių sąlygų.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Ties <span class="math inline">z=a</span> abi funkcijos tenkina tą
+pačią sąlygą <span class="math inline">\alpha_1y+\beta_1y&#39;=0</span>,
+todėl vektoriai <span class="math inline">(y_n,y_n&#39;)</span> ir <span
+class="math inline">(y_m,y_m&#39;)</span> proporcingi, o jų
+„Vronskianas“ lygus nuliui.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">2. Tikrinės reikšmės realios</div>
+<p>Jei <span class="math inline">\lambda</span> kompleksinė su funkcija
+<span class="math inline">y</span>, tai <span
+class="math inline">\bar\lambda</span> su <span class="math inline">\bar
+y</span>. Pagal tą pačią lygybę su <span class="math inline">m\to\bar
+y</span>: <span
+class="math inline">(\bar\lambda-\lambda)\int|y|^2r\,dz=0</span>, o
+integralas teigiamas, todėl <span
+class="math inline">\lambda=\bar\lambda</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">3. Teigiamumas</div>
+<p>Padauginę lygtį iš <span class="math inline">y</span> ir suintegravę
+dalimis: <span class="math inline">\lambda\int
+ry^2=\int(py&#39;^2+qy^2)dz-\big[pyy&#39;\big]_a^b</span>. Dirichlė
+sąlygoms ribinis narys lygus nuliui, todėl <span
+class="math inline">\lambda&gt;0</span> (kai <span
+class="math inline">p&gt;0</span>, <span
+class="math inline">q\ge0</span>).</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">4. Kodėl tai svarbu kintamųjų atskyrimui</div>
+<p>Atskyrus kintamuosius erdvinė dalis visada yra Šturmo ir Liuvilio
+uždavinys. Ortogonalumas leidžia rasti eilutės koeficientus iš pradinių
+sąlygų, o pilnumas garantuoja, kad bet kokią pradinę sąlygą galima
+išskleisti.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">5. Helmholco lygtis membranai</div>
+<p><span class="math inline">u=v(x,y)T(t)</span>: <span
+class="math inline">\frac{T&#39;&#39;}{a^2T}=\frac{\Delta
+v}{v}=-k^2</span> ⇒ <span class="math inline">\Delta v+k^2v=0</span>,
+<span class="math inline">T=\cos(akt),\sin(akt)</span>. Stačiakampyje
+dar kartą atskyrus <span class="math inline">v=X(x)Y(y)</span> gaunami
+du Šturmo ir Liuvilio uždaviniai: <span
+class="math inline">k^2=\lambda_n+\mu_m</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">6. Apskrita membrana</div>
+<p>Polinėse koordinatėse <span
+class="math inline">v=R(r)\Phi(\varphi)</span>: <span
+class="math inline">\Phi=\cos n\varphi,\sin n\varphi</span>, o <span
+class="math inline">r^2R&#39;&#39;+rR&#39;+(k^2r^2-n^2)R=0</span> yra
+Beselio lygtis, <span class="math inline">R=J_n(kr)</span> (aprėžta
+centre). Sąlyga <span class="math inline">v(R)=0</span>: <span
+class="math inline">J_n(kR)=0</span>, todėl <span
+class="math inline">k_{nm}=\frac{\mu_{nm}}{R}</span>, kur <span
+class="math inline">\mu_{nm}</span> yra <span
+class="math inline">m</span>-tasis <span class="math inline">J_n</span>
+nulis.</p></div>
+<h3 class="k-is-seno">Papildoma medžiaga (naujame sąraše)</h3>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">Membranos svyravimų lygtis ir Helmholco lygtis</div>
+<p>Stačiakampis rėmelis <span class="math inline">0\le x\le a</span>,
+<span class="math inline">0\le y\le b</span>, nuokrypis <span
+class="math inline">\psi(x,y,t)</span> tenkina bangos lygtį ir kraštinę
+sąlygą:</p>
+<p><span
+class="math display">\nabla^2\psi-\frac1{c^2}\frac{\partial^2\psi}{\partial
+t^2}=0,\qquad \psi\big|_C=0</span></p>
+<p>Ieškom vienos modos, kurioje visi taškai svyruoja tuo pačiu dažniu:
+<span class="math inline">\psi=e^{i\omega t}\varphi(x,y)</span>. Įstatę
+ir suprastinę <span class="math inline">e^{i\omega t}</span>:</p>
+<p><span class="math display">-\frac{\partial^2\varphi}{\partial
+x^2}-\frac{\partial^2\varphi}{\partial y^2}=k^2\varphi,\qquad
+k=\frac\omega c</span></p>
+<p>Tai <strong>amplitudinė (Helmholco) lygtis</strong>.</p>
+<div class="kodel"><span class="kodel-zyme">Kodėl?</span>
+<p>Bendras judėjimas yra modų suma <span class="math inline">\sum
+A_ne^{i\omega_nt}\varphi_n</span>. Kiekviena moda atskirai turi tenkinti
+Helmholco lygtį su savo <span class="math inline">k_n</span>, todėl
+pakanka išspręsti uždavinį vienai modai.</p>
+</div></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">Kintamųjų atskyrimas</div>
+<p><span class="math inline">\varphi=X(x)Y(y)</span>, dalinam iš <span
+class="math inline">XY</span>: <span
+class="math inline">-\dfrac{X&#39;&#39;}X-\dfrac{Y&#39;&#39;}Y=k^2</span>.
+Pirmas narys priklauso tik nuo <span class="math inline">x</span>,
+antras tik nuo <span class="math inline">y</span>, todėl abu pastovūs:
+<span class="math inline">-X&#39;&#39;=k_x^2X</span>, <span
+class="math inline">-Y&#39;&#39;=k_y^2Y</span>, <span
+class="math inline">k_x^2+k_y^2=k^2</span>.</p>
+<p>Sprendiniai: <span class="math inline">X=A\sin k_xx+B\cos
+k_xx</span>. Iš <span class="math inline">X(0)=0</span> gaunam <span
+class="math inline">B=0</span>, iš <span
+class="math inline">X(a)=0</span> ir <span
+class="math inline">A\ne0</span> gaunam <span class="math inline">\sin
+k_xa=0</span>, t. y. <span class="math inline">k_x=\frac{n\pi}a</span>.
+Analogiškai <span class="math inline">k_y=\frac{m\pi}b</span>.</p></div>
+<div class="zingsnis rodomas"><div class="zingsnis-nr">Modos ir mazgų linijos</div>
+<p><span class="math display">\varphi_{nm}=A\sin\frac{n\pi
+x}a\sin\frac{m\pi y}b,\qquad
+\omega_{nm}=c\pi\sqrt{\frac{n^2}{a^2}+\frac{m^2}{b^2}}</span></p>
+<p>Mazgų linijos yra tiesės <span
+class="math inline">x=\frac{ja}n</span> (<span
+class="math inline">j=1,\ldots,n-1</span>) ir <span
+class="math inline">y=\frac{jb}m</span> (<span
+class="math inline">j=1,\ldots,m-1</span>). Gretimos sritys svyruoja
+priešingomis fazėmis. Modos su <span class="math inline">n=0</span> arba
+<span class="math inline">m=0</span> lygios nuliui, todėl pirma moda yra
+<span class="math inline">(1,1)</span>.</p></div>
+</details>
+<div class="deze klaidos"><div class="deze-antraste">Kada negalioja ir dažnos klaidos</div><ul>
+<li>Ortogonalumas yra <strong>su svoriu</strong> <span
+class="math inline">r(z)</span>; pamiršus svorį koeficientai išeina
+neteisingi (pvz., Beselio funkcijoms svoris <span
+class="math inline">r</span>).</li>
+<li>Normos kvadratas <span class="math inline">\int y_n^2r</span>, o ne
+<span class="math inline">\int y_n^2</span>.</li>
+<li>Tikrinės reikšmės ženklas priklauso nuo konvencijos (<span
+class="math inline">+\lambda ry</span> ar <span
+class="math inline">-\lambda ry</span>).</li>
+<li>Noimano sąlygoms <span class="math inline">\lambda_0=0</span> su
+pastovia tikrine funkcija, kurią lengva praleisti.</li>
+</ul></div>
+<h2 id="pokalbis">Pokalbio treniruoklis</h2>
+<p class="egz-pastaba">Tokių klausimų dėstytojas gali paklausti po rašto darbo. Atsakyk garsiai, tada atidenk ir pažymėk. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnas vietas</a>.</p>
+<div class="pok-k" data-pk="23.1"><p class="pok-q"><span class="pok-nr">23.1</span> Įrodyk, kad tikrinės funkcijos ortogonalios.</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Dvi lygtis padauginti kryžmai iš kitos funkcijos, atimti, integruoti
+dalimis. Kairė virsta <span
+class="math inline">[p(y_my_n&#39;-y_ny_m&#39;)]_a^b=0</span> dėl
+kraštinių sąlygų, todėl <span
+class="math inline">(\lambda_m-\lambda_n)\int y_ny_mr=0</span>.</p></div></div>
+<div class="pok-k" data-pk="23.2"><p class="pok-q"><span class="pok-nr">23.2</span> Kodėl tikrinės reikšmės realios?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Operatorius <span class="math inline">L=-(py&#39;)&#39;+qy</span> yra
+saviadjunguotas su tomis kraštinėmis sąlygomis. Kaip simetrinė matrica,
+jis turi realias tikrines reikšmes: <span
+class="math inline">(\bar\lambda-\lambda)\int|y|^2r=0</span>.</p></div></div>
+<div class="pok-k" data-pk="23.3"><p class="pok-q"><span class="pok-nr">23.3</span> Kas yra svorio funkcija <span class="math inline">r(z)</span> ir iš
+kur ji atsiranda?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Tai koeficientas prie <span class="math inline">\lambda y</span>. Jis
+atsiranda iš koordinačių (pvz., polinėse koordinatėse <span
+class="math inline">r</span>, sferinėse <span
+class="math inline">\sin\theta</span>) arba iš fizikinio tankio.
+Ortogonalumas ir normos skaičiuojami su šiuo svoriu.</p></div></div>
+<div class="pok-k" data-pk="23.4"><p class="pok-q"><span class="pok-nr">23.4</span> Kodėl <span class="math inline">n</span>-toji tikrinė funkcija turi
+<span class="math inline">n-1</span> nulį?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p>Tai Šturmo osciliacijos teorema: didėjant <span
+class="math inline">\lambda</span>, sprendinys osciliuoja greičiau.
+Kiekviena nauja tikrinė reikšmė prideda vieną nulį (pavyzdys: <span
+class="math inline">\sin\frac{\pi nx}{l}</span> turi <span
+class="math inline">n-1</span> nulį viduje).</p></div></div>
+<div class="pok-k" data-pk="23.5"><p class="pok-q"><span class="pok-nr">23.5</span> Kas yra Helmholco lygtis ir iš kur ji atsiranda?</p>
+<div class="pok-valdymas"><button type="button" class="pok-rodyti">Rodyti atsakymą</button>
+<button type="button" class="pok-ats" data-v="a">✓ Atsakiau</button><button type="button" class="pok-nez" data-v="n">✗ Nežinojau</button></div>
+<div class="pok-a" hidden><p><span class="math inline">\Delta v+k^2v=0</span>. Ji gaunama iš
+bangavimo lygties, ieškant harmoninių svyravimų <span
+class="math inline">u=v\,e^{i\omega t}</span>, <span
+class="math inline">k=\omega/a</span>. Membranos tikriniai dažniai yra
+tie <span class="math inline">k</span>, su kuriais yra nenulinis
+sprendinys, nulinis ant krašto.</p></div></div>
+<p class="egz-susieta"><strong>Sąsiuvinyje:</strong> <a href="tema-16.html">16. Šturmas–Liuvilis</a> · <strong>senas sąrašas:</strong> <a href="klausimas-23.html">23</a></p>
+</div>
+</main>
+<nav class="puslapiai" aria-label="Kiti klausimai">
+  <a class="puslapis-ankstesnis" href="k-15.html"><span>← K15</span><strong>Kintamųjų atskyrimas: baigtinė styga</strong></a>
+  <a class="puslapis-kitas" href="k-17.html"><span>K17 →</span><strong>Nejudami rėžiai: variacija, Eulerio lygtis</strong></a>
+</nav>
+<script src="svetaine.js?v=5"></script>
+<script src="egz-duomenys.js?v=2"></script>
+<script src="egz.js?v=3"></script>
+<script src="egzk.js?v=2"></script>
+</body>
+</html>

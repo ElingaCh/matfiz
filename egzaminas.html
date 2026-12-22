@@ -6,7 +6,7 @@
 <title>Pasiruošimas egzaminui · Matfizo pratybos</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
-<link rel="stylesheet" href="stilius.css?v=13">
+<link rel="stylesheet" href="stilius.css?v=14">
 <script defer="" src="katex/katex.min.js"></script>
 <script>document.addEventListener("DOMContentLoaded", function () {
  var mathElements = document.getElementsByClassName("math");
@@ -74,117 +74,211 @@
 </header>
 <header class="hero">
   <div class="hero-vidus">
-    <p class="antzenklis">Egzaminas · visas kursas</p>
+    <p class="antzenklis">Egzaminas · 2027 m. sausio 18 d. <span id="egz-liko"></span></p>
     <h1>Pasiruošimas egzaminui</h1>
-    <p class="hero-info">Raštu ir pokalbis · 2 teorijos klausimai + 1 uždavinys · 100 % pažymio</p>
-    <div class="juosta"><div class="juosta-uzpildas" id="egz-juosta"></div></div>
+    <p class="hero-info">Raštu: 2 teoriniai klausimai + 1 uždavinys, po to pokalbis su dėstytoju</p>
+    <div class="egzk-suvestine" id="egzk-suvestine"></div>
   </div>
 </header>
 <main class="turinys">
-<div class="deze teorija"><div class="deze-antraste">Kaip atrodo egzaminas</div>
+<div class="deze teorija"><div class="deze-antraste">Kaip atrodo egzaminas (oficialu, 2026-12-22)</div>
 <ul>
-<li><strong>Turinys:</strong> klausimai ir užduotys iš viso kurso.</li>
-<li><strong>Forma:</strong> raštu, po to pokalbis su dėstytoju.</li>
-<li><strong>Užduotis iš trijų dalių:</strong> atsakymai į <strong>2 teorijos klausimus</strong> ir <strong>vieno uždavinio</strong> sprendimas.</li>
-<li><strong>Vertinama:</strong> tikslumas, išsamumas, nuoseklumas ir padarytos klaidos. Rezultatas dauginamas iš svorio.</li>
-<li><strong>Svoris:</strong> egzaminas sudaro 100 % pažymio, o kontrolinis (1 atsiskaitymas) prideda papildomų taškų.</li>
+<li><strong>Raštu:</strong> 2 teoriniai klausimai iš sąrašo K1–K19 ir 1 uždavinys, 2 val. (jei reikia, galima gauti daugiau laiko). Lapo ar konspektų nebus, viską reikia atgaminti iš atminties.</li>
+<li><strong>Pokalbis:</strong> po pridavimo. Jei sekėsi silpnai, dėstytojas gali užduoti papildomą klausimą.</li>
+<li><strong>Ko reikia:</strong> sudėtingų įrodymų ne, bet lengvesnių ir su fizika susijusių klausimų esminių idėjų, skaičiavimų ir dalies lengvesnių išvedimų. Teoremų ir ilgų įrodinėjimų mokytis nereikia.</li>
+<li><strong>Dėstytojas pabrėžė:</strong> stygos lygtį (K12, K14, K15), reziduumus (K5) ir Laplaso transformaciją (K9–K11).</li>
 </ul>
-<p class="egz-preliminaru">Informacija preliminari. 18–28 klausimų atsakymai parašyti pagal paskaitų santrauką ir bus patikslinti po kiekvienos paskaitos.</p>
+</div>
+<div class="deze pavyzdys"><div class="deze-antraste">Kaip mokytis</div>
+<ol>
+<li><strong>Vienas lapas vienam klausimui.</strong> Kiekvienas K turi skeletą: ① apibrėžimai → ② formulė → ③ išvedimo idėja → ④ prasmė ar pavyzdys → ⑤ tipinis uždavinys (A). Pagal jį rašyk atsakymą ranka.</li>
+<li><strong>Tuščio lapo testas.</strong> 10 min rašai skeletą iš atminties, tada atidengi ir pasižymi 🟢 / 🟡 / 🔴. Raudoni grįžta po 2 dienų, geltoni po 4, žali po 7.</li>
+<li><strong>Bilieto simuliacija.</strong> 2 K + 1 uždavinys su 2 val. laikmačiu, po to pokalbis apie tuos pačius K.</li>
+<li><strong><a href="korteles.html">🃏 Formulių kortelės</a></strong> trumpiems faktams: Laplaso ir Furjė vaizdai, reziduumai, Koši formulės, styga, d'Alambero, difuzija, Eulerio lygtis, Lagranžas ir Hamiltonas.</li>
+</ol>
+<p class="egz-pastaba">Prioritetai: <span class="k-pr k-pr-A">A</span> išmokti iki galo ir spręsti uždavinius (uždavinys greičiausiai bus iš jų); <span class="k-pr k-pr-B">B</span> apibrėžimai, formulė, idėja ir vienas pavyzdys; <span class="k-pr k-pr-C">C</span> tik peržvelgti, jei lieka laiko.</p>
 </div>
 
-<h2 id="klausimai">Teorijos klausimai (28)</h2>
-<p>Sąrašas sudarytas pagal G. Glemžos paskaitų santrauką: joje kursas suskirstytas į 28 temas, kurios greičiausiai ir yra egzamino klausimai. Pažymėk <strong>„Moku“</strong>, kai gali klausimą papasakoti be konspekto. Žymės saugomos šioje naršyklėje. Prie kiekvieno klausimo rasi <strong>atsakymą</strong> (ką parašyti, išsamų išvedimą, dažnas klaidas ir pokalbio klausimus) bei nuorodas į sąsiuvinio temą ir pratybas.</p>
-<p>Viską, kas dar nesiseka, surenka puslapis <a href="silpnos-vietos.html"><strong>⚑ Silpnos vietos</strong></a>: nepavykusius uždavinius, dar nemokamus klausimus, „Nežinojau“ pokalbio klausimus ir klausimus, kuriuos laikas pasikartoti.</p>
+<h2 id="siandien">Šiandien kartoti <span class="sv-skaicius" id="egzk-siandien-sk">0</span></h2>
+<div id="egzk-siandien"></div>
+
+<h2 id="klausimai">Klausimai K1–K19</h2>
 <div class="pr-filtras egz-filtras" role="group" aria-label="Rodyti klausimus">
 <button type="button" data-f="visi" aria-pressed="true">Visi</button>
-<button type="button" data-f="nemoku" aria-pressed="false">Dar nemoku</button>
-<button type="button" data-f="atsitiktinis" aria-pressed="false">🎲 Atsitiktinis bilietas</button>
+<button type="button" data-f="A" aria-pressed="false">A</button>
+<button type="button" data-f="B" aria-pressed="false">B</button>
+<button type="button" data-f="C" aria-pressed="false">C</button>
+<button type="button" data-f="kartoti" aria-pressed="false">Kartotini</button>
+<button type="button" data-f="bilietas" aria-pressed="false">🎲 Egzamino simuliacija</button>
 <button type="button" data-f="pokalbis" aria-pressed="false">💬 Pokalbis</button>
+<a class="egz-filtras-nuoroda" href="korteles.html">🃏 Kortelės</a>
 </div>
-<div class="deze pavyzdys egz-bilietas" id="egz-bilietas" hidden><div class="deze-antraste">Bandomasis bilietas</div><div id="egz-bilieto-turinys"></div></div>
+<div class="deze egz-bilietas" id="egz-bilietas" hidden><div class="deze-antraste">Egzamino simuliacija <span class="lygis">2 teoriniai K + 1 uždavinys</span></div>
+<div id="egz-bilieto-turinys"></div></div>
 <div class="deze teorija egz-pokalbis-rezimas" id="egz-pokalbis" hidden><div class="deze-antraste">Pokalbio treniruoklis</div>
-<p>Atsitiktiniai papildomi klausimai, kokių dėstytojas gali paklausti po rašto darbo. Atsakyk garsiai, tada atidenk atsakymą ir pažymėk. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnas vietas</a>.</p>
-<div class="egz-pok-nustatymai" id="egz-pok-dalys">
-<label><input type="checkbox" value="I" checked> I</label> <label><input type="checkbox" value="II" checked> II</label> <label><input type="checkbox" value="III" checked> III</label> <label><input type="checkbox" value="IV" checked> IV</label> <label><input type="checkbox" value="V" checked> V dalis</label>
-</div>
+<p>Atsitiktiniai klausimai, kokių dėstytojas gali paklausti po rašto darbo. Atsakyk garsiai, tada atidenk ir pažymėk. „Nežinojau“ pateks į <a href="silpnos-vietos.html">silpnas vietas</a>.</p>
+<p class="egz-pok-nustatymai" id="egz-pok-pr"><label><input type="checkbox" value="A" checked> A</label> <label><input type="checkbox" value="B" checked> B</label> <label><input type="checkbox" value="C"> C</label></p>
 <p class="egz-pok-nustatymai"><label><input type="checkbox" id="egz-pok-tik"> Praleisti tuos, į kuriuos jau atsakiau</label> <span class="egz-meta" id="egz-pok-info"></span></p>
 <div id="egz-pok-kortele"></div>
 <p><button type="button" class="egz-kitas" id="egz-pok-kitas">Kitas klausimas →</button></p>
 </div>
-<h3 class="egz-dalis"><span>I dalis</span> Koordinatės ir paprastosios diferencialinės lygtys</h3>
-<ol class="egz-klausimai">
-<li class="egz-klausimas" data-k="1" value="1"><label><input type="checkbox" data-k="1"> <span class="egz-tekstas">Koordinačių sistemos: taško padėtis, koordinatiniai paviršiai ir kreivės, Lamė koeficientai. <b>Cilindrinė</b> sistema; gradientas, divergencija, rotorius, Laplaso operatorius.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-01.html">Atsakymas →</a> · <a class="egz-tema" href="tema-01.html">1. Kreivinės koordinatės</a> · pratybos: <a class="egz-pr" href="pratybos.html#p1">1 p.</a> <a class="egz-pr" href="pratybos.html#p2">2 p.</a> <a class="egz-pr" href="pratybos.html#p3">3 p.</a></span></li>
-<li class="egz-klausimas" data-k="2" value="2"><label><input type="checkbox" data-k="2"> <span class="egz-tekstas">Tas pats <b>sferinėje</b> koordinačių sistemoje.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-02.html">Atsakymas →</a> · <a class="egz-tema" href="tema-01.html">1. Kreivinės koordinatės</a> · pratybos: <a class="egz-pr" href="pratybos.html#p1">1 p.</a> <a class="egz-pr" href="pratybos.html#p2">2 p.</a> <a class="egz-pr" href="pratybos.html#p3">3 p.</a></span></li>
-<li class="egz-klausimas" data-k="3" value="3"><label><input type="checkbox" data-k="3"> <span class="egz-tekstas">Pirmos eilės diferencialinės lygtys ir jų sprendimo metodai.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-03.html">Atsakymas →</a> · <a class="egz-tema" href="tema-02.html">2. Pirmos eilės DL</a> · pratybos: <a class="egz-pr" href="pratybos.html#p3">3 p.</a> <a class="egz-pr" href="pratybos.html#p4">4 p.</a> <a class="egz-pr" href="pratybos.html#p5">5 p.</a></span></li>
-<li class="egz-klausimas" data-k="4" value="4"><label><input type="checkbox" data-k="4"> <span class="egz-tekstas">Antros eilės tiesinės DL: bendrasis sprendinys, tiesinė nepriklausomybė, Vronskio determinantas, Liuvilio formulė.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-04.html">Atsakymas →</a> · <a class="egz-tema" href="tema-03.html">3. Antros eilės DL</a> · pratybos: <a class="egz-pr" href="pratybos.html#p6">6 p.</a> <a class="egz-pr" href="pratybos.html#p7">7 p.</a></span></li>
-<li class="egz-klausimas" data-k="5" value="5"><label><input type="checkbox" data-k="5"> <span class="egz-tekstas">Antros eilės tiesinės DL sprendimo metodai (pastovūs koeficientai, konstantų varijavimas, eilės mažinimas).</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-05.html">Atsakymas →</a> · <a class="egz-tema" href="tema-03.html">3. Antros eilės DL</a> · pratybos: <a class="egz-pr" href="pratybos.html#p6">6 p.</a> <a class="egz-pr" href="pratybos.html#p7">7 p.</a></span></li>
-<li class="egz-klausimas" data-k="6" value="6"><label><input type="checkbox" data-k="6"> <span class="egz-tekstas">Kraštinis uždavinys ir Gryno funkcija.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-06.html">Atsakymas →</a> · <a class="egz-tema" href="tema-04.html">4. Gryno funkcija</a></span></li>
-<li class="egz-klausimas" data-k="7" value="7"><label><input type="checkbox" data-k="7"> <span class="egz-tekstas">Paprastųjų DL sistemos ir pagrindiniai sprendimo būdai.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-07.html">Atsakymas →</a> · <a class="egz-tema" href="tema-05.html">5. DL sistemos</a> · pratybos: <a class="egz-pr" href="pratybos.html#p6">6 p.</a></span></li>
+<ol class="egzk-sarasas">
+<li class="egzk" data-k="1" data-pr="A"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-01.html"><span class="egzk-nr">K1</span> Antros eilės tiesinės DL ir DL sistemos</a> <span class="k-pr k-pr-A" title="A · išmokti iki galo + uždaviniai">A</span>
+<span class="egzk-tekstas">Paprastosios antrosios eilės tiesinės diferencialinės lygtys.
+Bendrasis sprendinys. Vronskio determinantas. Antrosios eilės tiesinių
+diferencialinių lygčių sprendimo metodai. Diferencialinių lygčių sistemų
+pagrindiniai sprendimo metodai.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-01.html">Skeletas ir atsakymas →</a> · <a href="k-01.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 4, 5, 7 · <a class="egz-tema" href="tema-03.html">tema 3</a>, <a class="egz-tema" href="tema-05.html">tema 5</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="2" data-pr="B"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-02.html"><span class="egzk-nr">K2</span> Mechaninis osciliatorius</a> <span class="k-pr k-pr-B" title="B · apibrėžimai, formulė, idėja, pavyzdys">B</span>
+<span class="egzk-tekstas">Mechaninis osciliatorius. Koši uždavinio sprendinio fizikinė
+prasmė.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-02.html">Skeletas ir atsakymas →</a> · <a href="k-02.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · naujas · <a class="egz-tema" href="tema-03.html">tema 3</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="3" data-pr="B"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-03.html"><span class="egzk-nr">K3</span> Analizinės funkcijos ir Γ(z)</a> <span class="k-pr k-pr-B" title="B · apibrėžimai, formulė, idėja, pavyzdys">B · Γ detalės C</span>
+<span class="egzk-tekstas">Kompleksinio kintamojo funkcijų teorija. Analizinės funkcijos, Koši
+ir Rymano analiziškumo sąlygos, funkcijos analizinio tęsinio sąvoka.
+Gama funkcija <span class="math inline">\Gamma(z)</span>, jos
+ypatingieji taškai.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-03.html">Skeletas ir atsakymas →</a> · <a href="k-03.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 8 · <a class="egz-tema" href="tema-06.html">tema 6</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="4" data-pr="B"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-04.html"><span class="egzk-nr">K4</span> Koši teorema ir integralinė formulė</a> <span class="k-pr k-pr-B" title="B · apibrėžimai, formulė, idėja, pavyzdys">B</span>
+<span class="egzk-tekstas">Integravimas kompleksinėje plokštumoje. Koši teorema, Koši integralas
+ir Koši integralinė formulė.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-04.html">Skeletas ir atsakymas →</a> · <a href="k-04.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 9 · <a class="egz-tema" href="tema-07.html">tema 7</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="5" data-pr="A"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-05.html"><span class="egzk-nr">K5</span> Reziduumai ir integralai</a> <span class="k-pr k-pr-A" title="A · išmokti iki galo + uždaviniai">A · pabrėžta</span>
+<span class="egzk-tekstas">Funkcijos reziduumas. Pagrindinė reziduumų teorema, jos taikymas
+kompleksinio kintamojo funkcijų integralams skaičiuoti: <span
+class="math inline">I=\int_0^{2\pi}f(\cos\theta,\sin\theta)\,d\theta</span>,
+<span class="math inline">I=\int_{-\infty}^{+\infty}f(x)\,dx</span>,
+<span class="math inline">I=\int_0^\infty x^{\mu-1}f(x)\,dx</span>.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-05.html">Skeletas ir atsakymas →</a> · <a href="k-05.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 10 · <a class="egz-tema" href="tema-08.html">tema 8</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="6" data-pr="C"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-06.html"><span class="egzk-nr">K6</span> Sumos reziduumais, σ(x) ir δ(x)</a> <span class="k-pr k-pr-C" title="C · tik peržvelgti">C · δ savybės B</span>
+<span class="egzk-tekstas">Begalinių sumų skaičiavimas, pasinaudojant reziduumų teorema.
+Integralinis funkcijų vaizdavimas: laiptinė (Hevisaido) funkcija <span
+class="math inline">\sigma(x)</span>; Dirako delta funkcija <span
+class="math inline">\delta(x)</span> ir jos savybės.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-06.html">Skeletas ir atsakymas →</a> · <a href="k-06.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 11 · <a class="egz-tema" href="tema-09.html">tema 9</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="7" data-pr="B"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-07.html"><span class="egzk-nr">K7</span> Furjė transformacija ir vaizdai</a> <span class="k-pr k-pr-B" title="B · apibrėžimai, formulė, idėja, pavyzdys">B</span>
+<span class="egzk-tekstas">Furjė transformacija, jos savybės, taikymai. Kai kurių funkcijų
+(<span class="math inline">\delta(x-a)</span>, <span
+class="math inline">df(x)/dx</span>, <span class="math inline">e^{\pm
+i\alpha x}f(x)</span>, <span class="math inline">xf(x)</span>) Furjė
+vaizdai.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-07.html">Skeletas ir atsakymas →</a> · <a href="k-07.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 13 · <a class="egz-tema" href="tema-11.html">tema 11</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="8" data-pr="B"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-08.html"><span class="egzk-nr">K8</span> Furjė sąsūka</a> <span class="k-pr k-pr-B" title="B · apibrėžimai, formulė, idėja, pavyzdys">B</span>
+<span class="egzk-tekstas">Furjė transformacija. Dviejų funkcijų sąsūka, jos Furjė vaizdas.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-08.html">Skeletas ir atsakymas →</a> · <a href="k-08.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 14 · <a class="egz-tema" href="tema-11.html">tema 11</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="9" data-pr="A"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-09.html"><span class="egzk-nr">K9</span> Laplaso transformacija, Melino formulė, vaizdai</a> <span class="k-pr k-pr-A" title="A · išmokti iki galo + uždaviniai">A · pabrėžta</span>
+<span class="egzk-tekstas">Laplaso transformacija. Rymano ir Melino formulė. Kai kurių funkcijų
+(<span class="math inline">\sigma(x)</span>, <span
+class="math inline">e^{\alpha x}</span>, <span
+class="math inline">df(x)/dx</span>, <span
+class="math inline">\int_0^xf(y)\,dy</span>, <span
+class="math inline">x^2</span>, <span class="math inline">xe^{\alpha
+x}</span>) Laplaso vaizdai.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-09.html">Skeletas ir atsakymas →</a> · <a href="k-09.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 15 · <a class="egz-tema" href="tema-12.html">tema 12</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="10" data-pr="A"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-10.html"><span class="egzk-nr">K10</span> Vėlavimas, poslinkis, periodinė f-ja, operacinis metodas</a> <span class="k-pr k-pr-A" title="A · išmokti iki galo + uždaviniai">A · pabrėžta</span>
+<span class="egzk-tekstas">Laplaso transformacija. Vėlavimo teorema. Poslinkio teorema.
+Periodinės funkcijos Laplaso vaizdas. Operacinis metodas.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-10.html">Skeletas ir atsakymas →</a> · <a href="k-10.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 16 · <a class="egz-tema" href="tema-12.html">tema 12</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="11" data-pr="A"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-11.html"><span class="egzk-nr">K11</span> Laplaso sąsūka, vaizdo išvestinė ir integralas</a> <span class="k-pr k-pr-A" title="A · išmokti iki galo + uždaviniai">A · pabrėžta</span>
+<span class="egzk-tekstas">Laplaso transformacija. Dviejų funkcijų sąsūka, jos Laplaso vaizdas.
+Vaizdo diferencijavimas. Vaizdo integravimas.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-11.html">Skeletas ir atsakymas →</a> · <a href="k-11.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 17 · <a class="egz-tema" href="tema-12.html">tema 12</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="12" data-pr="A"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-12.html"><span class="egzk-nr">K12</span> Stygos lygtis ir energija</a> <span class="k-pr k-pr-A" title="A · išmokti iki galo + uždaviniai">A · pabrėžta</span>
+<span class="egzk-tekstas">Elementariųjų fizikinių vyksmų diferencialinės lygtys. Stygos
+svyravimų lygtis. Stygos svyravimų kinetinė ir potencinė energija.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-12.html">Skeletas ir atsakymas →</a> · <a href="k-12.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 18 · <a class="egz-tema" href="tema-13.html">tema 13</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="13" data-pr="B"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-13.html"><span class="egzk-nr">K13</span> Difuzijos lygtis su δ pradine sąlyga</a> <span class="k-pr k-pr-B" title="B · apibrėžimai, formulė, idėja, pavyzdys">B</span>
+<span class="egzk-tekstas">Elementariųjų fizikinių vyksmų diferencialinės lygtys. Difuzijos
+lygtis ir jos sprendimas (vienmatis atvejis, pradinė sąlyga: <span
+class="math inline">n(x,t)|_{t=0}=\delta(x)</span>).</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-13.html">Skeletas ir atsakymas →</a> · <a href="k-13.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 19 · <a class="egz-tema" href="tema-13.html">tema 13</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="14" data-pr="A"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-14.html"><span class="egzk-nr">K14</span> Charakteristikos ir d&#x27;Alambero formulė</a> <span class="k-pr k-pr-A" title="A · išmokti iki galo + uždaviniai">A · pabrėžta</span>
+<span class="egzk-tekstas">Dalinių išvestinių diferencialinės lygtys. Diferencialinės lygties
+charakteristikos. Koši uždavinys: d’Alambero formulė (begalinės stygos
+svyravimų lygties sprendimas), sprendinio fizikinė prasmė.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-14.html">Skeletas ir atsakymas →</a> · <a href="k-14.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 20, 21 · <a class="egz-tema" href="tema-14.html">tema 14</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="15" data-pr="A"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-15.html"><span class="egzk-nr">K15</span> Kintamųjų atskyrimas: baigtinė styga</a> <span class="k-pr k-pr-A" title="A · išmokti iki galo + uždaviniai">A · pabrėžta</span>
+<span class="egzk-tekstas">Dalinių išvestinių diferencialinės lygtys. Kintamųjų atskyrimo
+(Furjė) metodas. Koši uždavinys: baigtinės stygos svyravimų lygties
+sprendimas, sprendinių fizikinė prasmė.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-15.html">Skeletas ir atsakymas →</a> · <a href="k-15.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 21, 22 · <a class="egz-tema" href="tema-15.html">tema 15</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="16" data-pr="B"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-16.html"><span class="egzk-nr">K16</span> Šturmas–Liuvilis, membrana, Helmholcas</a> <span class="k-pr k-pr-B" title="B · apibrėžimai, formulė, idėja, pavyzdys">B</span>
+<span class="egzk-tekstas">Šturmo ir Liuvilio, arba tikrinių verčių ir tikrinių funkcijų,
+uždavinys. Funkcijų ortogonalumas ir normavimas. Membranos svyravimų
+lygties tikrinės funkcijos. Helmholco diferencialinė lygtis. Mazgų
+linija.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-16.html">Skeletas ir atsakymas →</a> · <a href="k-16.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 23 · <a class="egz-tema" href="tema-16.html">tema 16</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="17" data-pr="A"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-17.html"><span class="egzk-nr">K17</span> Nejudami rėžiai: variacija, Eulerio lygtis</a> <span class="k-pr k-pr-A" title="A · išmokti iki galo + uždaviniai">A</span>
+<span class="egzk-tekstas">Variacinis skaičiavimas. Variaciniai uždaviniai su nejudamaisiais
+rėžiais. Pirmosios funkcionalo variacijos skaičiavimas. Eulerio lygtis.
+Ekstremalė.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-17.html">Skeletas ir atsakymas →</a> · <a href="k-17.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 24, 25 · <a class="egz-tema" href="tema-17.html">tema 17</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="18" data-pr="C"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-18.html"><span class="egzk-nr">K18</span> Judamieji rėžiai, transversalumas</a> <span class="k-pr k-pr-C" title="C · tik peržvelgti">C</span>
+<span class="egzk-tekstas">Variaciniai uždaviniai su varijuojamaisiais (judamaisiais) rėžiais.
+Funkcijos formos variacija, pilnoji funkcijos variacija, nepriklausomojo
+argumento variacija. Pirmosios funkcionalo variacijos skaičiavimas.
+Transversalumo sąlygos.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-18.html">Skeletas ir atsakymas →</a> · <a href="k-18.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · naujas · <a class="egz-tema" href="tema-19.html">tema 19</a> <span class="egzk-busena"></span></span></div></li>
+<li class="egzk" data-k="19" data-pr="B"><span class="egzk-taskas" aria-hidden="true"></span><div class="egzk-turinys">
+<a class="egzk-pav" href="k-19.html"><span class="egzk-nr">K19</span> Sąlyginis ekstremumas, Lagranžas, Hamiltonas</a> <span class="k-pr k-pr-B" title="B · apibrėžimai, formulė, idėja, pavyzdys">B</span>
+<span class="egzk-tekstas">Variacinis skaičiavimas. Pagrindinė teorema. Variaciniai sąlyginio
+ekstremumo uždaviniai. Eulerio teorema. Funkcionalas fizikoje. Lagranžo
+funkcija. Klasikinė Hamiltono funkcija. Mažiausiojo veikimo (Hamiltono)
+principas.</span>
+<span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="k-19.html">Skeletas ir atsakymas →</a> · <a href="k-19.html#testas" class="egzk-testas">📝 Tuščio lapo testas</a> · sen. 26, 27 · <a class="egz-tema" href="tema-18.html">tema 18</a> <span class="egzk-busena"></span></span></div></li>
 </ol>
-<h3 class="egz-dalis"><span>II dalis</span> Kompleksinė analizė, sumos ir asimptotika</h3>
-<ol class="egz-klausimai">
-<li class="egz-klausimas" data-k="8" value="8"><label><input type="checkbox" data-k="8"> <span class="egz-tekstas">Analizinės funkcijos, Koši ir Rymano sąlygos, analizinis tęsinys. Gama funkcija ir jos ypatingieji taškai.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-08.html">Atsakymas →</a> · <a class="egz-tema" href="tema-06.html">6. Analizinės funkcijos</a> · pratybos: <a class="egz-pr" href="pratybos.html#p7">7 p.</a></span></li>
-<li class="egz-klausimas" data-k="9" value="9"><label><input type="checkbox" data-k="9"> <span class="egz-tekstas">Integravimas kompleksinėje plokštumoje: Koši teorema, Koši integralas ir integralinė formulė.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-09.html">Atsakymas →</a> · <a class="egz-tema" href="tema-07.html">7. Kompleksinis integravimas</a> · pratybos: <a class="egz-pr" href="pratybos.html#p8">8 p.</a></span></li>
-<li class="egz-klausimas" data-k="10" value="10"><label><input type="checkbox" data-k="10"> <span class="egz-tekstas">Reziduumas, pagrindinė reziduumų teorema ir jos taikymas integralams.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-10.html">Atsakymas →</a> · <a class="egz-tema" href="tema-08.html">8. Reziduumai</a> · pratybos: <a class="egz-pr" href="pratybos.html#p8">8 p.</a> <a class="egz-pr" href="pratybos.html#p9">9 p.</a></span></li>
-<li class="egz-klausimas" data-k="11" value="11"><label><input type="checkbox" data-k="11"> <span class="egz-tekstas">Begalinių sumų skaičiavimas reziduumais.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-11.html">Atsakymas →</a> · <a class="egz-tema" href="tema-09.html">9. Sumos, Hevisaidas, Dirakas</a> · pratybos: <a class="egz-pr" href="pratybos.html#p10">10 p.</a></span></li>
-<li class="egz-klausimas" data-k="12" value="12"><label><input type="checkbox" data-k="12"> <span class="egz-tekstas">Greičiausio nuolydžio (balno) metodas integralo asimptotikai.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-12.html">Atsakymas →</a> · <a class="egz-tema" href="tema-10.html">10. Balno metodas</a></span></li>
-</ol>
-<h3 class="egz-dalis"><span>III dalis</span> Integralinės transformacijos</h3>
-<ol class="egz-klausimai">
-<li class="egz-klausimas" data-k="13" value="13"><label><input type="checkbox" data-k="13"> <span class="egz-tekstas">Furjė transformacija ir jos savybės; Furjė integralas kompleksinėje plokštumoje.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-13.html">Atsakymas →</a> · <a class="egz-tema" href="tema-11.html">11. Furjė transformacija</a></span></li>
-<li class="egz-klausimas" data-k="14" value="14"><label><input type="checkbox" data-k="14"> <span class="egz-tekstas">Furjė transformacija: dviejų funkcijų sąsūka ir jos Furjė vaizdas.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-14.html">Atsakymas →</a> · <a class="egz-tema" href="tema-11.html">11. Furjė transformacija</a></span></li>
-<li class="egz-klausimas" data-k="15" value="15"><label><input type="checkbox" data-k="15"> <span class="egz-tekstas">Laplaso transformacija: Rymano ir Melino formulė, kai kurių funkcijų vaizdai.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-15.html">Atsakymas →</a> · <a class="egz-tema" href="tema-12.html">12. Laplaso transformacija</a> · pratybos: <a class="egz-pr" href="pratybos.html#p10">10 p.</a> <a class="egz-pr" href="pratybos.html#p11">11 p.</a></span></li>
-<li class="egz-klausimas" data-k="16" value="16"><label><input type="checkbox" data-k="16"> <span class="egz-tekstas">Laplaso transformacija: vėlavimo ir poslinkio teoremos, periodinės funkcijos vaizdas.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-16.html">Atsakymas →</a> · <a class="egz-tema" href="tema-12.html">12. Laplaso transformacija</a> · pratybos: <a class="egz-pr" href="pratybos.html#p11">11 p.</a></span></li>
-<li class="egz-klausimas" data-k="17" value="17"><label><input type="checkbox" data-k="17"> <span class="egz-tekstas">Laplaso transformacija: sąsūka ir jos vaizdas, vaizdo diferencijavimas ir integravimas.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-17.html">Atsakymas →</a> · <a class="egz-tema" href="tema-12.html">12. Laplaso transformacija</a> · pratybos: <a class="egz-pr" href="pratybos.html#p11">11 p.</a> <a class="egz-pr" href="pratybos.html#p12">12 p.</a></span></li>
-</ol>
-<h3 class="egz-dalis"><span>IV dalis</span> Dalinių išvestinių lygtys</h3>
-<ol class="egz-klausimai">
-<li class="egz-klausimas" data-k="18" value="18"><label><input type="checkbox" data-k="18"> <span class="egz-tekstas">Elementariųjų fizikinių vyksmų lygtys. Stygos svyravimų lygtis, kinetinė ir potencinė energija.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-18.html">Atsakymas →</a> · <a class="egz-tema" href="tema-13.html">13. Styga ir difuzija</a></span></li>
-<li class="egz-klausimas" data-k="19" value="19"><label><input type="checkbox" data-k="19"> <span class="egz-tekstas">Difuzijos lygtis ir jos sprendimas (vienmatis atvejis).</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-19.html">Atsakymas →</a> · <a class="egz-tema" href="tema-13.html">13. Styga ir difuzija</a></span></li>
-<li class="egz-klausimas" data-k="20" value="20"><label><input type="checkbox" data-k="20"> <span class="egz-tekstas">DIDL charakteristikos ir lygčių klasifikavimas.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-20.html">Atsakymas →</a> · <a class="egz-tema" href="tema-14.html">14. DIDL klasifikacija, D'Alamberas</a></span></li>
-<li class="egz-klausimas" data-k="21" value="21"><label><input type="checkbox" data-k="21"> <span class="egz-tekstas">Koši uždavinys: D'Alambero formulė; baigtinės stygos svyravimai.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-21.html">Atsakymas →</a> · <a class="egz-tema" href="tema-14.html">14. DIDL klasifikacija, D'Alamberas</a></span></li>
-<li class="egz-klausimas" data-k="22" value="22"><label><input type="checkbox" data-k="22"> <span class="egz-tekstas">Kintamųjų atskyrimo (Furjė) metodas. Laplaso lygtis plokštumoje, Dirichlė ir Noimano uždaviniai.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-22.html">Atsakymas →</a> · <a class="egz-tema" href="tema-15.html">15. Kintamųjų atskyrimas</a></span></li>
-<li class="egz-klausimas" data-k="23" value="23"><label><input type="checkbox" data-k="23"> <span class="egz-tekstas">Šturmo ir Liuvilio (tikrinių verčių) uždavinys.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-23.html">Atsakymas →</a> · <a class="egz-tema" href="tema-16.html">16. Šturmas–Liuvilis</a></span></li>
-</ol>
-<h3 class="egz-dalis"><span>V dalis</span> Variacinis skaičiavimas</h3>
-<ol class="egz-klausimai">
-<li class="egz-klausimas" data-k="24" value="24"><label><input type="checkbox" data-k="24"> <span class="egz-tekstas">Funkcionalas, variacinio uždavinio formulavimas, funkcionalo ekstremumas ir variacija. Pagrindinė lema.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-24.html">Atsakymas →</a> · <a class="egz-tema" href="tema-17.html">17. Eulerio lygtis</a></span></li>
-<li class="egz-klausimas" data-k="25" value="25"><label><input type="checkbox" data-k="25"> <span class="egz-tekstas">Uždaviniai su nejudamais rėžiais: pirmoji variacija, Eulerio lygtis, Eulerio ir Ostrogradskio lygtis, ekstremalė.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-25.html">Atsakymas →</a> · <a class="egz-tema" href="tema-17.html">17. Eulerio lygtis</a></span></li>
-<li class="egz-klausimas" data-k="26" value="26"><label><input type="checkbox" data-k="26"> <span class="egz-tekstas">Sąlyginio ekstremumo uždaviniai, izoperimetrinis uždavinys, Hamiltono funkcija.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-26.html">Atsakymas →</a> · <a class="egz-tema" href="tema-18.html">18. Sąlyginis ekstremumas</a></span></li>
-<li class="egz-klausimas" data-k="27" value="27"><label><input type="checkbox" data-k="27"> <span class="egz-tekstas">Stygos svyravimų lygtis ir variacinis (mažiausio veikimo) principas.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-27.html">Atsakymas →</a> · <a class="egz-tema" href="tema-18.html">18. Sąlyginis ekstremumas</a></span></li>
-<li class="egz-klausimas" data-k="28" value="28"><label><input type="checkbox" data-k="28"> <span class="egz-tekstas">Ekstremalės su lūžio taškais; Vejerštraso ir Erdmano sąlygos.</span></label><span class="egz-meta"><a class="egz-atsakymas-nuoroda" href="klausimas-28.html">Atsakymas →</a> · <a class="egz-tema" href="tema-19.html">19. Judamieji rėžiai</a></span></li>
-</ol>
+
+<h2 id="nebus">Nebus egzamine</h2>
+<p class="egz-pastaba">Šių seno 28 klausimų sąrašo klausimų oficialiame sąraše nėra. Puslapiai palikti tik peržiūrai. Kiti seni klausimai perkelti į K puslapius.</p>
+<ul class="sv-sarasas sv-glaustas egz-nebus"><li><a href="klausimas-01.html"><strong>1.</strong> Cilindrinė koordinačių sistema</a> <span class="egz-meta">nebus egzamine · <a href="tema-01.html">tema 1</a></span></li><li><a href="klausimas-02.html"><strong>2.</strong> Sferinė koordinačių sistema</a> <span class="egz-meta">nebus egzamine · <a href="tema-01.html">tema 1</a></span></li><li><a href="klausimas-03.html"><strong>3.</strong> Pirmos eilės DL</a> <span class="egz-meta">nebus egzamine · <a href="tema-02.html">tema 2</a></span></li><li><a href="klausimas-06.html"><strong>6.</strong> Kraštinis uždavinys ir Gryno funkcija</a> <span class="egz-meta">nebus egzamine · <a href="tema-04.html">tema 4</a></span></li><li><a href="klausimas-12.html"><strong>12.</strong> Balno metodas</a> <span class="egz-meta">nebus egzamine · <a href="tema-10.html">tema 10</a></span></li><li><a href="klausimas-28.html"><strong>28.</strong> Lūžio taškai: Vejerštraso ir Erdmano sąlygos</a> <span class="egz-meta">nebus egzamine · <a href="tema-19.html">tema 19</a></span></li></ul>
 
 <div class="deze pavyzdys"><div class="deze-antraste">Kaip atsakyti į teorijos klausimą</div>
 <ol>
-<li><strong>Apibrėžimas.</strong> Pradėk nuo tikslaus apibrėžimo ir žymėjimų (pvz., kas yra Laplaso vaizdas, kokiai funkcijų klasei jis apibrėžtas).</li>
-<li><strong>Pagrindinis teiginys arba formulė.</strong> Užrašyk ją aiškiai ir įrėmink.</li>
-<li><strong>Išvedimas arba įrodymas.</strong> Vertinamas nuoseklumas, todėl rašyk žingsnius ir paaiškink, kodėl kiekvienas galioja (sukeičiame integravimo tvarką, taikome Žordano lemą ir pan.).</li>
-<li><strong>Pavyzdys.</strong> Trumpas taikymas parodo, kad supranti, ne tik atsimeni.</li>
-<li><strong>Sąlygos ir ribos.</strong> Kada formulė galioja (konvergavimas, analiziškumas, $\operatorname{Re}p$ ir t. t.). Būtent apie tai dažniausiai klausiama per pokalbį.</li>
+<li><strong>Apibrėžimai ir žymėjimai.</strong></li>
+<li><strong>Pagrindinė formulė ar teiginys.</strong> Užrašyk aiškiai ir įrėmink.</li>
+<li><strong>Išvedimo idėja</strong> 3–5 žingsniais: ką darome ir kodėl tai galima.</li>
+<li><strong>Fizikinė prasmė arba pavyzdys.</strong> Parodo, kad supranti, o ne tik atsimeni.</li>
+<li><strong>Sąlygos ir ribos.</strong> Kada formulė galioja. Apie tai dažniausiai klausiama per pokalbį.</li>
 </ol>
 </div>
 
 <h2 id="uzdavinys">Uždavinio dalis</h2>
-<p>Uždavinys greičiausiai bus vieno iš pratybose spręstų tipų. Visi jie surinkti puslapyje <a href="pratybos.html">„Visi pratybų uždaviniai“</a> su sprendimais po žingsnį:</p>
+<p>Uždavinys greičiausiai bus iš A temų. Jų uždaviniai su sprendimais po žingsnį:</p>
 <ul class="egz-tipai">
-<li><a href="pratybos.html#p1">1–3 paskaitos</a>: kreivinės koordinatės ir vektorinės analizės operacijos.</li>
-<li><a href="pratybos.html#p3">3–7 paskaitos</a>: pirmos ir antros eilės DL, DL sistemos.</li>
-<li><a href="pratybos.html#p7">7–10 paskaitos</a>: analizinės funkcijos, kompleksinis integravimas, realieji integralai ir sumos reziduumais.</li>
-<li><a href="pratybos.html#p10">10–12 paskaitos</a>: Laplaso vaizdai ir originalai, DL ir DIDL sprendimas Laplaso metodu, sąsūkos.</li>
-<li>Toliau: styga, difuzija, D'Alambero formulė, kintamųjų atskyrimas ir variacinis skaičiavimas (bus papildyta po kitų pratybų).</li>
+<li><strong>K5 reziduumai:</strong> <a href="tema-08.html">8 tema</a>, <a href="pratybos.html#p8">8–9 pratybos</a>.</li>
+<li><strong>K9–K11 Laplaso transformacija:</strong> <a href="tema-12.html">12 tema</a>, <a href="pratybos.html#p10">10–13 pratybos</a>.</li>
+<li><strong>K12 styga:</strong> <a href="tema-13.html">13 tema</a>.</li>
+<li><strong>K14 charakteristikos, d'Alambero formulė:</strong> <a href="tema-14.html">14 tema</a>, <a href="pratybos.html#p13">13–14 pratybos</a>.</li>
+<li><strong>K15 kintamųjų atskyrimas:</strong> <a href="tema-15.html">15 tema</a>.</li>
+<li><strong>K1 antros eilės DL ir sistemos:</strong> <a href="tema-03.html">3</a> ir <a href="tema-05.html">5 temos</a>, <a href="pratybos.html#p6">6 pratybos</a>.</li>
+<li><strong>K17 Eulerio lygtis:</strong> <a href="tema-17.html">17 tema</a>, <a href="pratybos.html#p14">14–15 pratybos</a>.</li>
 </ul>
-
-<div class="deze klaidos"><div class="deze-antraste">Per pokalbį</div>
-<p>Dėstytojas paprastai klausia, iš kur atsiranda formulė ir kada ji netinka. Mokykis ne tik atsakymą, bet ir „kodėl“. Sąsiuvinio sprendimuose tam skirti langeliai „Kodėl?“.</p>
-</div>
 </main>
 <nav class="puslapiai" aria-label="Kiti puslapiai">
   <a class="puslapis-ankstesnis" href="index.html"><span>← Pradžia</span><strong>Visos temos</strong></a>
-  <a class="puslapis-kitas" href="pratybos.html"><span>Toliau →</span><strong>Visi pratybų uždaviniai</strong></a>
+  <a class="puslapis-kitas" href="k-01.html"><span>Toliau →</span><strong>K1</strong></a>
 </nav>
 <script src="svetaine.js?v=5"></script>
-<script src="egz-duomenys.js?v=1"></script>
-<script src="egz.js?v=2"></script>
+<script src="egz-duomenys.js?v=2"></script>
+<script src="egz.js?v=3"></script>
+<script src="egzk.js?v=2"></script>
 </body>
 </html>
