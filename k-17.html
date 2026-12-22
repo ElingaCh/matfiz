@@ -98,7 +98,93 @@ Ekstremalė.</p>
 <h2 id="skeletas">Skeletas</h2>
 <p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
 <div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys → ⑤ uždavinys</div>
-<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<ul>
+<li><strong>Funkcionalas:</strong> taisyklė, kuri funkcijai <span
+class="math inline">y(x)</span> priskiria skaičių, pvz.:</li>
+</ul>
+<p><span class="math display">J[y]=\int_a^bF(x,y,y&#39;)\,dx,\qquad
+y(a)=A,\ y(b)=B\ \ (\text{nejudami rėžiai})</span></p>
+<ul>
+<li><strong>Variacija:</strong> <span class="math inline">y\to
+y+\varepsilon\eta</span>, <span
+class="math inline">\eta(a)=\eta(b)=0</span>; pirmoji variacija <span
+class="math inline">\delta
+J=\dfrac{d}{d\varepsilon}J[y+\varepsilon\eta]\Big|_{\varepsilon=0}</span>.
+Būtina ekstremumo sąlyga: <span class="math inline">\delta J=0</span> su
+visomis <span class="math inline">\eta</span>.</li>
+<li><strong>Ekstremalė:</strong> Eulerio lygties sprendinys.</li>
+<li><strong>Pagrindinė lema:</strong> jei <span
+class="math inline">\int_a^bM\eta\,dx=0</span> su visomis <span
+class="math inline">\eta</span>, <span
+class="math inline">\eta(a)=\eta(b)=0</span>, tai <span
+class="math inline">M\equiv0</span>.</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinė formulė</div>
+<div class="remelis">
+<p><span class="math display">\delta
+J=\int_a^b\Big(F_y-\frac{d}{dx}F_{y&#39;}\Big)\eta\,dx+\Big[F_{y&#39;}\eta\Big]_a^b,\qquad
+F_y-\frac{d}{dx}F_{y&#39;}=0</span></p>
+</div>
+<p>Pirmieji integralai: nėra <span class="math inline">y</span> ⇒ <span
+class="math inline">F_{y&#39;}=C</span>; nėra <span
+class="math inline">x</span> ⇒ <span
+class="math inline">F-y&#39;F_{y&#39;}=C</span>.</p>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li>Diferencijuojam po integralu pagal <span
+class="math inline">\varepsilon</span>: <span class="math inline">\delta
+J=\int_a^b(F_y\eta+F_{y&#39;}\eta&#39;)\,dx</span>.</li>
+<li>Antrą narį integruojam dalimis: <span class="math inline">\int
+F_{y&#39;}\eta&#39;dx=\big[F_{y&#39;}\eta\big]_a^b-\int\frac{d}{dx}F_{y&#39;}\,\eta\,dx</span>.</li>
+<li>Ribinis narys lygus 0, nes <span
+class="math inline">\eta(a)=\eta(b)=0</span> (nejudami rėžiai).</li>
+<li><span class="math inline">\delta J=0</span> su visomis <span
+class="math inline">\eta</span> ⇒ pagal pagrindinę lemą skliaustas <span
+class="math inline">\equiv0</span>: Eulerio lygtis (antros eilės DL, 2
+konstantos iš <span class="math inline">y(a)</span>, <span
+class="math inline">y(b)</span>).</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Fizikinė prasmė ir pavyzdys</div>
+<ul>
+<li>Trumpiausia kreivė: <span
+class="math inline">F=\sqrt{1+y&#39;^2}</span>, nėra <span
+class="math inline">y</span> ⇒ <span
+class="math inline">\dfrac{y&#39;}{\sqrt{1+y&#39;^2}}=C</span> ⇒ <span
+class="math inline">y&#39;=\text{const}</span>: tiesė.</li>
+<li>Veikimas <span class="math inline">S=\int L\,dt</span>, <span
+class="math inline">L=\frac{m\dot x^2}2-U(x)</span>: Eulerio lygtis yra
+Niutono dėsnis <span class="math inline">m\ddot x=-U&#39;(x)</span>
+(plačiau K19).</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">⑤ Tipinis uždavinys</div>
+<p><span
+class="math inline">J=\displaystyle\int_0^1(y&#39;^2+12xy)\,dx</span>,
+<span class="math inline">y(0)=0</span>, <span
+class="math inline">y(1)=1</span>.</p>
+<ul>
+<li><span class="math inline">F_y=12x</span>, <span
+class="math inline">F_{y&#39;}=2y&#39;</span> ⇒ <span
+class="math inline">12x-2y&#39;&#39;=0</span> ⇒ <span
+class="math inline">y&#39;&#39;=6x</span>.</li>
+<li><span class="math inline">y=x^3+C_1x+C_2</span>; <span
+class="math inline">y(0)=0</span> ⇒ <span
+class="math inline">C_2=0</span>; <span
+class="math inline">y(1)=1</span> ⇒ <span
+class="math inline">C_1=0</span>.</li>
+</ul>
+<p><span class="math display">y=x^3</span></p>
+<p>Daugiau: <a href="tema-17.html#uzd-17-1">17.1</a>, <a
+href="tema-17.html#uzd-17-2">17.2</a>, <a
+href="tema-17.html#uzd-17-3">17.3</a>, <a
+href="tema-17.html#uzd-17-4">17.4</a>, <a
+href="tema-17.html#uzd-17-5">17.5</a>, <a
+href="tema-17.html#uzd-17-11">17.11</a>.</p>
+</div>
 </div>
 <h2 id="pilnas">Pilnas atsakymas</h2>
 <details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>
