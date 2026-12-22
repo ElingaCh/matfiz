@@ -100,7 +100,111 @@ class="math inline">I=\int_0^{2\pi}f(\cos\theta,\sin\theta)\,d\theta</span>,
 <h2 id="skeletas">Skeletas</h2>
 <p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
 <div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys → ⑤ uždavinys</div>
-<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<p><strong>Reziduumas</strong> izoliuotame ypatingajame taške <span
+class="math inline">a</span> (<span class="math inline">c_{-1}</span>
+yra koeficientas prie <span class="math inline">(z-a)^{-1}</span> Lorano
+eilutėje):</p>
+<p><span class="math display">\operatorname*{Res}_{z=a}f=\frac1{2\pi
+i}\oint_{|z-a|=\varepsilon}f(z)\,dz=c_{-1}</span></p>
+<p><strong>Paprastas polius:</strong> <span
+class="math inline">\operatorname{Res}=\lim_{z\to a}(z-a)f(z)</span>,
+arba <span class="math inline">\dfrac{\varphi(a)}{\psi&#39;(a)}</span>,
+kai <span class="math inline">f=\dfrac\varphi\psi</span>.</p>
+<p><strong><span class="math inline">m</span>-tos eilės
+polius:</strong></p>
+<p><span
+class="math display">\operatorname{Res}=\frac1{(m-1)!}\lim_{z\to
+a}\frac{d^{m-1}}{dz^{m-1}}\Big[(z-a)^mf(z)\Big]</span></p>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinė formulė</div>
+<div class="remelis">
+<p><span class="math display">\oint_Cf(z)\,dz=2\pi
+i\sum_k\operatorname*{Res}_{z=a_k}f\qquad(a_k\ \text{kontūro
+viduje})</span></p>
+</div>
+<p>Trys integralų tipai:</p>
+<ol type="1">
+<li><span
+class="math inline">\displaystyle\int_0^{2\pi}f(\cos\theta,\sin\theta)\,d\theta</span>:
+<span class="math inline">z=e^{i\theta}</span>, <span
+class="math inline">\cos\theta=\frac{z+z^{-1}}2</span>, <span
+class="math inline">\sin\theta=\frac{z-z^{-1}}{2i}</span>, <span
+class="math inline">d\theta=\frac{dz}{iz}</span>, integruojam per <span
+class="math inline">|z|=1</span>.</li>
+<li><span
+class="math inline">\displaystyle\int_{-\infty}^{\infty}f(x)\,dx=2\pi
+i\sum_{\operatorname{Im}a_k&gt;0}\operatorname{Res}f</span>, jei <span
+class="math inline">zf(z)\to0</span> (racionaliai: vardiklio laipsnis
+bent 2 didesnis). Su <span class="math inline">e^{ikx}</span>, <span
+class="math inline">k&gt;0</span>, pakanka <span
+class="math inline">f\to0</span> (Žordano lema).</li>
+<li><span
+class="math inline">\displaystyle\int_0^{\infty}x^{\mu-1}f(x)\,dx</span>:
+kontūras su pjūviu išilgai <span class="math inline">[0,\infty)</span>
+(„rakto skylutė“):</li>
+</ol>
+<p><span class="math display">I\,\big(1-e^{2\pi i\mu}\big)=2\pi
+i\sum\operatorname{Res}\big[z^{\mu-1}f(z)\big],\qquad 0&lt;\arg
+z&lt;2\pi</span></p>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li>Teorema: kontūro viduje aplink kiekvieną <span
+class="math inline">a_k</span> apibrėžiam mažą apskritimą. Likusioje
+srityje <span class="math inline">f</span> analizinė, todėl pagal Koši
+teoremą <span
+class="math inline">\oint_C=\sum_k\oint_{|z-a_k|=\varepsilon}</span>, o
+kiekvienas mažas integralas lygus <span class="math inline">2\pi
+i\,c_{-1}</span>.</li>
+<li>Kodėl <span class="math inline">c_{-1}</span>: Lorano eilutę
+integruojam panariui, <span class="math inline">\oint(z-a)^n dz=0</span>
+visiems <span class="math inline">n\ne-1</span>, o <span
+class="math inline">\oint\frac{dz}{z-a}=2\pi i</span>.</li>
+<li>Tipas 2: atkarpą <span class="math inline">[-R,R]</span> uždarom
+viršutiniu pusapskritimiu. Ant lanko <span
+class="math inline">|\int|\le\pi R\max|f|\to0</span>, kai <span
+class="math inline">R\to\infty</span>.</li>
+<li>Tipas 3: viršutiniame pjūvio krante <span
+class="math inline">z=x</span>, apatiniame <span
+class="math inline">z=xe^{2\pi i}</span>, todėl <span
+class="math inline">z^{\mu-1}=x^{\mu-1}e^{2\pi i(\mu-1)}</span>. Maži ir
+dideli apskritimai duoda 0, lieka <span class="math inline">I(1-e^{2\pi
+i\mu})</span>.</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Pavyzdys</div>
+<p><span
+class="math display">\int_{-\infty}^{\infty}\frac{dx}{x^2+1}=2\pi
+i\operatorname*{Res}_{z=i}\frac1{(z-i)(z+i)}=2\pi
+i\cdot\frac1{2i}=\pi</span></p>
+<p>Tipas 3: <span
+class="math inline">\displaystyle\int_0^\infty\frac{x^{\mu-1}}{1+x}dx=\frac{\pi}{\sin\pi\mu}</span>,
+<span class="math inline">0&lt;\mu&lt;1</span> (polius <span
+class="math inline">z=-1=e^{i\pi}</span>).</p>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">⑤ Tipinis uždavinys</div>
+<p><span
+class="math inline">\displaystyle\int_0^{2\pi}\frac{d\theta}{5-4\cos\theta}</span>.</p>
+<ul>
+<li><span class="math inline">z=e^{i\theta}</span>: <span
+class="math inline">5-4\cos\theta=\dfrac{-2z^2+5z-2}{z}</span>,
+todėl</li>
+</ul>
+<p><span
+class="math display">I=\oint_{|z|=1}\frac{dz}{-i(2z^2-5z+2)}=\oint_{|z|=1}\frac{dz}{-2i(z-2)(z-\frac12)}</span></p>
+<ul>
+<li>Viduje tik <span class="math inline">z=\frac12</span>: <span
+class="math inline">\operatorname{Res}=\dfrac{1}{-2i\,(\frac12-2)}=\dfrac1{3i}</span>.</li>
+<li><span class="math inline">I=2\pi
+i\cdot\dfrac1{3i}=\dfrac{2\pi}3</span>.</li>
+</ul>
+<p>Daugiau: <a href="tema-08.html#uzd-8-3">8.3</a>, <a
+href="tema-08.html#uzd-8-4">8.4</a>, <a
+href="tema-08.html#uzd-8-5">8.5</a>, <a
+href="tema-08.html#uzd-8-7">8.7</a>, <a
+href="tema-08.html#uzd-8-19">8.19</a>.</p>
+</div>
 </div>
 <h2 id="pilnas">Pilnas atsakymas</h2>
 <details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>

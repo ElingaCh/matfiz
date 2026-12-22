@@ -102,7 +102,133 @@ x}</span>) Laplaso vaizdai.</p>
 <h2 id="skeletas">Skeletas</h2>
 <p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
 <div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys → ⑤ uždavinys</div>
-<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<ul>
+<li><strong>Originalas</strong> <span class="math inline">f(x)</span>:
+<span class="math inline">f=0</span>, kai <span
+class="math inline">x&lt;0</span>; dalimis tolydi; auga ne greičiau nei
+<span class="math inline">Me^{s_0x}</span>.</li>
+<li><strong>Vaizdas</strong> (<span class="math inline">p</span>
+kompleksinis):</li>
+</ul>
+<p><span class="math display">\bar f(p)=\hat L[f]=\int_0^\infty
+f(x)\,e^{-px}\,dx,\qquad \operatorname{Re}p&gt;s_0</span></p>
+<ul>
+<li><span class="math inline">\bar f(p)</span> analizinė pusplokštumėje
+<span class="math inline">\operatorname{Re}p&gt;s_0</span> ir <span
+class="math inline">\bar f\to0</span>, kai <span
+class="math inline">\operatorname{Re}p\to\infty</span>.</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinė formulė</div>
+<div class="remelis">
+<p>Rymano ir Melino (atvirkštinė) formulė: <span
+class="math display">f(x)=\frac1{2\pi
+i}\int_{\gamma-i\infty}^{\gamma+i\infty}\bar f(p)\,e^{px}\,dp,\qquad
+\gamma&gt;s_0</span></p>
+</div>
+<p>Vaizdai, kuriuos reikia mokėti išvesti:</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Originalas</th>
+<th style="text-align: left;">Vaizdas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span
+class="math inline">\sigma(x)</span></td>
+<td style="text-align: left;"><span
+class="math inline">\dfrac1p</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">e^{\alpha
+x}</span></td>
+<td style="text-align: left;"><span
+class="math inline">\dfrac1{p-\alpha}</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span
+class="math inline">f&#39;(x)</span></td>
+<td style="text-align: left;"><span class="math inline">p\bar
+f(p)-f(0)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span
+class="math inline">\int_0^xf(y)\,dy</span></td>
+<td style="text-align: left;"><span class="math inline">\dfrac{\bar
+f(p)}p</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">x^2</span></td>
+<td style="text-align: left;"><span
+class="math inline">\dfrac2{p^3}</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">xe^{\alpha
+x}</span></td>
+<td style="text-align: left;"><span
+class="math inline">\dfrac1{(p-\alpha)^2}</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li>Augimo sąlyga: <span class="math inline">|f e^{-px}|\le
+Me^{-(\operatorname{Re}p-s_0)x}</span>, todėl integralas konverguoja,
+kai <span class="math inline">\operatorname{Re}p&gt;s_0</span>.</li>
+<li>Melino formulė: <span class="math inline">f(x)e^{-\gamma x}</span>
+yra Furjė transformuojama, <span class="math inline">\bar
+f(\gamma+i\omega)</span> yra jos Furjė vaizdas. Taikom atvirkštinę Furjė
+formulę ir pakeičiam <span class="math inline">p=\gamma+i\omega</span>,
+<span class="math inline">dp=i\,d\omega</span>.</li>
+<li>Praktiškai: kai <span class="math inline">\bar f</span> turi tik
+polius ir <span class="math inline">\bar f\to0</span>, tiesę uždarom
+kairėje (Žordano lema), todėl <span
+class="math inline">f(x)=\sum\operatorname{Res}\big[\bar
+f(p)e^{px}\big]</span>.</li>
+<li>Vaizdai tiesiogiai: <span class="math inline">\int_0^\infty
+e^{(\alpha-p)x}dx=\frac1{p-\alpha}</span>; <span
+class="math inline">f&#39;</span>: integruojam dalimis <span
+class="math inline">\big[fe^{-px}\big]_0^\infty+p\int fe^{-px}dx</span>;
+<span class="math inline">\int_0^xf</span>: tai <span
+class="math inline">g</span> su <span
+class="math inline">g&#39;=f</span>, <span
+class="math inline">g(0)=0</span>, todėl <span class="math inline">p\bar
+g=\bar f</span>; <span class="math inline">x^n</span>: dalimis arba
+<span class="math inline">\frac{d^n}{d\alpha^n}</span> iš <span
+class="math inline">e^{\alpha x}</span> ties <span
+class="math inline">\alpha=0</span>.</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Prasmė ir pavyzdys</div>
+<p>Laplaso transformacija paverčia diferencijavimą daugyba iš <span
+class="math inline">p</span>, todėl DL tampa algebrine lygtimi
+(operacinis metodas, K10).</p>
+<p><span
+class="math display">x^2=\frac{\partial^2}{\partial\alpha^2}e^{\alpha
+x}\Big|_{\alpha=0}\ \dot=\
+\frac{\partial^2}{\partial\alpha^2}\frac1{p-\alpha}\Big|_{\alpha=0}=\frac2{p^3}</span></p>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">⑤ Tipinis uždavinys</div>
+<p>Laplaso metodu išspręsti <span
+class="math inline">y&#39;-y=e^x</span>, <span
+class="math inline">y(0)=1</span>.</p>
+<ul>
+<li><span class="math inline">p\bar y-1-\bar y=\dfrac1{p-1}</span>,
+todėl <span class="math inline">\bar
+y=\dfrac1{p-1}+\dfrac1{(p-1)^2}</span>.</li>
+<li>Originalas: <span
+class="math inline">y=e^x+xe^x=(1+x)e^x</span>.</li>
+</ul>
+<p>Daugiau: <a href="tema-12.html#uzd-12-1">12.1</a>, <a
+href="tema-12.html#uzd-12-2">12.2</a>, <a
+href="tema-12.html#uzd-12-4">12.4</a>, <a
+href="tema-12.html#uzd-12-13">12.13</a>, <a
+href="tema-12.html#uzd-12-14">12.14</a>.</p>
+</div>
 </div>
 <h2 id="pilnas">Pilnas atsakymas</h2>
 <details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>

@@ -98,7 +98,81 @@ sprendimas, sprendinių fizikinė prasmė.</p>
 <h2 id="skeletas">Skeletas</h2>
 <p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
 <div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys → ⑤ uždavinys</div>
-<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<p>Baigtinė styga su įtvirtintais galais:</p>
+<p><span class="math display">u_{tt}=a^2u_{xx},\quad 0&lt;x&lt;l;\qquad
+u(0,t)=u(l,t)=0;\qquad u(x,0)=\varphi(x),\ u_t(x,0)=\psi(x)</span></p>
+<p><strong>Kintamųjų atskyrimas</strong>: ieškom sprendinių <span
+class="math inline">u=X(x)\,T(t)</span>.</p>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinė formulė</div>
+<div class="remelis">
+<p><span
+class="math display">u(x,t)=\sum_{n=1}^\infty\Big(A_n\cos\omega_nt+B_n\sin\omega_nt\Big)\sin\frac{\pi
+nx}l,\qquad \omega_n=\frac{\pi na}l</span></p>
+<p><span class="math display">A_n=\frac2l\int_0^l\varphi(x)\sin\frac{\pi
+nx}l\,dx,\qquad B_n=\frac2{\omega_nl}\int_0^l\psi(x)\sin\frac{\pi
+nx}l\,dx</span></p>
+</div>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li>Įstatom <span class="math inline">XT</span>: <span
+class="math inline">\dfrac{X&#39;&#39;}X=\dfrac{T&#39;&#39;}{a^2T}=-\lambda</span>
+(kairė priklauso tik nuo <span class="math inline">x</span>, dešinė tik
+nuo <span class="math inline">t</span>, todėl abi lygios
+konstantai).</li>
+<li><span class="math inline">X&#39;&#39;+\lambda X=0</span>, <span
+class="math inline">X(0)=X(l)=0</span> (Šturmo ir Liuvilio uždavinys):
+netrivialūs sprendiniai tik kai <span
+class="math inline">\lambda_n=\big(\frac{\pi n}l\big)^2</span>, <span
+class="math inline">X_n=\sin\frac{\pi nx}l</span>.</li>
+<li><span class="math inline">T&#39;&#39;+a^2\lambda_nT=0</span> ⇒ <span
+class="math inline">T_n=A_n\cos\omega_nt+B_n\sin\omega_nt</span>.</li>
+<li>Superpozicija (lygtis tiesinė) ir pradinės sąlygos: <span
+class="math inline">\varphi=\sum A_n\sin\frac{\pi nx}l</span>, <span
+class="math inline">\psi=\sum\omega_nB_n\sin\frac{\pi nx}l</span>.
+Koeficientus randam iš ortogonalumo <span
+class="math inline">\int_0^l\sin\frac{\pi nx}l\sin\frac{\pi mx}ldx=\frac
+l2\delta_{nm}</span>.</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Fizikinė prasmė</div>
+<ul>
+<li>Kiekvienas narys yra <strong>stovinti banga</strong> (harmonika):
+forma <span class="math inline">\sin\frac{\pi nx}l</span> svyruoja
+dažniu <span class="math inline">\omega_n</span>.</li>
+<li><strong>Mazgai</strong> (nejudantys taškai) <span
+class="math inline">x=\frac{kl}n</span>. Dažniai <span
+class="math inline">\omega_n=n\omega_1</span>: pagrindinis tonas ir
+obertonai, todėl styga skamba muzikaliai.</li>
+<li>Pagrindinis dažnis <span class="math inline">\nu_1=\dfrac
+a{2l}=\dfrac1{2l}\sqrt{\dfrac T\rho}</span>: trumpesnė arba labiau
+įtempta styga skamba aukščiau.</li>
+<li>Energija yra harmonikų energijų suma (ortogonalumas).</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">⑤ Tipinis uždavinys</div>
+<p>Styga pradžioje tiesi (<span class="math inline">\varphi=0</span>),
+pradinis greitis <span class="math inline">\psi=v\sin\frac{2\pi
+x}l</span>.</p>
+<ul>
+<li>Visi <span class="math inline">A_n=0</span>. <span
+class="math inline">\psi</span> jau yra viena harmonika (<span
+class="math inline">n=2</span>), todėl integruoti nereikia: <span
+class="math inline">\omega_2B_2=v</span>.</li>
+</ul>
+<p><span class="math display">u(x,t)=\frac{vl}{2\pi a}\sin\frac{2\pi
+x}l\,\sin\frac{2\pi at}l</span></p>
+<ul>
+<li>Mazgas per vidurį <span class="math inline">x=\frac l2</span>.</li>
+</ul>
+<p>Daugiau: <a href="tema-15.html#uzd-15-1">15.1</a>, <a
+href="tema-15.html#uzd-15-2">15.2</a>, <a
+href="tema-15.html#uzd-15-3">15.3</a>, <a
+href="tema-15.html#uzd-15-6">15.6</a>, <a
+href="tema-15.html#uzd-15-9">15.9</a>.</p>
+</div>
 </div>
 <h2 id="pilnas">Pilnas atsakymas</h2>
 <details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>

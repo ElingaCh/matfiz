@@ -97,7 +97,78 @@ Periodinės funkcijos Laplaso vaizdas. Operacinis metodas.</p>
 <h2 id="skeletas">Skeletas</h2>
 <p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
 <div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys → ⑤ uždavinys</div>
-<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<ul>
+<li><span class="math inline">f(x)\ \dot=\ \bar f(p)</span>, <span
+class="math inline">\sigma(x)</span> yra Hevisaido (laiptinė)
+funkcija.</li>
+<li><strong>Periodinė</strong> funkcija: <span
+class="math inline">f(x+T)=f(x)</span>, <span
+class="math inline">x\ge0</span>.</li>
+<li><strong>Operacinis metodas</strong>: DL su pradinėmis sąlygomis →
+algebrinė lygtis vaizdams → originalas.</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinės formulės</div>
+<div class="remelis">
+<p><span class="math display">\text{vėlavimas } (a&gt;0):\quad
+\sigma(x-a)\,f(x-a)\ \dot=\ e^{-ap}\,\bar f(p)</span></p>
+<p><span class="math display">\text{poslinkis}:\quad e^{\alpha x}f(x)\
+\dot=\ \bar f(p-\alpha)</span></p>
+<p><span class="math display">\text{periodinė}:\quad \bar
+f(p)=\frac1{1-e^{-pT}}\int_0^Tf(x)\,e^{-px}\,dx</span></p>
+</div>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li>Vėlavimas: <span class="math inline">\int_a^\infty
+f(x-a)e^{-px}dx</span>, keitinys <span class="math inline">y=x-a</span>,
+iškeliam <span class="math inline">e^{-ap}</span>.</li>
+<li>Poslinkis: <span class="math inline">\int_0^\infty
+f(x)e^{-(p-\alpha)x}dx=\bar f(p-\alpha)</span> tiesiai iš
+apibrėžimo.</li>
+<li>Periodinė: integralą skaidom į periodus <span
+class="math inline">[nT,(n+1)T]</span>, kiekviename keitinys <span
+class="math inline">x=y+nT</span> duoda daugiklį <span
+class="math inline">e^{-npT}</span>; geometrinė eilutė <span
+class="math inline">\sum e^{-npT}=\frac1{1-e^{-pT}}</span>.</li>
+<li>Operacinis metodas: <span class="math inline">y&#39;\dot=p\bar
+y-y(0)</span>, <span class="math inline">y&#39;&#39;\dot=p^2\bar
+y-py(0)-y&#39;(0)</span>; išsprendžiam <span class="math inline">\bar
+y</span>; skaidom paprastosiomis trupmenomis arba reziduumais.</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Prasmė ir pavyzdys</div>
+<ul>
+<li>Vėlavimas: jėga, įjungiama momentu <span
+class="math inline">a</span>. Stačiakampis impulsas <span
+class="math inline">\sigma(x)-\sigma(x-a)\ \dot=\
+\dfrac{1-e^{-ap}}p</span>.</li>
+<li>Poslinkis: slopinimas. <span class="math inline">e^{\alpha
+x}\sin\omega x\ \dot=\
+\dfrac{\omega}{(p-\alpha)^2+\omega^2}</span>.</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">⑤ Tipinis uždavinys</div>
+<p><span class="math inline">y&#39;&#39;+y=\sigma(x-\pi)</span>, <span
+class="math inline">y(0)=y&#39;(0)=0</span>.</p>
+<ul>
+<li><span class="math inline">(p^2+1)\bar y=\dfrac{e^{-\pi p}}p</span>,
+todėl <span class="math inline">\bar y=e^{-\pi p}\Big(\dfrac1p-\dfrac
+p{p^2+1}\Big)</span>.</li>
+<li>Be <span class="math inline">e^{-\pi p}</span> originalas būtų <span
+class="math inline">1-\cos x</span>. Vėlavimas:</li>
+</ul>
+<p><span
+class="math display">y=\sigma(x-\pi)\big(1-\cos(x-\pi)\big)=\sigma(x-\pi)\,(1+\cos
+x)</span></p>
+<p>Daugiau: <a href="tema-12.html#uzd-12-3">12.3</a>, <a
+href="tema-12.html#uzd-12-6">12.6</a>, <a
+href="tema-12.html#uzd-12-9">12.9</a>, <a
+href="tema-12.html#uzd-12-10">12.10</a>, <a
+href="tema-12.html#uzd-12-11">12.11</a>, <a
+href="tema-12.html#uzd-12-20">12.20</a>.</p>
+</div>
 </div>
 <h2 id="pilnas">Pilnas atsakymas</h2>
 <details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>

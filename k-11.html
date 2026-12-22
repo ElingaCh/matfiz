@@ -97,7 +97,77 @@ Vaizdo diferencijavimas. Vaizdo integravimas.</p>
 <h2 id="skeletas">Skeletas</h2>
 <p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
 <div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys → ⑤ uždavinys</div>
-<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<p><strong>Laplaso sąsūka</strong> (abi funkcijos lygios 0, kai <span
+class="math inline">x&lt;0</span>):</p>
+<p><span
+class="math display">(f*g)(x)=\int_0^xf(y)\,g(x-y)\,dy</span></p>
+<p>Atpažinimas: rėžiai <span class="math inline">0\ldots x</span>, viena
+funkcija nuo <span class="math inline">y</span>, kita nuo <span
+class="math inline">x-y</span>.</p>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinės formulės</div>
+<div class="remelis">
+<p><span class="math display">f*g\ \dot=\ \bar f(p)\,\bar
+g(p)</span></p>
+<p><span class="math display">x\,f(x)\ \dot=\ -\bar f\,&#39;(p),\qquad
+x^nf(x)\ \dot=\ (-1)^n\bar f^{(n)}(p)</span></p>
+<p><span class="math display">\frac{f(x)}x\ \dot=\ \int_p^\infty\bar
+f(q)\,dq</span></p>
+</div>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li>Sąsūka: <span class="math inline">\hat L[f*g]=\int_0^\infty
+e^{-px}\int_0^xf(y)g(x-y)\,dy\,dx</span>. Keičiam integravimo tvarką
+(<span class="math inline">0&lt;y&lt;x&lt;\infty</span>), vidiniame
+keitinys <span class="math inline">s=x-y</span>: gaunam <span
+class="math inline">\int_0^\infty f(y)e^{-py}dy\int_0^\infty
+g(s)e^{-ps}ds</span>.</li>
+<li>Vaizdo diferencijavimas: <span
+class="math inline">\dfrac{d}{dp}\displaystyle\int_0^\infty
+f(x)e^{-px}dx=\int_0^\infty(-x)f(x)e^{-px}dx</span>.</li>
+<li>Vaizdo integravimas: <span
+class="math inline">\displaystyle\int_p^\infty\bar f(q)dq=\int_0^\infty
+f(x)\int_p^\infty
+e^{-qx}dq\,dx=\int_0^\infty\frac{f(x)}xe^{-px}dx</span>.</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Prasmė ir pavyzdys</div>
+<ul>
+<li>Sąsūka = sistemos atsakas į jėgą: Diuamelio principas, <span
+class="math inline">y=\int_0^xG(x-y)f(y)dy</span>, kur <span
+class="math inline">G</span> yra atsakas į smūgį.</li>
+<li>Vaizdo integravimas: <span class="math inline">\dfrac{\sin x}x\
+\dot=\
+\displaystyle\int_p^\infty\frac{dq}{q^2+1}=\frac\pi2-\operatorname{arctg}p</span>.
+Kai <span class="math inline">p\to0</span>: <span
+class="math inline">\displaystyle\int_0^\infty\frac{\sin
+x}xdx=\frac\pi2</span>.</li>
+<li>Diferencijavimas: <span class="math inline">x\sin x\ \dot=\
+-\Big(\dfrac1{p^2+1}\Big)&#39;=\dfrac{2p}{(p^2+1)^2}</span>.</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">⑤ Tipinis uždavinys</div>
+<p>Sąsūkos teorema rasti originalą, kai <span class="math inline">\bar
+f(p)=\dfrac1{p^2(p^2+1)}</span>.</p>
+<ul>
+<li><span class="math inline">\dfrac1{p^2}\ \dot=\ x</span>, <span
+class="math inline">\dfrac1{p^2+1}\ \dot=\ \sin x</span>.</li>
+</ul>
+<p><span class="math display">f(x)=\int_0^x(x-y)\sin y\,dy=x-\sin
+x</span></p>
+<ul>
+<li>Patikrinimas: <span
+class="math inline">\dfrac1{p^2}-\dfrac1{p^2+1}</span> ✓.</li>
+</ul>
+<p>Daugiau: <a href="tema-12.html#uzd-12-5">12.5</a>, <a
+href="tema-12.html#uzd-12-7">12.7</a>, <a
+href="tema-12.html#uzd-12-12">12.12</a>, <a
+href="tema-12.html#uzd-12-16">12.16</a>, <a
+href="tema-12.html#uzd-12-23">12.23</a>, <a
+href="tema-12.html#uzd-12-27">12.27</a>.</p>
+</div>
 </div>
 <h2 id="pilnas">Pilnas atsakymas</h2>
 <details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>

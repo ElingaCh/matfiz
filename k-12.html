@@ -97,7 +97,89 @@ svyravimų lygtis. Stygos svyravimų kinetinė ir potencinė energija.</p>
 <h2 id="skeletas">Skeletas</h2>
 <p class="egz-pastaba">Kontrolinis sąrašas: ką būtina parašyti. Pagal jį rašyk atsakymą ranka.</p>
 <div class="deze teorija k-skeletas"><div class="deze-antraste">① apibrėžimai → ② formulė → ③ idėja → ④ prasmė, pavyzdys → ⑤ uždavinys</div>
-<p class="egz-pastaba skel-nera">Skeletas dar rašomas. Kol jo nėra, mokykis iš pilno atsakymo žemiau.</p>
+<div class="skel-dalis"><div class="skel-antraste">① Apibrėžimai</div>
+<ul>
+<li>Trys pagrindinės lygtys: <strong>bangavimo</strong> <span
+class="math inline">u_{tt}=a^2\Delta u+f</span>, <strong>difuzijos
+(šilumos)</strong> <span class="math inline">u_t=a^2\Delta u+f</span>,
+<strong>Laplaso / Puasono</strong> <span class="math inline">\Delta
+u=0</span> / <span class="math inline">\Delta u=-f</span>.</li>
+<li>Uždavinys = lygtis + <strong>pradinės</strong> sąlygos (<span
+class="math inline">t=0</span>) + <strong>kraštinės</strong> sąlygos: I
+rūšies <span class="math inline">u|_\Gamma</span>, II rūšies <span
+class="math inline">\partial_nu|_\Gamma</span>, III rūšies <span
+class="math inline">(\partial_nu+hu)|_\Gamma</span>.</li>
+<li>Styga: <span class="math inline">u(x,t)</span> yra skersinis
+poslinkis, <span class="math inline">T</span> įtempimo jėga, <span
+class="math inline">\rho</span> tiesinis tankis (kg/m), <span
+class="math inline">F</span> išorinė jėga ilgio vienetui.</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">② Pagrindinė formulė</div>
+<div class="remelis">
+<p><span
+class="math display">\rho\,u_{tt}=T\,u_{xx}+F\qquad\Longleftrightarrow\qquad
+u_{tt}=a^2u_{xx}+f,\qquad a=\sqrt{\frac T\rho}</span></p>
+<p><span class="math display">E_k=\frac12\int_0^l\rho\,u_t^2\,dx,\qquad
+E_p=\frac12\int_0^lT\,u_x^2\,dx</span></p>
+</div>
+<p>Pradinės sąlygos: <span class="math inline">u(x,0)=\varphi(x)</span>,
+<span class="math inline">u_t(x,0)=\psi(x)</span>. Įtvirtinti galai:
+<span class="math inline">u(0,t)=u(l,t)=0</span>.</p>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">③ Išvedimo idėja</div>
+<ol type="1">
+<li>Prielaidos: maži svyravimai <span
+class="math inline">|u_x|\ll1</span>, todėl <span
+class="math inline">\sin\alpha\approx\operatorname{tg}\alpha=u_x</span>;
+styga tobulai lanksti; <span class="math inline">T</span> visur
+vienodas.</li>
+<li>Elementas <span class="math inline">[x,x+dx]</span>, masė <span
+class="math inline">\rho\,dx</span>. Vertikali įtempimo dedamoji <span
+class="math inline">Tu_x</span>, atstojamoji <span
+class="math inline">Tu_x(x+dx)-Tu_x(x)\approx Tu_{xx}\,dx</span>.</li>
+<li>Niutono dėsnis: <span
+class="math inline">\rho\,dx\,u_{tt}=Tu_{xx}\,dx+F\,dx</span>, padalinam
+iš <span class="math inline">dx</span>.</li>
+<li><span class="math inline">E_k</span>: elemento masė <span
+class="math inline">\rho\,dx</span>, greitis <span
+class="math inline">u_t</span>.</li>
+<li><span class="math inline">E_p</span> = įtempimo darbas ištempiant:
+ilgis <span
+class="math inline">\sqrt{1+u_x^2}\,dx\approx\big(1+\tfrac12u_x^2\big)dx</span>,
+pailgėjimas <span class="math inline">\tfrac12u_x^2dx</span>, darbas
+<span class="math inline">\tfrac12Tu_x^2dx</span>.</li>
+</ol>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">④ Fizikinė prasmė</div>
+<ul>
+<li><span class="math inline">a</span> yra bangos sklidimo greitis
+(<span class="math inline">[T/\rho]=</span> m²/s²). Kreivumas <span
+class="math inline">u_{xx}</span> lemia jėgą: tiesi styga nejuda.</li>
+<li>Be išorinės jėgos ir su įtvirtintais galais <span
+class="math inline">\dfrac{d}{dt}(E_k+E_p)=0</span>: integruojam
+dalimis, ribinis narys <span
+class="math inline">Tu_xu_t\big|_0^l=0</span>, nes <span
+class="math inline">u_t=0</span> galuose.</li>
+</ul>
+</div>
+<div class="skel-dalis"><div class="skel-antraste">⑤ Tipinis uždavinys</div>
+<p>Styga ištraukta į formą <span
+class="math inline">u(x,0)=h\sin\frac{\pi x}{l}</span> ir paleista be
+greičio. Rasti pilnąją energiją.</p>
+<ul>
+<li>Pradžioje <span class="math inline">u_t=0</span>, todėl <span
+class="math inline">E=E_p(0)</span>.</li>
+<li><span class="math inline">u_x=\frac{h\pi}{l}\cos\frac{\pi
+x}{l}</span>, <span class="math inline">\int_0^l\cos^2\frac{\pi
+x}{l}dx=\frac l2</span>.</li>
+</ul>
+<p><span class="math display">E=\frac
+T2\cdot\frac{h^2\pi^2}{l^2}\cdot\frac l2=\frac{\pi^2Th^2}{4l}</span></p>
+<p>Daugiau: <a href="tema-13.html#uzd-13-3">13.3</a>, <a
+href="tema-13.html#uzd-13-5">13.5</a> (energijos tvermė), <a
+href="tema-13.html#uzd-13-2">13.2</a>.</p>
+</div>
 </div>
 <h2 id="pilnas">Pilnas atsakymas</h2>
 <details class="egz-issamiai"><summary>Rodyti pilną atsakymą</summary>
