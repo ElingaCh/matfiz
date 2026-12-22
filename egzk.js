@@ -4,7 +4,7 @@
   var DIENA = 864e5, PO = { r: 2, g: 4, z: 7 };
   var SPALVA = { z: "🟢", g: "🟡", r: "🔴" }, PAV = { z: "žalia", g: "geltona", r: "raudona" };
   var EGZ_DATA = new Date(2027, 0, 18);
-  var BILIETO_MIN = 90;                          // TODO: patikslinti tikrą trukmę
+  var BILIETO_MIN = 120;                         // egzaminas trunka 2 val. (galima gauti daugiau)
   var MEN = ["sausio", "vasario", "kovo", "balandžio", "gegužės", "birželio", "liepos", "rugpjūčio", "rugsėjo", "spalio", "lapkričio", "gruodžio"];
   function gauti(r) { try { return JSON.parse(localStorage.getItem(r) || "{}") || {}; } catch (e) { return {}; } }
   function deti(r, v) { try { localStorage.setItem(r, JSON.stringify(v)); } catch (e) {} }
@@ -80,13 +80,20 @@
   if (document.getElementById("silpnos-vietos")) rodytiSiandien(document.getElementById("egzk-siandien"), document.getElementById("egzk-siandien-sk"));
 
   // ---------- Laikmatis ----------
-  function laikmatis(el, min, baigus) {
-    var pab = Date.now() + min * 6e4, id;
+  function laikmatis(el, min, baigus, virsLaiko) {
+    var pab = Date.now() + min * 6e4, id, pranesta = false;
+    function mmss(ms) { var m = Math.floor(ms / 6e4), s = Math.floor(ms / 1e3) % 60; return m + ":" + (s < 10 ? "0" : "") + s; }
     function tik() {
-      var l = Math.max(0, pab - Date.now()), m = Math.floor(l / 6e4), s = Math.floor(l / 1e3) % 60;
-      el.textContent = m + ":" + (s < 10 ? "0" : "") + s;
-      el.classList.toggle("k-laikmatis-baigiasi", l < Math.min(5, min / 6) * 6e4);
-      if (l <= 0) { clearInterval(id); el.classList.add("k-laikmatis-baigta"); el.textContent = "Laikas baigėsi"; if (baigus) baigus(); }
+      var l = pab - Date.now();
+      if (l > 0) {
+        el.textContent = mmss(l);
+        el.classList.toggle("k-laikmatis-baigiasi", l < Math.min(5, min / 6) * 6e4);
+        return;
+      }
+      el.classList.add("k-laikmatis-baigta");
+      if (!pranesta) { pranesta = true; if (baigus) baigus(); }
+      if (virsLaiko) el.textContent = "Laikas baigėsi · papildomas laikas +" + mmss(-l);
+      else { clearInterval(id); el.textContent = "Laikas baigėsi"; }
     }
     tik(); id = setInterval(tik, 1000);
     return { stop: function () { clearInterval(id); } };
@@ -159,8 +166,8 @@
     var Ks = Object.keys(E().K).map(Number), a = atsitiktinis(Ks), c;
     do { c = atsitiktinis(Ks); } while (c === a);
     var pora = [a, c].sort(function (x, y) { return x - y; }), KK = E().K;
-    var h = '<p class="egz-pastaba">Sąlygos atsiras paspaudus „Pradėti“. Rašyk ant popieriaus, be konspekto. Trukmė ' + BILIETO_MIN + ' min.</p>' +
-      '<p class="k-testas-valdymas"><button type="button" class="egz-kitas" id="bil-pradeti">▶ Pradėti (' + BILIETO_MIN + ' min)</button>' +
+    var h = '<p class="egz-pastaba">Sąlygos atsiras paspaudus „Pradėti“. Rašyk ant popieriaus, be konspekto. Trukmė 2 val. Jei reikia, gali tęsti: laikmatis rodys papildomą laiką.</p>' +
+      '<p class="k-testas-valdymas"><button type="button" class="egz-kitas" id="bil-pradeti">▶ Pradėti (2 val.)</button>' +
       '<span class="k-laikmatis" id="bil-laikmatis" hidden></span>' +
       '<button type="button" class="k-testas-atidengti" id="bil-baigti" hidden>Baigiau, pateikti</button></p>' +
       '<div id="bil-salyga" hidden><ol class="bil-klausimai">' + pora.map(function (k) {
@@ -184,7 +191,7 @@
     pr.onclick = function () {
       pr.hidden = true; bg.hidden = false; lm.hidden = false;
       document.getElementById("bil-salyga").hidden = false;
-      bilLaik = laikmatis(lm, BILIETO_MIN);
+      bilLaik = laikmatis(lm, BILIETO_MIN, null, true);
     };
     bg.onclick = function () {
       if (bilLaik) { bilLaik.stop(); bilLaik = null; }
