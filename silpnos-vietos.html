@@ -88,6 +88,24 @@
 <h2 id="pokalbis">Pokalbio klausimai, kurių nežinojau <span class="sv-skaicius" id="sv-pok-sk">0</span></h2>
 <p class="egz-pastaba">Pabandyk atsakyti dar kartą. Paspaudus „✓ Atsakiau“, klausimas iš sąrašo dings.</p>
 <div id="sv-pok"></div>
+<h2 id="mano-klaidos">Mano klaidos iš pamokų <span class="sv-skaicius">4</span></h2>
+<p class="egz-pastaba">Klaidos, kurias padarei mokydamasi su Claude. Prieš egzaminą perskaityk ir įsitikink, kad jau nebedarai.</p>
+<h3 id="klaida-2026-12-26-1">12-26 · K3: polių eilė, kai skaitiklyje sin z</h3>
+<p><strong>Klaida:</strong> sin z / z² laikiau pašalinamu tašku.</p>
+<p><strong>Teisingai:</strong> skaitiklio nulis „suvalgo“ tiek vardiklio laipsnių, kokia jo eilė. sin z turi 1 eilės nulį, todėl lieka 1 eilės polius.</p>
+<span class="math display">\frac{\sin z}{z^2}\approx\frac{z}{z^2}=\frac1z</span>
+<h3 id="klaida-2026-12-26-2">12-26 · K4: polius už kontūro</h3>
+<p><strong>Klaida:</strong> užstrigau, kai vienintelis polius (z = 3) yra už kontūro |z| = 1.</p>
+<p><strong>Teisingai:</strong> viduje f analizinė, todėl pagal Koši teoremą integralas lygus 0.</p>
+<span class="math display">\oint_{|z|=1}\frac{e^z}{z-3}\,dz=0</span>
+<h3 id="klaida-2026-12-26-3">12-26 · K4: Koši formulė su išvestine</h3>
+<p><strong>Klaida:</strong> nežinojau, ką daryti su 2 eilės poliumi kontūro viduje.</p>
+<p><strong>Teisingai:</strong> jei vardiklyje (z − a)<sup>n+1</sup>, imama n-toji išvestinė.</p>
+<span class="math display">\oint_C\frac{f(z)}{(z-a)^{n+1}}\,dz=\frac{2\pi i}{n!}f^{(n)}(a),\qquad \oint_{|z|=1}\frac{e^{2z}}{z^2}\,dz=2\pi i\cdot2=4\pi i</span>
+<h3 id="klaida-2026-12-26-4">12-26 · K5: reziduumas ir k-tos eilės polius</h3>
+<p><strong>Klaida:</strong> reziduumui ieškojau kontūro ir nemokėjau skaičiuoti 3 eilės poliaus.</p>
+<p><strong>Teisingai:</strong> reziduumas priklauso tik nuo funkcijos ir taško, kontūras reikalingas tik integralui. k-tos eilės poliui: padaugini iš (z − a)<sup>k</sup>, diferencijuoji k − 1 kartą, dalini iš (k − 1)!.</p>
+<span class="math display">\operatorname*{Res}_{z=a}f=\frac1{(k-1)!}\lim_{z\to a}\frac{d^{k-1}}{dz^{k-1}}\big[(z-a)^kf(z)\big],\qquad \operatorname*{Res}_{z=0}\frac{\cos z}{z^3}=\frac{(\cos z)''}{2!}\Big|_{0}=-\frac12</span>
 </main>
 <nav class="puslapiai" aria-label="Kiti puslapiai">
   <a class="puslapis-ankstesnis" href="egzaminas.html"><span>← Atgal</span><strong>Pasiruošimas egzaminui</strong></a>
